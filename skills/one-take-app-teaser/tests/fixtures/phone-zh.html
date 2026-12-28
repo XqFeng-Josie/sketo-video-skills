@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>书签</title><style>
+*{box-sizing:border-box;margin:0}body{font:400 16px/1.5 "PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;color:#22303a;background:#f7f5ef;width:390px;height:844px;overflow:hidden;padding:56px 20px 0}
+h1{font-size:30px;line-height:1.25;font-weight:700}.sub{color:#6b7780;margin:4px 0 20px}.book{display:flex;gap:16px;align-items:center;padding:14px 0;border-top:1px solid #dedace}.cover{border-radius:4px;flex:none;color:#fff;position:relative;overflow:hidden}
+.cover b{position:absolute;left:12%;top:10%;font-size:1em;line-height:1.2;writing-mode:vertical-rl;letter-spacing:.08em}.cover i{position:absolute;right:0;bottom:0;width:62%;height:38%;border-radius:100% 0 0 0;background:rgba(255,255,255,.28)}
+.t{font-weight:600;font-size:18px}.m{color:#6b7780;font-size:14px}.bar{height:8px;border-radius:4px;background:#dedace;margin-top:8px;width:200px}.bar u{display:block;height:8px;border-radius:4px;background:#c4472f}
+.note{background:#fff;border:1px solid #dedace;border-radius:10px;padding:16px;margin-top:14px;font-size:17px}.big{font-size:54px;font-weight:700;color:#c4472f;line-height:1.1}.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:16px}.days span{height:42px;border-radius:8px;background:#e9e4d6;text-align:center;line-height:42px;font-size:15px}.days .on{background:#c4472f;color:#fff}
+</style><body><script>
+const B=[["山中信札","#2f5d62",62],["夜航船","#c4472f",35],["海边的灯","#d9a441",88],["旧地图","#4a5a8a",12]],cov=(b,w)=>`<div class="cover" style="width:${w}px;height:${w*1.4}px;background:${b[1]};font-size:${w*.19}px"><b>${b[0]}</b><i></i></div>`;
+const V={shelf:()=>`<h1>在读的书</h1><p class="sub">四本，今晚接着看</p>`+B.map(b=>`<div class="book">${cov(b,84)}<div><p class="t">${b[0]}</p><p class="m">读到 ${b[2]}%</p><div class="bar"><u style="width:${b[2]}%"></u></div></div></div>`).join(""),
+book:()=>`${cov(B[1],252)}<h1 style="margin-top:18px">夜航船</h1><p class="sub">读到 35%，还有 212 页</p><div class="note">船到桥头，灯火一盏一盏亮起来。</div><div class="note">他说，远行的人都带着一本没读完的书。</div>`,
+days:()=>`<h1>这个月</h1><p class="sub">读了 18 天</p><div class="book" style="border:0;padding-top:0">${cov(B[1],126)}<div><p class="t">夜航船</p><p class="m">这个月读得最多</p></div></div><p class="big">18 天</p><div class="days">${Array.from({length:28},(_,i)=>`<span class="${i*7%5<3?"on":""}">${i+1}</span>`).join("")}</div>`};
+document.body.innerHTML=V[location.hash.slice(1)||"shelf"]();</script></html>

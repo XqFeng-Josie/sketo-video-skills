@@ -1,0 +1,6 @@
+{
+  "note": "a name tag whose corner touches the cat's face: about 14 % of the tag overlaps the face box (passed the old 10 %-of-the-face rule)",
+  "boxes": [ { "cap": { "type": "nametag", "text": "本喵" }, "box": [100, 600, 400, 250] } ],
+  "avoid": [ { "t0": 0, "t1": 5, "label": "the cat's face", "box": [420, 680, 400, 400] } ],
+  "clear": [ { "cap": { "type": "nametag", "text": "本喵" }, "box": [100, 300, 400, 250] } ]
+}

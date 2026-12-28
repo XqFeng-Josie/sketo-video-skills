@@ -76,6 +76,42 @@ npx skills add XqFeng-Josie/sketo-skills --skill raised-map-film --agent claude-
       把仓库的提交、星标和贡献者做成周年或年度短片。
     </td>
   </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/what-changed-film?utm_source=github"><img src="media/what-changed-film.webp" width="100%" alt="A password with a pound sign is refused, then accepted; a file that took 98 seconds takes 1.7"></a><br>
+      <b><a href="skills/what-changed-film">what-changed-film</a></b><br>
+      把一次代码改动讲给不看代码的人听。
+    </td>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/one-take-app-teaser?utm_source=github"><img src="media/one-take-app-teaser.webp" width="100%" alt="The camera moves through the screens of a weaving app without a cut"></a><br>
+      <b><a href="skills/one-take-app-teaser">one-take-app-teaser</a></b><br>
+      把 App 的几张界面拍成一个镜头到底。
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/text-landscape?utm_source=github"><img src="media/text-landscape.webp" width="100%" alt="A small drawn rabbit walks across a page of text and stands on the words Step over"></a><br>
+      <b><a href="skills/text-landscape">text-landscape</a></b><br>
+      你写的文字变成一个小世界，里面住着一个小人。
+    </td>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/photo-glide-edit?utm_source=github"><img src="media/photo-glide-edit.webp" width="100%" alt="Hiking photos glide past in golden light and end on the line Up where the air is thin"></a><br>
+      <b><a href="skills/photo-glide-edit">photo-glide-edit</a></b><br>
+      你的照片伴着歌滑过，像傍晚的光。
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/variety-show-captions?utm_source=github"><img src="media/variety-show-captions.webp" width="100%" alt="A cook tosses a flaming wok while captions such as Fire incoming bounce in"></a><br>
+      <b><a href="skills/variety-show-captions">variety-show-captions</a></b><br>
+      给你的视频加上会蹦的综艺花字。
+    </td>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/flip-board-film?utm_source=github"><img src="media/flip-board-film.webp" width="100%" alt="A departure board for trains in Portugal flips from on time to boarding"></a><br>
+      <b><a href="skills/flip-board-film">flip-board-film</a></b><br>
+      把行程或一句话放上翻牌式出发看板。
+    </td>
+  </tr>
 </table>
 
 [sketo.tech](https://sketo.tech/skills?utm_source=github) 上还有做幻灯片、海报和网页的免费 skill，之后也会陆续放到这里。
@@ -98,13 +134,17 @@ npx skills add XqFeng-Josie/sketo-skills --skill raised-map-film --agent claude-
 给这个仓库做一支年度回顾，横版竖版都要。
 ```
 
+```text
+做个短视频，让客户看懂 a1b2c3d 这次提交改了什么，他们不看代码。
+```
+
 每个 skill 都能先出静态图，几分钟以内。先让 agent 给你看图，改到满意再生成短片。
 
 ## 需要准备
 
 - Node.js 22 或更新版本、FFmpeg，以及 Chrome、Chromium 或 Edge。
 - `embroidery-film` 和 `raised-map-film` 还要用 Blender。没装也没关系，第一次运行会给出安装命令，只有一条（255 MB）。
-- `repo-history-film` 需要 git。想要星标曲线的话，还要装好并登录 GitHub CLI。
+- `repo-history-film` 和 `what-changed-film` 需要 git。想要星标曲线的话，还要装好并登录 GitHub CLI。
 
 ## 常见问题
 
@@ -118,7 +158,7 @@ skill 免费，短片在你自己的电脑上生成，不需要 API key，也不
 <details>
 <summary>做一支要多久？</summary>
 
-刺绣和立体地图用 Blender，普通笔记本要 10 到 30 分钟。其他几个 1 到 5 分钟。
+刺绣和立体地图用 Blender，普通笔记本要 10 到 30 分钟。其他的几分钟就好。
 
 </details>
 
@@ -153,4 +193,4 @@ Sketo 是个人项目，全部 skill（免费和付费）都在 [sketo.tech](htt
 
 如果做出来的短片不好看，请[提一个 issue](https://github.com/XqFeng-Josie/sketo-skills/issues)，附上那一帧。在这里，难看也算 bug。想要什么还没有的短片，也可以告诉我。
 
-<sub>图里的人物是虚构的，山、版画和仓库是真的。地图数据 © OpenStreetMap contributors，地形来自美国地质调查局（USGS）。版画作者歌川广重，属于公有领域。屋顶照片由 Jan van der Wolf 拍摄，来自 Pexels。</sub>
+<sub>图里的人物、行程和 App 是虚构的，山、版画、仓库和代码改动是真的。地图数据 © OpenStreetMap contributors，地形来自美国地质调查局（USGS）。版画作者歌川广重，属于公有领域。屋顶照片由 Jan van der Wolf 拍摄，来自 Pexels。</sub>

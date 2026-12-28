@@ -1,0 +1,7 @@
+{
+  "source": "这家面馆的牛肉面很好吃，汤很浓",
+  "captions": [
+    { "type": "ticket", "text": "只要¥39", "t0": 0, "t1": 2, "dur": 2 },
+    { "type": "stars", "label": "好吃指数", "score": 5, "of": 5, "t0": 2, "t1": 4, "dur": 2 }
+  ]
+}

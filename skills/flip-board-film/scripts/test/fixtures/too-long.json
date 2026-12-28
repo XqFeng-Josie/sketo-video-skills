@@ -1,0 +1,7 @@
+{
+  "name": "too-long",
+  "scenes": [
+    { "template": "departures", "columns": [{ "label": "Time", "width": 5 }, { "label": "Destination", "width": 12 }, { "label": "Plat", "width": 2 }, { "label": "Remarks", "width": 9 }],
+      "pages": [ { "rows": [["08:42", "Porto Campanha", "4", "On time"]] } ] }
+  ]
+}

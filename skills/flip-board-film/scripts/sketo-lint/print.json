@@ -1,0 +1,6 @@
+{
+  "schema": "sketo.print/0",
+  "status": "stub: profiles are filled in with the print layer (spec section 4, step 10); every figure needs a source URL and a date checked",
+  "planned": ["kdp-paperback", "kdp-hardcover", "ingramspark", "printful-poster", "moo-business-card", "a4", "letter", "a3", "etsy-digital-download", "amazon-a-plus"],
+  "profiles": {}
+}

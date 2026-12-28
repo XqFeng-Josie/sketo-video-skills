@@ -1,0 +1,6 @@
+{
+  "name": "short-hold",
+  "scenes": [
+    { "template": "announcement", "pages": [ { "rows": ["Doors open"], "hold": 0.4 }, { "rows": ["Welcome"] } ] }
+  ]
+}

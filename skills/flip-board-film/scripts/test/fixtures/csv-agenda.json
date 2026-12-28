@@ -1,0 +1,1 @@
+{ "name": "csv-agenda", "scenes": [ { "template": "agenda", "csv": "sample.csv", "rows": 4 } ] }

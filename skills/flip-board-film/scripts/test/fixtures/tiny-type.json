@@ -1,0 +1,8 @@
+{
+  "name": "tiny-type",
+  "formats": ["9:16"],
+  "scenes": [
+    { "template": "results", "lines": 1, "columns": [{ "label": "Pos", "width": 2 }, { "label": "Runner", "width": 16 }, { "label": "Club", "width": 14 }, { "label": "Time", "width": 8 }],
+      "pages": [ { "rows": [["1", "A. Okafor", "Riverside AC", "0:31:48"]] } ] }
+  ]
+}

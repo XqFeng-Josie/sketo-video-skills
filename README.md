@@ -76,6 +76,42 @@ Click a picture for the full films, with sound and the exact prompts that made t
       Your repo's commits, stars and people, for an anniversary or a year in review.
     </td>
   </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/what-changed-film?utm_source=github"><img src="media/what-changed-film.webp" width="100%" alt="A password with a pound sign is refused, then accepted; a file that took 98 seconds takes 1.7"></a><br>
+      <b><a href="skills/what-changed-film">what-changed-film</a></b><br>
+      One code change, explained for people who don't read code.
+    </td>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/one-take-app-teaser?utm_source=github"><img src="media/one-take-app-teaser.webp" width="100%" alt="The camera moves through the screens of a weaving app without a cut"></a><br>
+      <b><a href="skills/one-take-app-teaser">one-take-app-teaser</a></b><br>
+      Your app's screens as one unbroken camera move.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/text-landscape?utm_source=github"><img src="media/text-landscape.webp" width="100%" alt="A small drawn rabbit walks across a page of text and stands on the words Step over"></a><br>
+      <b><a href="skills/text-landscape">text-landscape</a></b><br>
+      Your words become a little world, and someone lives in it.
+    </td>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/photo-glide-edit?utm_source=github"><img src="media/photo-glide-edit.webp" width="100%" alt="Hiking photos glide past in golden light and end on the line Up where the air is thin"></a><br>
+      <b><a href="skills/photo-glide-edit">photo-glide-edit</a></b><br>
+      Your photos glide past to your song, in golden light.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/variety-show-captions?utm_source=github"><img src="media/variety-show-captions.webp" width="100%" alt="A cook tosses a flaming wok while captions such as Fire incoming bounce in"></a><br>
+      <b><a href="skills/variety-show-captions">variety-show-captions</a></b><br>
+      Bouncy variety-show captions on your own clip.
+    </td>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/flip-board-film?utm_source=github"><img src="media/flip-board-film.webp" width="100%" alt="A departure board for trains in Portugal flips from on time to boarding"></a><br>
+      <b><a href="skills/flip-board-film">flip-board-film</a></b><br>
+      Your schedule or message on a clattering departure board.
+    </td>
+  </tr>
 </table>
 
 There are more free skills for slides, posters and web pages at [sketo.tech](https://sketo.tech/skills?utm_source=github). They'll move in here too.
@@ -99,13 +135,17 @@ Put a stick figure on the roof in roof.jpg and make it dance to song.m4a.
 Make a year in review of this repo, wide and vertical.
 ```
 
+```text
+Make a short video that shows our customers what commit a1b2c3d changed. They don't read code.
+```
+
 Every skill can draw still pictures first, in a few minutes or less. Ask to see them, change what you like, and then let it make the film.
 
 ## What you need
 
 - Node.js 22 or newer, FFmpeg, and Chrome, Chromium or Edge.
 - For `embroidery-film` and `raised-map-film`: Blender. If you don't have it, the first run shows you the one command that installs it (255 MB).
-- For `repo-history-film`: git, and the GitHub CLI, signed in, if you want the star curve.
+- For `repo-history-film` and `what-changed-film`: git. The star curve also needs the GitHub CLI, signed in.
 
 ## Questions
 
@@ -119,7 +159,7 @@ The skills are free, and the films are drawn on your own computer. You don't nee
 <details>
 <summary>How long does a film take?</summary>
 
-The two Blender films, embroidery and raised map, take 10 to 30 minutes on a laptop. The others take one to five.
+The two Blender films, embroidery and raised map, take 10 to 30 minutes on a laptop. The others take a few minutes.
 
 </details>
 
@@ -154,4 +194,4 @@ Sketo is a personal project. All the skills, free and paid, are at [sketo.tech](
 
 If a film comes out ugly, [open an issue](https://github.com/XqFeng-Josie/sketo-skills/issues) and attach a frame. Ugly counts as a bug here. If there's a film you wish existed, tell me there too.
 
-<sub>The people in the pictures above are made up. The mountain, the prints and the repo are real. Map data © OpenStreetMap contributors, terrain from the U.S. Geological Survey. Prints by Utagawa Hiroshige, public domain. Roof photo by Jan van der Wolf on Pexels.</sub>
+<sub>The people, trips and apps in the pictures above are made up. The mountain, the prints, the repo and the code changes are real. Map data © OpenStreetMap contributors, terrain from the U.S. Geological Survey. Prints by Utagawa Hiroshige, public domain. Roof photo by Jan van der Wolf on Pexels.</sub>

@@ -1,0 +1,1 @@
+{ "name": "text-menu", "scenes": [ { "template": "menu", "text": "sample.txt" } ] }

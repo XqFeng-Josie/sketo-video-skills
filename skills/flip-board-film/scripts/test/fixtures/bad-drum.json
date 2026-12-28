@@ -1,0 +1,6 @@
+{
+  "name": "bad-drum",
+  "scenes": [
+    { "template": "departures", "pages": [ { "rows": [["08:42", "Zürich", "4", "On time"], ["09:05", "Porto · Campanhã", "2", "Boarding"]] } ] }
+  ]
+}

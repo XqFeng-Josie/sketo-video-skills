@@ -1,0 +1,5 @@
+{
+  "name": "low-contrast",
+  "palette": { "base": "ivory", "flap": "#D8D2C4", "ink": "#A39A8A" },
+  "scenes": [ { "template": "announcement", "pages": [ ["Open today"] ] } ]
+}
