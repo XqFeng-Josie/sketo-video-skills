@@ -4,7 +4,7 @@
 
 Free skills that teach Claude Code, Codex or Cursor to make a finished film. You write a sentence or two. You get an MP4 with sound.
 
-<a href="https://sketo.tech/skills?utm_source=github"><img src="media/hero.webp" width="100%" alt="Clips from six films: newspapers changing around one phrase, a heart being embroidered, a mountain rising out of a paper map, a snowman-like figure dancing on a fence, Hiroshige prints, and a star curve climbing"></a>
+<a href="https://sketo.tech/skills?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/d5632546c813de56d9a8d370879a1fdd-hero.webp" width="100%" alt="Clips from six films: newspapers changing around one phrase, a heart being embroidered, a mountain rising out of a paper map, a snowman-like figure dancing on a fence, Hiroshige prints, and a star curve climbing"></a>
 
 ## Quick start
 
@@ -42,72 +42,72 @@ Click a picture for the full films, with sound and the exact prompts that made t
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://sketo.tech/skills/embroidery-film?utm_source=github"><img src="media/embroidery-film.webp" width="100%" alt="Twelve small pictures, one for each month, are stitched on green cloth, then the words What a year"></a><br>
+      <a href="https://sketo.tech/skills/embroidery-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/7bebe176f52017040dcaadff484a69fe-embroidery-film.webp" width="100%" alt="Twelve small pictures, one for each month, are stitched on green cloth, then the words What a year"></a><br>
       <b><a href="skills/embroidery-film">embroidery-film</a></b><br>
       A greeting, a name or a logo, sewn one stitch at a time.
     </td>
     <td width="50%" valign="top">
-      <a href="https://sketo.tech/skills/raised-map-film?utm_source=github"><img src="media/raised-map-film.webp" width="100%" alt="Mount Hood rises out of a paper map, ski runs are drawn on it, and six named pins drop in"></a><br>
+      <a href="https://sketo.tech/skills/raised-map-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/2487a9a28b9f8b2b9ba23cf05ebce698-raised-map-film.webp" width="100%" alt="Mount Hood rises out of a paper map, ski runs are drawn on it, and six named pins drop in"></a><br>
       <b><a href="skills/raised-map-film">raised-map-film</a></b><br>
       A paper map rises into real mountains and tells your trip.
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://sketo.tech/skills/newspaper-match-cut?utm_source=github"><img src="media/newspaper-match-cut.webp" width="100%" alt="The words I'll start on Monday stay in place under yellow marker while the newspapers around them change"></a><br>
+      <a href="https://sketo.tech/skills/newspaper-match-cut?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/2297ca3c18d44b3de76b66e3ee30fd8e-newspaper-match-cut.webp" width="100%" alt="The words I'll start on Monday stay in place under yellow marker while the newspapers around them change"></a><br>
       <b><a href="skills/newspaper-match-cut">newspaper-match-cut</a></b><br>
       Your phrase holds still. The newspapers around it don't.
     </td>
     <td valign="top">
-      <a href="https://sketo.tech/skills/stick-figure-friends?utm_source=github"><img src="media/stick-figure-friends.webp" width="100%" alt="White stick figures dance on a roof, bump into each other on a wall and fish by the sea, drawn into real photos"></a><br>
+      <a href="https://sketo.tech/skills/stick-figure-friends?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/b6c73de77ecf36bdb291719a3dfe5cd7-stick-figure-friends.webp" width="100%" alt="White stick figures dance on a roof, bump into each other on a wall and fish by the sea, drawn into real photos"></a><br>
       <b><a href="skills/stick-figure-friends">stick-figure-friends</a></b><br>
       A little stick figure moves into your photos and dances to your song.
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://sketo.tech/skills/showreel-film?utm_source=github"><img src="media/showreel-film.webp" width="100%" alt="Details of Hiroshige prints follow each other, joined by one round shape, and end on the name Hiroshige"></a><br>
+      <a href="https://sketo.tech/skills/showreel-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/cc39baecb5b43882a206886a7d0b477d-showreel-film.webp" width="100%" alt="Details of Hiroshige prints follow each other, joined by one round shape, and end on the name Hiroshige"></a><br>
       <b><a href="skills/showreel-film">showreel-film</a></b><br>
       A folder of finished work becomes a reel, cut on the beat.
     </td>
     <td valign="top">
-      <a href="https://sketo.tech/skills/repo-history-film?utm_source=github"><img src="media/repo-history-film.webp" width="100%" alt="The words 25,000 stars, then the star curve of hyperfine climbing, then its commits as blue squares"></a><br>
+      <a href="https://sketo.tech/skills/repo-history-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/b182c829756ea82011954ffe5fd64dfc-repo-history-film.webp" width="100%" alt="The words 25,000 stars, then the star curve of hyperfine climbing, then its commits as blue squares"></a><br>
       <b><a href="skills/repo-history-film">repo-history-film</a></b><br>
       Your repo's commits, stars and people, for an anniversary or a year in review.
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://sketo.tech/skills/what-changed-film?utm_source=github"><img src="media/what-changed-film.webp" width="100%" alt="A password with a pound sign is refused, then accepted; a file that took 98 seconds takes 1.7"></a><br>
+      <a href="https://sketo.tech/skills/what-changed-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/10b620132665406f28fbee21615ceaa8-what-changed-film.webp" width="100%" alt="A password with a pound sign is refused, then accepted; a file that took 98 seconds takes 1.7"></a><br>
       <b><a href="skills/what-changed-film">what-changed-film</a></b><br>
       One code change, explained for people who don't read code.
     </td>
     <td valign="top">
-      <a href="https://sketo.tech/skills/one-take-app-teaser?utm_source=github"><img src="media/one-take-app-teaser.webp" width="100%" alt="The camera moves through the screens of a weaving app without a cut"></a><br>
+      <a href="https://sketo.tech/skills/one-take-app-teaser?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/682ed72069b41c12284a28376ed60e28-one-take-app-teaser.webp" width="100%" alt="The camera moves through the screens of a weaving app without a cut"></a><br>
       <b><a href="skills/one-take-app-teaser">one-take-app-teaser</a></b><br>
       Your app's screens as one unbroken camera move.
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://sketo.tech/skills/text-landscape?utm_source=github"><img src="media/text-landscape.webp" width="100%" alt="A small drawn rabbit walks across a page of text and stands on the words Step over"></a><br>
+      <a href="https://sketo.tech/skills/text-landscape?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/83b507423c2593c42bb9c6de04f0f711-text-landscape.webp" width="100%" alt="A small drawn rabbit walks across a page of text and stands on the words Step over"></a><br>
       <b><a href="skills/text-landscape">text-landscape</a></b><br>
       Your words become a little world, and someone lives in it.
     </td>
     <td valign="top">
-      <a href="https://sketo.tech/skills/photo-glide-edit?utm_source=github"><img src="media/photo-glide-edit.webp" width="100%" alt="Hiking photos glide past in golden light and end on the line Up where the air is thin"></a><br>
+      <a href="https://sketo.tech/skills/photo-glide-edit?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/0b0afc905e63944a1fee0789fd34e192-photo-glide-edit.webp" width="100%" alt="Hiking photos glide past in golden light and end on the line Up where the air is thin"></a><br>
       <b><a href="skills/photo-glide-edit">photo-glide-edit</a></b><br>
       Your photos glide past to your song, in golden light.
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://sketo.tech/skills/variety-show-captions?utm_source=github"><img src="media/variety-show-captions.webp" width="100%" alt="A cook tosses a flaming wok while captions such as Fire incoming bounce in"></a><br>
+      <a href="https://sketo.tech/skills/variety-show-captions?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/1e5e7c2bef904562857e419d2ded5394-variety-show-captions.webp" width="100%" alt="A cook tosses a flaming wok while captions such as Fire incoming bounce in"></a><br>
       <b><a href="skills/variety-show-captions">variety-show-captions</a></b><br>
       Bouncy variety-show captions on your own clip.
     </td>
     <td valign="top">
-      <a href="https://sketo.tech/skills/flip-board-film?utm_source=github"><img src="media/flip-board-film.webp" width="100%" alt="A departure board for trains in Portugal flips from on time to boarding"></a><br>
+      <a href="https://sketo.tech/skills/flip-board-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/84ea23ff83ede529f4cdba3c1ea0fd91-flip-board-film.webp" width="100%" alt="A departure board for trains in Portugal flips from on time to boarding"></a><br>
       <b><a href="skills/flip-board-film">flip-board-film</a></b><br>
       Your schedule or message on a clattering departure board.
     </td>

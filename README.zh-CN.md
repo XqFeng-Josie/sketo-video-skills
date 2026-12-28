@@ -4,7 +4,7 @@
 
 一组免费的 skill，教 Claude Code、Codex 或 Cursor 做出完整的短片。你写一两句话，拿到一个带声音的 MP4。
 
-<a href="https://sketo.tech/skills?utm_source=github"><img src="media/hero.webp" width="100%" alt="六支短片的片段：围着一句话不停更换的报纸、正在绣的红心、从纸地图上升起的山、在栅栏上跳舞的小人、歌川广重的版画、不断上升的星标曲线"></a>
+<a href="https://sketo.tech/skills?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/d5632546c813de56d9a8d370879a1fdd-hero.webp" width="100%" alt="六支短片的片段：围着一句话不停更换的报纸、正在绣的红心、从纸地图上升起的山、在栅栏上跳舞的小人、歌川广重的版画、不断上升的星标曲线"></a>
 
 ## 马上开始
 
@@ -42,72 +42,72 @@ npx skills add XqFeng-Josie/sketo-skills --skill raised-map-film --agent claude-
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://sketo.tech/skills/embroidery-film?utm_source=github"><img src="media/embroidery-film.webp" width="100%" alt="Twelve small pictures, one for each month, are stitched on green cloth, then the words What a year"></a><br>
+      <a href="https://sketo.tech/skills/embroidery-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/7bebe176f52017040dcaadff484a69fe-embroidery-film.webp" width="100%" alt="Twelve small pictures, one for each month, are stitched on green cloth, then the words What a year"></a><br>
       <b><a href="skills/embroidery-film">embroidery-film</a></b><br>
       把祝福、名字或 logo 一针一针绣出来。
     </td>
     <td width="50%" valign="top">
-      <a href="https://sketo.tech/skills/raised-map-film?utm_source=github"><img src="media/raised-map-film.webp" width="100%" alt="Mount Hood rises out of a paper map, ski runs are drawn on it, and six named pins drop in"></a><br>
+      <a href="https://sketo.tech/skills/raised-map-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/2487a9a28b9f8b2b9ba23cf05ebce698-raised-map-film.webp" width="100%" alt="Mount Hood rises out of a paper map, ski runs are drawn on it, and six named pins drop in"></a><br>
       <b><a href="skills/raised-map-film">raised-map-film</a></b><br>
       纸地图上升起真实的山，讲你的一段旅程。
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://sketo.tech/skills/newspaper-match-cut?utm_source=github"><img src="media/newspaper-match-cut.webp" width="100%" alt="The words I'll start on Monday stay in place under yellow marker while the newspapers around them change"></a><br>
+      <a href="https://sketo.tech/skills/newspaper-match-cut?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/2297ca3c18d44b3de76b66e3ee30fd8e-newspaper-match-cut.webp" width="100%" alt="The words I'll start on Monday stay in place under yellow marker while the newspapers around them change"></a><br>
       <b><a href="skills/newspaper-match-cut">newspaper-match-cut</a></b><br>
       你的一句话停在原地，周围的报纸不停地换。
     </td>
     <td valign="top">
-      <a href="https://sketo.tech/skills/stick-figure-friends?utm_source=github"><img src="media/stick-figure-friends.webp" width="100%" alt="White stick figures dance on a roof, bump into each other on a wall and fish by the sea, drawn into real photos"></a><br>
+      <a href="https://sketo.tech/skills/stick-figure-friends?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/b6c73de77ecf36bdb291719a3dfe5cd7-stick-figure-friends.webp" width="100%" alt="White stick figures dance on a roof, bump into each other on a wall and fish by the sea, drawn into real photos"></a><br>
       <b><a href="skills/stick-figure-friends">stick-figure-friends</a></b><br>
       一个火柴人住进你的照片，跟着你的歌跳舞。
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://sketo.tech/skills/showreel-film?utm_source=github"><img src="media/showreel-film.webp" width="100%" alt="Details of Hiroshige prints follow each other, joined by one round shape, and end on the name Hiroshige"></a><br>
+      <a href="https://sketo.tech/skills/showreel-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/cc39baecb5b43882a206886a7d0b477d-showreel-film.webp" width="100%" alt="Details of Hiroshige prints follow each other, joined by one round shape, and end on the name Hiroshige"></a><br>
       <b><a href="skills/showreel-film">showreel-film</a></b><br>
       把一文件夹作品剪成卡点短片。
     </td>
     <td valign="top">
-      <a href="https://sketo.tech/skills/repo-history-film?utm_source=github"><img src="media/repo-history-film.webp" width="100%" alt="The words 25,000 stars, then the star curve of hyperfine climbing, then its commits as blue squares"></a><br>
+      <a href="https://sketo.tech/skills/repo-history-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/b182c829756ea82011954ffe5fd64dfc-repo-history-film.webp" width="100%" alt="The words 25,000 stars, then the star curve of hyperfine climbing, then its commits as blue squares"></a><br>
       <b><a href="skills/repo-history-film">repo-history-film</a></b><br>
       把仓库的提交、星标和贡献者做成周年或年度短片。
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://sketo.tech/skills/what-changed-film?utm_source=github"><img src="media/what-changed-film.webp" width="100%" alt="A password with a pound sign is refused, then accepted; a file that took 98 seconds takes 1.7"></a><br>
+      <a href="https://sketo.tech/skills/what-changed-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/10b620132665406f28fbee21615ceaa8-what-changed-film.webp" width="100%" alt="A password with a pound sign is refused, then accepted; a file that took 98 seconds takes 1.7"></a><br>
       <b><a href="skills/what-changed-film">what-changed-film</a></b><br>
       把一次代码改动讲给不看代码的人听。
     </td>
     <td valign="top">
-      <a href="https://sketo.tech/skills/one-take-app-teaser?utm_source=github"><img src="media/one-take-app-teaser.webp" width="100%" alt="The camera moves through the screens of a weaving app without a cut"></a><br>
+      <a href="https://sketo.tech/skills/one-take-app-teaser?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/682ed72069b41c12284a28376ed60e28-one-take-app-teaser.webp" width="100%" alt="The camera moves through the screens of a weaving app without a cut"></a><br>
       <b><a href="skills/one-take-app-teaser">one-take-app-teaser</a></b><br>
       把 App 的几张界面拍成一个镜头到底。
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://sketo.tech/skills/text-landscape?utm_source=github"><img src="media/text-landscape.webp" width="100%" alt="A small drawn rabbit walks across a page of text and stands on the words Step over"></a><br>
+      <a href="https://sketo.tech/skills/text-landscape?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/83b507423c2593c42bb9c6de04f0f711-text-landscape.webp" width="100%" alt="A small drawn rabbit walks across a page of text and stands on the words Step over"></a><br>
       <b><a href="skills/text-landscape">text-landscape</a></b><br>
       你写的文字变成一个小世界，里面住着一个小人。
     </td>
     <td valign="top">
-      <a href="https://sketo.tech/skills/photo-glide-edit?utm_source=github"><img src="media/photo-glide-edit.webp" width="100%" alt="Hiking photos glide past in golden light and end on the line Up where the air is thin"></a><br>
+      <a href="https://sketo.tech/skills/photo-glide-edit?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/0b0afc905e63944a1fee0789fd34e192-photo-glide-edit.webp" width="100%" alt="Hiking photos glide past in golden light and end on the line Up where the air is thin"></a><br>
       <b><a href="skills/photo-glide-edit">photo-glide-edit</a></b><br>
       你的照片伴着歌滑过，像傍晚的光。
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://sketo.tech/skills/variety-show-captions?utm_source=github"><img src="media/variety-show-captions.webp" width="100%" alt="A cook tosses a flaming wok while captions such as Fire incoming bounce in"></a><br>
+      <a href="https://sketo.tech/skills/variety-show-captions?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/1e5e7c2bef904562857e419d2ded5394-variety-show-captions.webp" width="100%" alt="A cook tosses a flaming wok while captions such as Fire incoming bounce in"></a><br>
       <b><a href="skills/variety-show-captions">variety-show-captions</a></b><br>
       给你的视频加上会蹦的综艺花字。
     </td>
     <td valign="top">
-      <a href="https://sketo.tech/skills/flip-board-film?utm_source=github"><img src="media/flip-board-film.webp" width="100%" alt="A departure board for trains in Portugal flips from on time to boarding"></a><br>
+      <a href="https://sketo.tech/skills/flip-board-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/84ea23ff83ede529f4cdba3c1ea0fd91-flip-board-film.webp" width="100%" alt="A departure board for trains in Portugal flips from on time to boarding"></a><br>
       <b><a href="skills/flip-board-film">flip-board-film</a></b><br>
       把行程或一句话放上翻牌式出发看板。
     </td>
