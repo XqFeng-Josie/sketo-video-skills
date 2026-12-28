@@ -1,0 +1,4 @@
+[
+  { "kind": "text", "role": "head", "text": "2023 – 2026", "x0": 1700, "y0": 84, "x1": 1824, "y1": 110, "size": 30, "fg": "#22261E" },
+  { "kind": "text", "role": "source", "text": "Source: stars over time · read 2026-12-13", "x0": 96, "y0": 980, "x1": 900, "y1": 1008, "size": 30, "fg": "#55574C" }
+]

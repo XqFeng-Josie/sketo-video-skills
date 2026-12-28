@@ -1,0 +1,1 @@
+{ "history": "quillmark.history.json", "scenes": [ { "plate": "title", "seconds": 5, "kicker": "Three years of", "name": "quillmark" }, { "plate": "gridWeeks", "seconds": 8, "headline": "6,200 commits, one square a week" } ] }

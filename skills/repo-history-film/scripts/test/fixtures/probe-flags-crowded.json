@@ -1,0 +1,8 @@
+[
+  { "kind": "meta", "name": "content", "x0": 80, "y0": 600, "x1": 1000, "y1": 1480 },
+  { "kind": "meta", "name": "flags", "placed": 2, "total": 3 },
+  { "kind": "meta", "name": "flag", "x0": 330, "y0": 1210, "x1": 640, "y1": 1300 },
+  { "kind": "meta", "name": "flag", "x0": 330, "y0": 1304, "x1": 640, "y1": 1394 },
+  { "kind": "text", "role": "numeral", "text": "10.4.0", "x0": 330, "y0": 1215, "x1": 520, "y1": 1260, "size": 60, "fg": "#2B211C", "src": "git tag v10.4.0" },
+  { "kind": "art", "name": "axis", "x0": 196, "y0": 1200, "x1": 212, "y1": 1420, "under": true }
+]

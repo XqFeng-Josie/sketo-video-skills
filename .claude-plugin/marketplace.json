@@ -1,0 +1,22 @@
+{
+  "name": "sketo",
+  "owner": { "name": "Sketo" },
+  "description": "Free agent skills that make finished films, slides, pictures and web pages",
+  "plugins": [
+    {
+      "name": "video-skills",
+      "source": "./",
+      "strict": false,
+      "description": "Skills that make finished films: embroidery, paper maps that rise into mountains, newspaper match cuts, stick figures in your photos, showreels, and a repo's history",
+      "homepage": "https://sketo.tech/skills?utm_source=github",
+      "skills": [
+        "./skills/embroidery-film",
+        "./skills/raised-map-film",
+        "./skills/newspaper-match-cut",
+        "./skills/stick-figure-friends",
+        "./skills/showreel-film",
+        "./skills/repo-history-film"
+      ]
+    }
+  ]
+}

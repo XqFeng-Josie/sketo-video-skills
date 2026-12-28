@@ -1,0 +1,157 @@
+# Sketo skills
+
+**English** | [简体中文](README.zh-CN.md)
+
+Free skills that teach Claude Code, Codex or Cursor to make a finished film. You write a sentence or two. You get an MP4 with sound.
+
+<a href="https://sketo.tech/skills?utm_source=github"><img src="media/hero.webp" width="100%" alt="Clips from six films: newspapers changing around one phrase, a heart being embroidered, a mountain rising out of a paper map, a snowman-like figure dancing on a fence, Hiroshige prints, and a star curve climbing"></a>
+
+## Quick start
+
+Paste this to your agent:
+
+```text
+Install the newspaper-match-cut skill from https://github.com/XqFeng-Josie/sketo-skills
+and make a newspaper match cut on "it works on my machine".
+```
+
+Or install from a terminal, and pick the skills you want:
+
+```sh
+npx skills add XqFeng-Josie/sketo-skills
+```
+
+<details>
+<summary>One skill without questions, or all of them as a Claude Code plugin</summary>
+
+```sh
+npx skills add XqFeng-Josie/sketo-skills --skill raised-map-film --agent claude-code -y
+```
+
+```text
+/plugin marketplace add XqFeng-Josie/sketo-skills
+/plugin install video-skills@sketo
+```
+
+</details>
+
+## The films
+
+Click a picture for the full films, with sound and the exact prompts that made them.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://sketo.tech/skills/embroidery-film?utm_source=github"><img src="media/embroidery-film.webp" width="100%" alt="Twelve small pictures, one for each month, are stitched on green cloth, then the words What a year"></a><br>
+      <b><a href="skills/embroidery-film">embroidery-film</a></b><br>
+      A greeting, a name or a logo, sewn one stitch at a time.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://sketo.tech/skills/raised-map-film?utm_source=github"><img src="media/raised-map-film.webp" width="100%" alt="Mount Hood rises out of a paper map, ski runs are drawn on it, and six named pins drop in"></a><br>
+      <b><a href="skills/raised-map-film">raised-map-film</a></b><br>
+      A paper map rises into real mountains and tells your trip.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/newspaper-match-cut?utm_source=github"><img src="media/newspaper-match-cut.webp" width="100%" alt="The words I'll start on Monday stay in place under yellow marker while the newspapers around them change"></a><br>
+      <b><a href="skills/newspaper-match-cut">newspaper-match-cut</a></b><br>
+      Your phrase holds still. The newspapers around it don't.
+    </td>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/stick-figure-friends?utm_source=github"><img src="media/stick-figure-friends.webp" width="100%" alt="White stick figures dance on a roof, bump into each other on a wall and fish by the sea, drawn into real photos"></a><br>
+      <b><a href="skills/stick-figure-friends">stick-figure-friends</a></b><br>
+      A little stick figure moves into your photos and dances to your song.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/showreel-film?utm_source=github"><img src="media/showreel-film.webp" width="100%" alt="Details of Hiroshige prints follow each other, joined by one round shape, and end on the name Hiroshige"></a><br>
+      <b><a href="skills/showreel-film">showreel-film</a></b><br>
+      A folder of finished work becomes a reel, cut on the beat.
+    </td>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/repo-history-film?utm_source=github"><img src="media/repo-history-film.webp" width="100%" alt="The words 25,000 stars, then the star curve of hyperfine climbing, then its commits as blue squares"></a><br>
+      <b><a href="skills/repo-history-film">repo-history-film</a></b><br>
+      Your repo's commits, stars and people, for an anniversary or a year in review.
+    </td>
+  </tr>
+</table>
+
+There are more free skills for slides, posters and web pages at [sketo.tech](https://sketo.tech/skills?utm_source=github). They'll move in here too.
+
+## Things to ask for
+
+```text
+Embroider "Happy birthday, Mum" on dark blue cloth, with poppies growing out of the words.
+```
+
+```text
+Make a map film of our hike up Mount Rainier. The track is in rainier.gpx.
+We turned back once, in 2019. This time we didn't.
+```
+
+```text
+Put a stick figure on the roof in roof.jpg and make it dance to song.m4a.
+```
+
+```text
+Make a year in review of this repo, wide and vertical.
+```
+
+Every skill can draw still pictures first, in a few minutes or less. Ask to see them, change what you like, and then let it make the film.
+
+## What you need
+
+- Node.js 22 or newer, FFmpeg, and Chrome, Chromium or Edge.
+- For `embroidery-film` and `raised-map-film`: Blender. If you don't have it, the first run shows you the one command that installs it (255 MB).
+- For `repo-history-film`: git, and the GitHub CLI, signed in, if you want the star curve.
+
+## Questions
+
+<details>
+<summary>Does it cost anything?</summary>
+
+The skills are free, and the films are drawn on your own computer. You don't need an API key or a Sketo account. Your agent uses its normal tokens while it works.
+
+</details>
+
+<details>
+<summary>How long does a film take?</summary>
+
+The two Blender films, embroidery and raised map, take 10 to 30 minutes on a laptop. The others take one to five.
+
+</details>
+
+<details>
+<summary>Is this AI video?</summary>
+
+No. Your agent writes the plan and the words, and ordinary code draws every frame. So the letters are real letters, and you can change one word and build the film again.
+
+</details>
+
+<details>
+<summary>Can I use the films for work?</summary>
+
+Yes. They're yours, and you don't have to credit anyone. Your own photos, songs and logos stay your responsibility.
+
+</details>
+
+<details>
+<summary>Is it safe to install?</summary>
+
+These skills run scripts on your machine, so have a look at the code first. That goes for any skill, not just these.
+
+</details>
+
+## License
+
+Free to use, at work too. It isn't an open source license, though: please don't republish the skills themselves or sell them on. The full text is in [LICENSE.md](LICENSE.md). Fonts and one Blender script have licenses of their own, listed in each skill's `NOTICE.md`.
+
+## About
+
+Sketo is a personal project. All the skills, free and paid, are at [sketo.tech](https://sketo.tech/?utm_source=github).
+
+If a film comes out ugly, [open an issue](https://github.com/XqFeng-Josie/sketo-skills/issues) and attach a frame. Ugly counts as a bug here. If there's a film you wish existed, tell me there too.
+
+<sub>The people in the pictures above are made up. The mountain, the prints and the repo are real. Map data © OpenStreetMap contributors, terrain from the U.S. Geological Survey. Prints by Utagawa Hiroshige, public domain. Roof photo by Jan van der Wolf on Pexels.</sub>

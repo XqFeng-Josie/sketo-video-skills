@@ -1,0 +1,5 @@
+[
+  { "kind": "text", "role": "label", "text": "1.4.0", "x0": 600, "y0": 620, "x1": 680, "y1": 648, "size": 30, "fg": "#963D22", "src": "git tag v1.4.0" },
+  { "kind": "text", "role": "label", "text": "1.4.1", "x0": 640, "y0": 622, "x1": 720, "y1": 650, "size": 30, "fg": "#963D22", "src": "git tag v1.4.1" },
+  { "kind": "art", "name": "ring", "x0": 560, "y0": 610, "x1": 610, "y1": 660 }
+]
