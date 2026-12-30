@@ -1,0 +1,18 @@
+{
+  "title": "Launch story template",
+  "lang": "en",
+  "footer": "Product launch",
+  "style": { "palette": "bone", "density": "speaker" },
+  "slides": [
+    { "layout": "title", "kicker": "Product launch", "title": "Say the **promise** in one line", "subtitle": "One sentence on what changes for the customer, and when.", "notes": "The promise, not the feature name. Keep the title under eight words if you can." },
+    { "layout": "statement", "kicker": "The problem", "text": "Describe the moment the customer feels the problem, in their words.", "notes": "One concrete scene beats a market statistic here." },
+    { "layout": "bignumber", "kicker": "Why it matters", "number": "61%", "label": "The one number that proves the problem is common", "notes": "Only a number the user gave you. Say where it comes from in a footnote." },
+    { "layout": "section", "number": "01", "kicker": "What we built", "title": "Name the change in five words" },
+    { "layout": "columns", "title": "How it works", "items": [ { "title": "Step one", "body": "What the customer does." }, { "title": "Step two", "body": "What the product does for them." }, { "title": "Step three", "body": "What they get, and how fast." } ], "steps": true },
+    { "layout": "mosaic", "kicker": "Pilot results", "title": "The pilot in numbers", "items": [ { "title": "Headline result", "value": "8 sec", "body": "The number the launch hangs on." }, { "title": "Adoption", "value": "47%", "body": "How many people used it." }, { "title": "Repeat use", "value": "3.2x", "body": "Whether they came back." } ], "statement": "One line on what did not go wrong.", "notes": "Up to four items and one statement. The first item with a value gets the big field tile." },
+    { "layout": "bars", "title": "Usage week by week", "unit": "uses", "data": [ { "label": "Week 1", "value": 310 }, { "label": "Week 2", "value": 520 }, { "label": "Week 3", "value": 760 } ], "notes": "Real data only." },
+    { "layout": "quote", "text": "A customer's own words about the first time it worked.", "who": "Name, role, pilot customer" },
+    { "layout": "timeline", "title": "Rollout plan", "items": [ { "when": "Mar 3", "what": "First market" }, { "when": "Mar 24", "what": "Second wave" }, { "when": "May 5", "what": "Everyone" } ], "steps": true },
+    { "layout": "closing", "title": "Ship it on **the date**", "subtitle": "Who signs off, and by when.", "contact": "launch-team@example.com" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Craft fixture",
+  "lang": "en",
+  "footer": "Riverside Tenants Union",
+  "brand": false,
+  "slides": [
+    { "layout": "title", "kicker": "no more cold winters", "title": "Fix the heating first", "subtitle": "A short cover whose aside sits beside the last line." },
+    { "layout": "title", "title": "Rent strike ballot", "kicker": "every vote counts" },
+    { "layout": "agenda", "items": ["Why we are here", "What the landlord owes", "How the ballot works"] },
+    { "layout": "section", "title": "The repairs", "kicker": "by the numbers" },
+    { "layout": "statement", "text": "Forty flats went a whole winter without heat.", "kicker": "that's the problem" },
+    { "layout": "columns", "title": "Two demands", "items": [{ "title": "Heat by October", "body": "Every boiler in the block serviced and working before the first frost." }, { "title": "Rent held", "body": "No rise until the repairs list is signed off by the tenants' committee." }] },
+    { "layout": "bignumber", "kicker": "flats without heat", "number": "40", "label": "of the 112 flats in Alder Court, for eleven weeks last winter." },
+    { "layout": "stats", "title": "The block", "items": [{ "value": "112", "label": "flats" }, { "value": "38", "label": "children" }, { "value": "11 wks", "label": "without heat" }] },
+    { "layout": "bars", "title": "Repairs reported", "unit": "reports", "data": [{ "label": "Heating", "value": 64, "highlight": true }, { "label": "Damp", "value": 41 }, { "label": "Lifts", "value": 18 }] },
+    { "layout": "bars", "title": "Change on last year", "unit": "%", "data": [{ "label": "Heating", "value": 30 }, { "label": "Lifts", "value": -12 }, { "label": "Damp", "value": 8 }] },
+    { "layout": "line", "title": "Members by month", "data": [{ "label": "Jan", "value": 40 }, { "label": "Feb", "value": 58 }, { "label": "Mar", "value": 77 }, { "label": "Apr", "value": 96 }] },
+    { "layout": "timeline", "title": "The plan", "items": [{ "when": "May", "what": "Ballot every flat" }, { "when": "June", "what": "Deliver the demands" }, { "when": "Oct", "what": "Heat on" }] },
+    { "layout": "process", "title": "How the ballot works", "items": [{ "title": "Sign up", "body": "One vote a flat." }, { "title": "Vote", "body": "Paper or online, by 30 May." }, { "title": "Count", "body": "Two members and an observer." }] },
+    { "layout": "comparison", "title": "Before and after the ballot", "left": { "title": "Today", "items": ["Heating fixed: 11 weeks", "Repairs log: none", "Rent: up 6%"] }, "right": { "title": "Yes vote", "items": ["Heating fixed: 48 hours", "Repairs log: public", "Rent: frozen"] } },
+    { "layout": "quote", "text": "My kids did homework in their coats.", "who": "Dana Okoro, flat 14" },
+    { "layout": "team", "title": "Your committee", "items": [{ "name": "Dana Okoro", "role": "Chair" }, { "name": "Luis Ferreira", "role": "Treasurer" }] },
+    { "layout": "placard", "text": "Heat. Now.", "kicker": "sign the ballot", "points": ["Ballot boxes in the lobby until 30 May."], "ribbon": "Riverside Tenants Union" },
+    { "layout": "closing", "title": "Vote yes by 30 May", "subtitle": "Ballot papers in every letterbox.", "contact": "ballot@riverside-tenants.example" }
+  ]
+}

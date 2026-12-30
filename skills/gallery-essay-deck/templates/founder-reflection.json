@@ -1,0 +1,130 @@
+{
+  "title": "Founder's reflection story template: every name, date and figure here is an example, replace them all",
+  "lang": "en",
+  "footer": "Business name · A letter to our customers",
+  "style": {
+    "palette": "damson",
+    "fonts": "salon",
+    "density": "reading"
+  },
+  "slides": [
+    {
+      "layout": "title",
+      "kicker": "A letter to our customers",
+      "title": "Ten years of *the business*",
+      "subtitle": "What a small business learned in its first decade, and what it will do with the next.",
+      "body": "When and where this was first said or written, and who it is for."
+    },
+    {
+      "layout": "statement",
+      "text": "How it started, in two plain sentences: what you had, and why people came back.",
+      "body": "The detail that only a founder would remember about the first year."
+    },
+    {
+      "layout": "wall-label",
+      "kicker": "Kept from the first day",
+      "text": "The first sale, the first letter or the first review, quoted exactly as it was written.",
+      "who": "The object you kept",
+      "lines": [
+        "Its date, with the weekday checked",
+        "What it is made of"
+      ],
+      "provenance": "Where it has been since: a drawer, a frame, a wall behind the counter.",
+      "comment": "One line on why you still keep it."
+    },
+    {
+      "layout": "line",
+      "title": "Sales each year",
+      "data": [
+        {
+          "label": "2016",
+          "value": 4100
+        },
+        {
+          "label": "2018",
+          "value": 7900
+        },
+        {
+          "label": "2020",
+          "value": 6100
+        },
+        {
+          "label": "2022",
+          "value": 11200
+        },
+        {
+          "label": "2024",
+          "value": 12600
+        },
+        {
+          "label": "2025",
+          "value": 14800
+        }
+      ],
+      "body": "What the dip and the climb were, in one sentence each."
+    },
+    {
+      "layout": "bignumber",
+      "number": "61%",
+      "label": "of last year's sales came from customers of five years or more",
+      "body": "What that number means for the business."
+    },
+    {
+      "layout": "bullets",
+      "title": "What we got wrong",
+      "items": [
+        "The first mistake, and what it cost.",
+        "The second mistake, and who told us.",
+        "The third mistake, and how we fixed it."
+      ],
+      "body": "Why none of them closed the business."
+    },
+    {
+      "layout": "team",
+      "title": "Who runs it now",
+      "items": [
+        {
+          "name": "First Person",
+          "role": "Founder"
+        },
+        {
+          "name": "Second Person",
+          "role": "Manager"
+        },
+        {
+          "name": "Third Person",
+          "role": "Their part of the work"
+        }
+      ]
+    },
+    {
+      "layout": "section",
+      "kicker": "Part two",
+      "title": "The next ten years"
+    },
+    {
+      "layout": "columns",
+      "title": "Three promises",
+      "items": [
+        {
+          "title": "A first promise",
+          "body": "What will change, from when, and who it is for."
+        },
+        {
+          "title": "A second promise",
+          "body": "Another, with the date it starts."
+        },
+        {
+          "title": "A third promise",
+          "body": "The one the team is proudest of."
+        }
+      ]
+    },
+    {
+      "layout": "closing",
+      "title": "Thank you for coming back",
+      "subtitle": "The next date people can come to, with its weekday checked.",
+      "contact": "letters@business.example.org"
+    }
+  ]
+}

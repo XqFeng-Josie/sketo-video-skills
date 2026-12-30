@@ -1,0 +1,108 @@
+{
+  "title": "Tidepool sticker-card conformance",
+  "lang": "en",
+  "style": {
+    "density": "reading"
+  },
+  "footer": "Figures are illustrative.",
+  "brand": false,
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Signature layouts at their limits",
+      "subtitle": "Every field at its maximum."
+    },
+    {
+      "layout": "sticker-card",
+      "text": "At night, the flow is clearly the clearest sign of a hidden leak. The sensor clips onto the main pipe in ten quiet minutes flat, learns the normal pattern of every building over two weeks and alerts the right person with a likely cause attached.",
+      "stickers": [
+        {
+          "shape": "burst",
+          "word": "Fewer alarms"
+        },
+        {
+          "shape": "label",
+          "word": "Pilot result"
+        },
+        {
+          "shape": "bubble",
+          "word": "Quiet nights"
+        }
+      ],
+      "kicker": "Pilot results from forty office buildings",
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Water use fell by a fifth. Costs fall as volume grows. It just works. Early warning changes the whole job. Small fixes found early prevent large repairs later. Customers keep the system because it pays for itself. Reports are short. The team reviews every anomaly before the customer sees it. Good data beats good intentions. Leaks show up within minutes."
+    },
+    {
+      "layout": "sticker-card",
+      "text": "At night, the flow is clearly the clearest sign of a hidden leak. The sensor clips onto the main pipe in ten quiet minutes flat, learns the normal pattern of every building over two weeks and alerts the right person with a likely cause attached.",
+      "stickers": [
+        {
+          "shape": "badge",
+          "word": "Installed"
+        },
+        {
+          "shape": "arrow",
+          "word": "Ten minutes"
+        },
+        {
+          "shape": "dot",
+          "word": "-20%"
+        }
+      ],
+      "kicker": "Pilot results from forty office buildings",
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Water use fell by a fifth. Costs fall as volume grows. It just works. Early warning changes the whole job. Small fixes found early prevent large repairs later. Customers keep the system because it pays for itself. Reports are short. The team reviews every anomaly before the customer sees it. Good data beats good intentions. Leaks show up within minutes."
+    },
+    {
+      "layout": "sticker-card",
+      "text": "At night, the flow is clearly the clearest sign of a hidden leak. The sensor clips onto the main pipe in ten quiet minutes flat, learns the normal pattern of every building over two weeks and alerts the right person with a likely cause attached.",
+      "stickers": [
+        {
+          "shape": "burst",
+          "icon": "star"
+        },
+        {
+          "shape": "heart"
+        },
+        {
+          "shape": "bolt"
+        }
+      ],
+      "kicker": "Pilot results from forty office buildings",
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Water use fell by a fifth. Costs fall as volume grows. It just works. Early warning changes the whole job. Small fixes found early prevent large repairs later. Customers keep the system because it pays for itself. Reports are short. The team reviews every anomaly before the customer sees it. Good data beats good intentions. Leaks show up within minutes."
+    },
+    {
+      "layout": "sticker-card",
+      "text": "At night, the flow is clearly the clearest sign of a hidden leak. The sensor clips onto the main pipe in ten quiet minutes flat, learns the normal pattern of every building over two weeks and alerts the right person with a likely cause attached.",
+      "stickers": [
+        {
+          "shape": "label",
+          "word": "Twelve chars"
+        }
+      ]
+    },
+    {
+      "layout": "sticker-card",
+      "text": "At night, the flow is clearly the clearest sign of a hidden leak. The sensor clips onto the main pipe in ten quiet minutes flat, learns the normal pattern of every building over two weeks and alerts the right person with a likely cause attached.",
+      "stickers": [
+        {
+          "shape": "dot",
+          "icon": "smile"
+        },
+        {
+          "shape": "bubble"
+        }
+      ]
+    },
+    {
+      "layout": "sticker-card",
+      "text": "Small fixes, found early."
+    },
+    {
+      "layout": "closing",
+      "title": "Thank you"
+    }
+  ]
+}

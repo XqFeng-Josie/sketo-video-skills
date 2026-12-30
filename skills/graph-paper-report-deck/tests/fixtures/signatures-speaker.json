@@ -1,0 +1,154 @@
+{
+  "title": "Square index limits",
+  "lang": "en",
+  "style": {
+    "density": "speaker"
+  },
+  "footer": "Fixture",
+  "brand": false,
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Square indexes at their limits",
+      "subtitle": "Every field at its maximum."
+    },
+    {
+      "layout": "section",
+      "title": "Counted in grid squares"
+    },
+    {
+      "layout": "square-index",
+      "kicker": "keep shoppers coming back to the",
+      "title": "coming back to the high street long after the *next*",
+      "of": 16,
+      "data": [
+        {
+          "label": "Repair counters!",
+          "value": 15,
+          "note": "Repair counters keep shoppers coming back"
+        },
+        {
+          "label": "Tool libraries!!",
+          "value": 12,
+          "note": "counters keep shoppers coming back to"
+        },
+        {
+          "label": "Quiet hours here",
+          "value": 9,
+          "note": "keep shoppers coming back to the"
+        },
+        {
+          "label": "Paper packaging!",
+          "value": 6,
+          "note": "shoppers coming back to the high"
+        },
+        {
+          "label": "Rooms for hire!!",
+          "value": 3,
+          "note": "coming back to the high street"
+        },
+        {
+          "label": "Refill stations!",
+          "value": 0,
+          "note": "back to the high street long"
+        }
+      ],
+      "footnote": "counters keep shoppers coming back to the high street long after the sale closes and the shelves empty out Repair"
+    },
+    {
+      "layout": "square-index",
+      "title": "What shops *borrow* next",
+      "kicker": "Five signals for 2027",
+      "of": 12,
+      "data": [
+        {
+          "label": "Repair counters",
+          "value": 11,
+          "note": "Retailers fix what they sold."
+        },
+        {
+          "label": "Rooms by the hr",
+          "value": 9,
+          "note": "One room: café, studio, class."
+        },
+        {
+          "label": "Tool libraries",
+          "value": 8,
+          "note": "Borrowed drills, not bought ones."
+        },
+        {
+          "label": "Quiet hours",
+          "value": 6,
+          "note": "Lights and music down at night."
+        },
+        {
+          "label": "Paper packaging",
+          "value": 5.5,
+          "note": "Moulded pulp in place of foam."
+        }
+      ]
+    },
+    {
+      "layout": "square-index",
+      "title": "Yes",
+      "data": [
+        {
+          "label": "A",
+          "value": 2
+        },
+        {
+          "label": "Extraordinarily",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "layout": "square-index",
+      "title": "Revenue by shop, *thousands*",
+      "unit": "£k",
+      "data": [
+        {
+          "label": "Leeds",
+          "value": 342.5,
+          "highlight": true
+        },
+        {
+          "label": "York",
+          "value": 118
+        },
+        {
+          "label": "Hull",
+          "value": 64
+        },
+        {
+          "label": "Bradford",
+          "value": 12.25
+        }
+      ]
+    },
+    {
+      "layout": "square-index",
+      "kicker": "keep shoppers coming back to the",
+      "title": "Two rows with a long headline of ten words",
+      "of": 16,
+      "data": [
+        {
+          "label": "Repair counters!",
+          "value": 15,
+          "note": "Repair counters keep shoppers coming back"
+        },
+        {
+          "label": "Tool libraries!!",
+          "value": 12,
+          "note": "counters keep shoppers coming back to"
+        }
+      ],
+      "footnote": "counters keep shoppers coming back to the high street long after the sale closes and the shelves empty out Repair"
+    },
+    {
+      "layout": "closing",
+      "title": "Done",
+      "contact": "team@example.com"
+    }
+  ]
+}

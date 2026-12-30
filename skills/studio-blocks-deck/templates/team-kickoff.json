@@ -1,0 +1,18 @@
+{
+  "title": "Team kickoff story template",
+  "lang": "en",
+  "footer": "Internal",
+  "style": { "palette": "night", "fonts": "syne", "density": "speaker" },
+  "slides": [
+    { "layout": "title", "kicker": "Kickoff · date", "title": "The attitude of the project in three words", "subtitle": "What this kickoff covers and who it is for." },
+    { "layout": "agenda", "items": ["Where we are", "The idea", "The kit", "House rules", "Who does what"] },
+    { "layout": "bignumber", "kicker": "Last time", "number": "18,400", "label": "The result the team is proud of, in one line", "notes": "A number from last year's report." },
+    { "layout": "statement", "kicker": "This year's idea", "text": "The idea in one sentence that everyone on the team can repeat." },
+    { "layout": "stacked-blocks", "kicker": "The kit", "title": "The layers of the kit", "items": [ { "title": "Colours", "body": "What each colour belongs to." }, { "title": "Type", "body": "The headline face and how big it goes." }, { "title": "Layouts", "body": "The one arrangement everything starts from." }, { "title": "Variants", "body": "Dark, small and moving versions." } ], "steps": true },
+    { "layout": "bullets", "title": "House rules", "items": ["A rule about colour", "A rule about type", "A rule about photos", "A rule about access"], "steps": true },
+    { "layout": "process", "title": "How a piece gets made", "items": [ { "title": "Brief", "body": "Who asks, and with what." }, { "title": "Draft", "body": "Who makes it, from which files." }, { "title": "Check", "body": "Who checks it, and how fast." }, { "title": "Ship", "body": "Where the files go." } ], "steps": true },
+    { "layout": "timeline", "title": "Milestones", "items": [ { "when": "Jan", "what": "Kit finished" }, { "when": "Mar", "what": "First campaign" }, { "when": "Jun", "what": "The event" } ], "steps": true },
+    { "layout": "team", "title": "Who does what", "items": [ { "name": "Jo Marsh", "role": "Creative director" }, { "name": "Dev Patel", "role": "Posters" }, { "name": "Ines Duarte", "role": "Signs" } ] },
+    { "layout": "closing", "title": "The rallying line", "subtitle": "Where the working session happens next.", "contact": "team@example.com" }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Research readout story template",
+  "lang": "en",
+  "footer": "Product · Research readout",
+  "style": { "palette": "oat", "fonts": "soft", "density": "speaker" },
+  "slides": [
+    { "layout": "title", "kicker": "Research readout · Month Year", "title": "Say what people **want** in one line", "subtitle": "How many interviews, sessions or sign-ups this rests on.", "notes": "The finding, not the method. Under ten words if you can." },
+    { "layout": "agenda", "items": ["The number that started this", "How people talk about it", "Where they get stuck", "What we will change", "What the test showed"] },
+    { "layout": "bignumber", "kicker": "Why we looked", "number": "61%", "label": "The one number that shows the problem is common", "notes": "Only a number the user gave you. Say where it comes from in a footnote." },
+    { "layout": "tag-cloud", "kicker": "From the interviews", "title": "How people describe it, in their own words", "items": ["Most said", "Second", "Third", "Fourth"], "extra": ["Quieter word", "Another", "Hopeful word"], "notes": "5 to 12 short tags. items are the heavy ones; extra are lighter; weights (1 to 3) set each pill by hand." },
+    { "layout": "bars", "title": "Where people stop", "unit": "people", "data": [ { "label": "Step one", "value": 3180 }, { "label": "Step two", "value": 2410 }, { "label": "Step three", "value": 1240 } ], "notes": "Real counts only." },
+    { "layout": "quote", "text": "One participant's exact words about the moment it went wrong.", "who": "First name, role, interview number" },
+    { "layout": "comparison", "title": "What we do now, and what people asked for", "left": { "title": "Today", "items": ["What happens first", "What we ask for"] }, "right": { "title": "What they asked for", "items": ["What they wanted first", "What they would give"] } },
+    { "layout": "process", "title": "The new flow", "items": [ { "title": "Step one", "body": "What the person does." }, { "title": "Step two", "body": "What the product does for them." }, { "title": "Step three", "body": "What they get." } ], "steps": true },
+    { "layout": "stats", "title": "The prototype test", "items": [ { "value": "78%", "label": "finished, against the old rate" }, { "value": "4 min", "label": "median time" }, { "value": "0", "label": "asked for help" } ] },
+    { "layout": "timeline", "title": "Rollout", "items": [ { "when": "Date", "what": "Design freeze" }, { "when": "Date", "what": "Beta to a small share" }, { "when": "Date", "what": "Everyone" } ] },
+    { "layout": "closing", "title": "The **decision** we need", "subtitle": "Who signs off, and by when.", "contact": "team@example.com" }
+  ]
+}

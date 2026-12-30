@@ -1,0 +1,357 @@
+{
+  "title": "Tidepool conformance deck",
+  "lang": "en",
+  "style": {
+    "density": "speaker"
+  },
+  "footer": "Figures are illustrative.",
+  "brand": false,
+  "slides": [
+    {
+      "layout": "title",
+      "kicker": "Seed round for commercial water monitoring",
+      "title": "Leaks show up within minutes. Reports are short. Fewer surprises, calmer weekends.",
+      "subtitle": "A running valve can waste thousands of litres a day. Managers see one page per building, never a wall of charts. Reports are short.",
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "agenda",
+      "items": [
+        "Leaks show up within minutes. Reports are short.",
+        "Reports are short. Good data beats good intentions.",
+        "Clear owners, clear next steps. It just works.",
+        "Simple tools get used. Fewer surprises, calmer weekends.",
+        "It just works. Ship small, learn fast, repeat.",
+        "Fewer surprises, calmer weekends. Simple tools get used."
+      ],
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "section",
+      "number": "02",
+      "kicker": "Seed round for commercial water monitoring",
+      "title": "Trust is built one alert at a time.",
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "statement",
+      "kicker": "Seed round for commercial water monitoring",
+      "text": "Night flow is the clearest sign of a hidden leak. The sensor clips onto the main pipe in ten minutes. Ship small, learn fast, repeat.",
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "bullets",
+      "title": "Four forces behind the shift",
+      "items": [
+        "Pilot sites recovered their cost within the first quarter. Good data beats good intentions.",
+        "The team reviews every anomaly before the customer sees it. Simple tools get used.",
+        "Night flow is the clearest sign of a hidden leak. Simple tools get used.",
+        "It just works. Reports are short. Small fixes found early prevent large repairs later.",
+        "We measured results across forty offices over two winters. Costs fall as volume grows.",
+        "Night flow is the clearest sign of a hidden leak. Fewer surprises, calmer weekends."
+      ],
+      "steps": true,
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "columns",
+      "title": "Clip on, learn, alert",
+      "items": [
+        {
+          "title": "Clip on in ten quiet minutes",
+          "body": "Customers keep the system because it pays for itself. Reports are short. Fewer surprises, calmer weekends. The sensor clips onto the main pipe in ten minutes. Simple tools get used."
+        },
+        {
+          "title": "Learn normal use within just weeks",
+          "body": "Costs fall as volume grows. Ship small, learn fast, repeat. Water use fell by a fifth. Good data beats good intentions. Customers keep the system because it pays for itself."
+        },
+        {
+          "title": "Alert the right person right away",
+          "body": "Customers keep the system because it pays for itself. Installation needs no plumber and no shutdown of the building. Fewer surprises, calmer weekends. Simple tools get used. Reports are short."
+        },
+        {
+          "title": "Fix leaks long before the bill",
+          "body": "Managers see one page per building, never a wall of charts. Water use fell by a fifth. The sensor clips onto the main pipe in ten minutes. Reports are short."
+        }
+      ],
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide.",
+      "steps": true
+    },
+    {
+      "layout": "bignumber",
+      "kicker": "Seed round for commercial water monitoring",
+      "number": "$1,142.5",
+      "label": "Quiet systems earn trust, loud ones get switched off. Reports are short.",
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "stats",
+      "title": "Results so far",
+      "items": [
+        {
+          "value": "$142,500",
+          "label": "Leaks show up within minutes. Costs fall as volume grows."
+        },
+        {
+          "value": "164",
+          "label": "It just works. Reports are short. Fewer surprises, calmer weekends."
+        },
+        {
+          "value": "7x",
+          "label": "It just works. Reports are short. Fewer surprises, calmer weekends."
+        },
+        {
+          "value": "$30K",
+          "label": "Leaks show up within minutes. Clear owners, clear next steps."
+        }
+      ],
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide.",
+      "steps": true
+    },
+    {
+      "layout": "bars",
+      "title": "Buildings connected by region",
+      "unit": "buildings",
+      "data": [
+        {
+          "label": "North East Coast",
+          "value": 12
+        },
+        {
+          "label": "South West Coast",
+          "value": 15
+        },
+        {
+          "label": "Central Highland",
+          "value": 24
+        },
+        {
+          "label": "Lower River Port",
+          "value": 39
+        },
+        {
+          "label": "Upper Lake Plain",
+          "value": 60
+        },
+        {
+          "label": "Old Town Harbour",
+          "value": 87
+        },
+        {
+          "label": "East Valley Park",
+          "value": 120
+        },
+        {
+          "label": "West Market Yard",
+          "value": 159
+        }
+      ],
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "line",
+      "title": "Weekly revenue across the pilot",
+      "unit": "$",
+      "data": [
+        {
+          "label": "Week 01 of pilot",
+          "value": 4300
+        },
+        {
+          "label": "Week 02 of pilot",
+          "value": 6800
+        },
+        {
+          "label": "Week 03 of pilot",
+          "value": 9300
+        },
+        {
+          "label": "Week 04 of pilot",
+          "value": 10600
+        },
+        {
+          "label": "Week 05 of pilot",
+          "value": 13100
+        },
+        {
+          "label": "Week 06 of pilot",
+          "value": 15600
+        },
+        {
+          "label": "Week 07 of pilot",
+          "value": 16900
+        },
+        {
+          "label": "Week 08 of pilot",
+          "value": 19400
+        },
+        {
+          "label": "Week 09 of pilot",
+          "value": 21900
+        },
+        {
+          "label": "Week 10 of pilot",
+          "value": 23200
+        },
+        {
+          "label": "Week 11 of pilot",
+          "value": 25700
+        },
+        {
+          "label": "Week 12 of pilot",
+          "value": 28200
+        }
+      ],
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "timeline",
+      "title": "From 164 to 1,000 buildings",
+      "items": [
+        {
+          "when": "Q1",
+          "what": "Fewer surprises, calmer weekends. It just works. Good data beats good intentions."
+        },
+        {
+          "when": "Q2",
+          "what": "Trust is built one alert at a time. Simple tools get used."
+        },
+        {
+          "when": "Q3",
+          "what": "Water use fell by a fifth. Reports are short. It just works."
+        },
+        {
+          "when": "Q4",
+          "what": "Reports are short. Ship small, learn fast, repeat. Fewer surprises, calmer weekends."
+        },
+        {
+          "when": "2027",
+          "what": "Water use fell by a fifth. Maintenance crews stop chasing false alarms."
+        },
+        {
+          "when": "2028",
+          "what": "Water use fell by a fifth. Early warning changes the whole job."
+        }
+      ],
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide.",
+      "steps": true
+    },
+    {
+      "layout": "process",
+      "title": "How an alert becomes a fix",
+      "items": [
+        {
+          "title": "Detect the odd flow within minutes",
+          "body": "Leaks show up within minutes. Alerts reach the right person with a likely cause attached. Night flow is the clearest sign of a hidden leak."
+        },
+        {
+          "title": "Check it against the building history",
+          "body": "Water use fell by a fifth. Alerts reach the right person with a likely cause attached. Maintenance crews stop chasing false alarms. Reports are short."
+        },
+        {
+          "title": "Notify the right owner by phone",
+          "body": "Readings arrive every minute and are stored for three years. Reports are short. Good data beats good intentions. It just works. Simple tools get used."
+        },
+        {
+          "title": "Repair it and confirm the fix",
+          "body": "The team reviews every anomaly before the customer sees it. It just works. Good data beats good intentions. Reports are short. Fewer surprises, calmer weekends."
+        }
+      ],
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide.",
+      "steps": true
+    },
+    {
+      "layout": "comparison",
+      "title": "Before and after",
+      "left": {
+        "title": "Before",
+        "items": [
+          "Good data beats good intentions. Facility teams act on the first alert.",
+          "Customers keep the system because it pays for itself. It just works.",
+          "Reports are short. Quiet systems earn trust, loud ones get switched off.",
+          "Early warning changes the whole job. It just works. Reports are short.",
+          "Good data beats good intentions. Fewer surprises, calmer weekends. It just works."
+        ]
+      },
+      "right": {
+        "title": "After",
+        "items": [
+          "Customers keep the system because it pays for itself. Reports are short.",
+          "Trust is built one alert at a time. Fewer surprises, calmer weekends.",
+          "It just works. Quiet systems earn trust, loud ones get switched off.",
+          "Trust is built one alert at a time. Fewer surprises, calmer weekends.",
+          "Good data beats good intentions. Facility teams act on the first alert."
+        ]
+      },
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "quote",
+      "text": "It just works. Facility teams act on the first alert. The sensor clips onto the main pipe in ten minutes. Every building learns its own normal pattern over two weeks. Ship small, learn fast, repeat. Clear owners, clear next steps.",
+      "who": "Facilities lead, pilot customer",
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "image",
+      "src": "photo.jpg",
+      "alt": "A pipe room with a clip-on sensor",
+      "caption": "Installation needs no plumber and no shutdown of the building. Every building learns its own normal pattern over two weeks.",
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "team",
+      "title": "The team",
+      "items": [
+        {
+          "name": "Maria Chen Okafor Reyes",
+          "role": "Chief executive and co-founder of Tidepool"
+        },
+        {
+          "name": "Tomas Reyes",
+          "role": "Hardware lead"
+        },
+        {
+          "name": "Priya Nair",
+          "role": "Data science"
+        },
+        {
+          "name": "Jon Alvarez",
+          "role": "Field engineering"
+        },
+        {
+          "name": "Sara Lindqvist",
+          "role": "Customer success"
+        },
+        {
+          "name": "Amir Haddad",
+          "role": "Finance"
+        }
+      ],
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "closing",
+      "title": "Early warning changes the whole job. Simple tools get used.",
+      "contact": "hello@north-harbour-tool-library-and-repair-cafe.example.org",
+      "subtitle": "Thank you",
+      "footnote": "The team reviews every anomaly before the customer sees it. Reports are short. Simple tools get used. It just works.",
+      "notes": "Speaker notes for this slide."
+    }
+  ]
+}

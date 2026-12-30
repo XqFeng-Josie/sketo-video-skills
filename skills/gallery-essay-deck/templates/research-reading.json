@@ -1,0 +1,144 @@
+{
+  "title": "Research reading story template: every name, date and figure here is an example, replace them all",
+  "lang": "en",
+  "footer": "Society or department · Lecture series",
+  "style": {
+    "palette": "navy",
+    "fonts": "gallery",
+    "density": "speaker"
+  },
+  "slides": [
+    {
+      "layout": "title",
+      "kicker": "Lecture 3, Tuesday 9 March 2027",
+      "title": "The question, *asked plainly*",
+      "subtitle": "What the research looked at, where the sources came from, and what it found."
+    },
+    {
+      "layout": "agenda",
+      "items": [
+        "The archive",
+        "What it shows",
+        "What it cannot show",
+        "What comes next"
+      ]
+    },
+    {
+      "layout": "timeline",
+      "title": "The period in four turns",
+      "items": [
+        {
+          "when": "1884",
+          "what": "Where the record begins."
+        },
+        {
+          "when": "1931",
+          "what": "The event that breaks it."
+        },
+        {
+          "when": "1972",
+          "what": "Where it was kept, and how."
+        },
+        {
+          "when": "2026",
+          "what": "When it became searchable."
+        }
+      ]
+    },
+    {
+      "layout": "wall-label",
+      "kicker": "From the source",
+      "text": "The one passage from the archive that the whole talk rests on, quoted exactly.",
+      "who": "The document's title",
+      "lines": [
+        "Its date, with the weekday checked",
+        "What kind of record it is"
+      ],
+      "provenance": "Where it was found and who holds it now.",
+      "comment": "Why this page, and not another."
+    },
+    {
+      "layout": "stats",
+      "title": "The archive in numbers",
+      "items": [
+        {
+          "value": "61,400",
+          "label": "pages in the collection"
+        },
+        {
+          "value": "140",
+          "label": "years it covers"
+        },
+        {
+          "value": "7",
+          "label": "years still missing"
+        }
+      ]
+    },
+    {
+      "layout": "bars",
+      "title": "Records by decade",
+      "unit": "pages",
+      "data": [
+        {
+          "label": "1880s",
+          "value": 2100
+        },
+        {
+          "label": "1900s",
+          "value": 6400
+        },
+        {
+          "label": "1930s",
+          "value": 3900
+        },
+        {
+          "label": "1960s",
+          "value": 8800
+        },
+        {
+          "label": "1990s",
+          "value": 9600
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "How the work was done",
+      "items": [
+        {
+          "title": "Find",
+          "body": "Where the sources were and how they were found."
+        },
+        {
+          "title": "Read",
+          "body": "How each page was read and checked."
+        },
+        {
+          "title": "Record",
+          "body": "What was written down for each page."
+        },
+        {
+          "title": "Publish",
+          "body": "Where the results can be read now."
+        }
+      ]
+    },
+    {
+      "layout": "quote",
+      "text": "A line from a participant, a volunteer or a source that says the finding better than you can.",
+      "who": "Their name and their part in the work"
+    },
+    {
+      "layout": "statement",
+      "kicker": "The finding",
+      "text": "The single finding the audience should leave with, in one plain sentence."
+    },
+    {
+      "layout": "closing",
+      "title": "Questions, and thank you",
+      "subtitle": "Where the sources and the slides can be found.",
+      "contact": "research@society.example.org"
+    }
+  ]
+}

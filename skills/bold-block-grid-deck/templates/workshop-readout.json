@@ -1,0 +1,18 @@
+{
+  "title": "Workshop readout template",
+  "lang": "en",
+  "footer": "Design sprint readout",
+  "style": { "palette": "concrete", "density": "reading" },
+  "slides": [
+    { "layout": "title", "kicker": "Design sprint readout", "title": "The sprint **question**, as a goal", "subtitle": "How many days, how many people, how many customers tested.", "body": "Who this readout is for and what decision it asks them to make. Reading density: every slide can carry a short body paragraph for people who read it without you." },
+    { "layout": "agenda", "items": ["The question", "What we heard", "What we built", "How it tested", "What we ask for"] },
+    { "layout": "statement", "kicker": "The sprint question", "text": "Write the question the sprint set out to answer, in one sentence a customer would understand.", "body": "Add the baseline: how things work today and what it costs." },
+    { "layout": "mosaic", "kicker": "Day one: the map", "title": "What the data told us", "items": [ { "title": "Today's baseline", "value": "64%", "body": "The number that framed the problem." }, { "title": "Where people drop", "value": "38%", "body": "The step where they give up." }, { "title": "The real blocker", "body": "The insight behind the numbers, in one sentence." } ], "body": "Say where the figures come from." },
+    { "layout": "quote", "text": "The interview line that made the team change its mind.", "who": "Interview 4, day two", "body": "How many interviewees said something similar." },
+    { "layout": "columns", "title": "Ideas we sketched", "items": [ { "title": "Idea one", "body": "What it is in one sentence." }, { "title": "Idea two", "body": "What it is in one sentence." }, { "title": "Idea three", "body": "What it is in one sentence." } ], "body": "Which idea won the vote and why." },
+    { "layout": "process", "title": "The prototype flow", "items": [ { "title": "First screen", "body": "What the person sees." }, { "title": "Second screen", "body": "What they choose." }, { "title": "Done", "body": "What they get." } ], "steps": true },
+    { "layout": "stats", "title": "Test results", "items": [ { "value": "52 s", "label": "Median time to finish the task" }, { "value": "6 of 6", "label": "Finished without help" } ], "body": "How the test was run and the main gap it found." },
+    { "layout": "bullets", "title": "What we ask approval for", "items": ["The thing to build, with its scope", "The guardrail or fallback", "How we will measure it"], "steps": true },
+    { "layout": "closing", "title": "Decision needed by **the date**", "subtitle": "The one decision, in one line.", "contact": "sprint-team@example.com" }
+  ]
+}

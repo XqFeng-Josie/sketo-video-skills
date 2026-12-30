@@ -1,0 +1,105 @@
+{
+  "title": "Daisy classroom signature",
+  "lang": "en",
+  "style": {
+    "density": "speaker"
+  },
+  "footer": "A sample day.",
+  "brand": false,
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Schedule at its limits",
+      "subtitle": "The lesson plan with the most slots and the longest lines it allows."
+    },
+    {
+      "layout": "schedule",
+      "kicker": "Saturday clay class",
+      "title": "Day one, hour by hour",
+      "items": [
+        {
+          "when": "9:00-9:30 am",
+          "what": "Welcome circle and the day ahead",
+          "note": "Name game, coffee and tea, then the plan for today"
+        },
+        {
+          "when": "9:30-10:15am",
+          "what": "Wedging clay with the whole group",
+          "note": "Demo at the front wheel first, then work in pairs"
+        },
+        {
+          "when": "10:15-11:30a",
+          "what": "Centring practice at your own wheel",
+          "note": "Three tries each, keep the best and recycle the rest",
+          "highlight": true
+        },
+        {
+          "when": "11:30-12:30p",
+          "what": "Lunch together out in the garden",
+          "note": "Bring a plate if you like, we share one table"
+        },
+        {
+          "when": "12:30-2:00pm",
+          "what": "Pull and shape your first cylinder",
+          "note": "Watch the walls, aim for even thickness from the base"
+        },
+        {
+          "when": "2:00-3:30 pm",
+          "what": "Trim, sign and set aside pieces",
+          "note": "Leather-hard pieces from last week go on the drying rack"
+        }
+      ],
+      "footnote": "Times are a guide; we move at the pace of the slowest wheel in the room."
+    },
+    {
+      "layout": "schedule",
+      "title": "Without notes",
+      "items": [
+        {
+          "when": "9:00-9:30 am",
+          "what": "Welcome circle and the day ahead"
+        },
+        {
+          "when": "9:30-10:15am",
+          "what": "Wedging clay with the whole group"
+        },
+        {
+          "when": "10:15-11:30a",
+          "what": "Centring practice at your own wheel"
+        },
+        {
+          "when": "11:30-12:30p",
+          "what": "Lunch together out in the garden"
+        },
+        {
+          "when": "12:30-2:00pm",
+          "what": "Pull and shape your first cylinder"
+        },
+        {
+          "when": "2:00-3:30 pm",
+          "what": "Trim, sign and set aside pieces"
+        }
+      ]
+    },
+    {
+      "layout": "schedule",
+      "title": "A short morning",
+      "items": [
+        {
+          "when": "9:00",
+          "what": "Hello"
+        },
+        {
+          "when": "10:00",
+          "what": "Stories",
+          "note": "Pick one book each"
+        },
+        {
+          "when": "11:00",
+          "what": "Home time",
+          "highlight": true
+        }
+      ]
+    }
+  ]
+}

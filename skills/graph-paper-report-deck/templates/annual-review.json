@@ -1,0 +1,19 @@
+{
+  "title": "Annual review story template",
+  "lang": "en",
+  "footer": "Organisation name",
+  "style": { "palette": "oxide", "fonts": "report", "density": "speaker" },
+  "slides": [
+    { "layout": "title", "kicker": "Members' meeting / date", "title": "The year in *one* line", "subtitle": "The two or three numbers members will repeat on the way home." },
+    { "layout": "quote", "text": "The founding line, or the sentence a member said that sums up the year, with one *highlighted* phrase.", "who": "Name, their role" },
+    { "layout": "section", "kicker": "The months covered", "title": "The *year*" },
+    { "layout": "stats", "title": "The year at a *glance*", "items": [ { "value": "3,904", "label": "the main activity count" }, { "value": "612", "label": "members" }, { "value": "48", "label": "volunteers" } ] },
+    { "layout": "bignumber", "kicker": "What makes us different", "number": "71%", "label": "The share that shows how you work, in one sentence." },
+    { "layout": "square-index", "title": "What members *do* most", "unit": "%", "data": [ { "label": "First activity", "value": 34, "note": "One line of detail." }, { "label": "Second activity", "value": 22, "note": "One line of detail." }, { "label": "Third activity", "value": 18, "note": "One line of detail." } ] },
+    { "layout": "process", "title": "How a session *works*", "items": [ { "title": "Book", "body": "How people sign up." }, { "title": "Arrive", "body": "What happens first." }, { "title": "Do it", "body": "The work itself." }, { "title": "Pay", "body": "How it is paid for." } ] },
+    { "layout": "section", "kicker": "The decision ahead", "title": "What comes *next*" },
+    { "layout": "timeline", "title": "How we *got here*", "items": [ { "when": "2019", "what": "Where it started" }, { "when": "2022", "what": "The first big move" }, { "when": "2027", "what": "What the vote decides" } ] },
+    { "layout": "team", "title": "Who runs *it*", "items": [ { "name": "First Person", "role": "Their role" }, { "name": "Second Person", "role": "Their role" }, { "name": "Third Person", "role": "Their role" } ] },
+    { "layout": "closing", "title": "See you *next time*", "subtitle": "The date, and how to vote or join.", "contact": "website · address" }
+  ]
+}

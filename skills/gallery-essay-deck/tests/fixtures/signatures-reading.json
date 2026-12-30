@@ -1,0 +1,55 @@
+{
+  "title": "Wall label fixture",
+  "lang": "en",
+  "style": {
+    "density": "reading"
+  },
+  "footer": "Eastbrook Public Library",
+  "brand": false,
+  "slides": [
+    {
+      "layout": "title",
+      "kicker": "Eastbrook Local History Society",
+      "title": "The slow archive",
+      "subtitle": "What a small-town library learned putting 140 years of its newspaper online, one page at a time."
+    },
+    {
+      "layout": "wall-label",
+      "kicker": "From the front page, 1931",
+      "text": "The river rose four feet in the night, and by morning the presses stood in water to the axle. This paper will appear, though late and smaller, until the office is dry again and every case of type is sorted. We ask readers to forgive missing pages, to bring news to the back door of the bakery on Mill Lane, and to keep it, the only sheet we could print.",
+      "who": "Eastbrook Gazette, the flood issue of 1931",
+      "lines": [
+        "Saturday 14 March 1931, front page only",
+        "Single sheet, printed by hand that morning",
+        "Letterpress on newsprint, two columns wide"
+      ],
+      "provenance": "Newsprint, water-stained and folded twice. Found in 2021 in a loft on Mill Lane, one of the seven lost years. Given by the Hale family, in a biscuit tin.",
+      "comment": "The issue that explains the gap in the run: printed by hand on the morning of the flood, then lost.",
+      "footnote": "Reproduced with permission of the Eastbrook Public Library; the original is kept in the reading room by appointment.",
+      "body": "The sheet was found folded inside a ledger. Volunteers flattened it under glass for a week before scanning it at 600 dots per inch, and the scan is now the first page of the 1931 volume online, where it has been read more often than any other page."
+    },
+    {
+      "layout": "wall-label",
+      "text": "We thought we were scanning newspapers. We were reading a town's diary.",
+      "who": "Volunteer logbook",
+      "lines": [
+        "Entry for 2 May 2023"
+      ]
+    },
+    {
+      "layout": "wall-label",
+      "kicker": "A letter to the editor",
+      "text": "Sir, the new bridge is very fine, but who will tell the ducks?",
+      "comment": "Printed on page four, under the shipping times."
+    },
+    {
+      "layout": "wall-label",
+      "text": "Nothing on this page is news any more, and every word of it is history."
+    },
+    {
+      "layout": "closing",
+      "title": "Come and read with us",
+      "contact": "archive@eastbrook-library.example.org"
+    }
+  ]
+}

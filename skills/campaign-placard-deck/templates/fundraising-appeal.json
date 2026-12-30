@@ -1,0 +1,25 @@
+{
+  "title": "Fundraising appeal story template",
+  "lang": "en",
+  "footer": "Organisation name",
+  "style": { "palette": "brick", "fonts": "soapbox", "density": "reading" },
+  "slides": [
+    { "layout": "title", "kicker": "why now, in a few words", "title": "The appeal in five words", "subtitle": "What you did this year, what the next months cost, and what one gift pays for.", "body": "Who this is for and where the figures come from, in two sentences." },
+    { "layout": "bignumber", "kicker": "and still rising", "number": "1,240", "label": "The one number that shows the need, and the year before." },
+    { "layout": "line", "title": "The need over the year", "unit": "visits", "data": [
+      { "label": "Jan", "value": 410 }, { "label": "Mar", "value": 360 }, { "label": "May", "value": 310 }, { "label": "Jul", "value": 325 }, { "label": "Sep", "value": 385 }, { "label": "Nov", "value": 520 }
+    ] },
+    { "layout": "section", "number": "01", "kicker": "every pound counted", "title": "Where your money goes" },
+    { "layout": "stats", "title": "One week of the work", "items": [
+      { "value": "£25", "label": "what one gift pays for" }, { "value": "320", "label": "the main thing you deliver" }, { "value": "68", "label": "volunteers" }
+    ] },
+    { "layout": "process", "title": "From a gift to a family", "items": [
+      { "title": "You give", "body": "The ways people can give." }, { "title": "We prepare", "body": "What volunteers do with it." }, { "title": "They receive", "body": "How it reaches people." }
+    ] },
+    { "layout": "bullets", "title": "What changed this year", "items": ["The first change and why it mattered.", "The second change and who made it possible.", "The third change and what it fixed."] },
+    { "layout": "quote", "text": "The words of a volunteer or someone you helped, exactly as they said them.", "who": "Name, their role" },
+    { "layout": "team", "title": "The people who run it", "items": [{ "name": "First Person", "role": "Their role" }, { "name": "Second Person", "role": "Their role" }, { "name": "Third Person", "role": "Their role" }] },
+    { "layout": "placard", "kicker": "£25 a week", "text": "Give warm. Give now.", "points": ["How to give in one line: text, link or door.", "Where to drop things off, and when."], "ribbon": "Organisation name winter appeal" },
+    { "layout": "closing", "title": "Thank you", "subtitle": "One line on what each gift does.", "contact": "give@organisation.example" }
+  ]
+}

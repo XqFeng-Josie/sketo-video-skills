@@ -1,0 +1,19 @@
+{
+  "title": "Meetup talk story template",
+  "lang": "en",
+  "footer": "Talk title · Event",
+  "style": { "palette": "evening", "fonts": "rounded", "density": "speaker" },
+  "slides": [
+    { "layout": "title", "kicker": "Event name", "title": "Your talk title", "subtitle": "The promise of the talk in one line." },
+    { "layout": "statement", "kicker": "The idea", "text": "The one idea people should leave with, in under fifteen words." },
+    { "layout": "bignumber", "kicker": "Where the number is from", "number": "46", "label": "What the number counts, in plain words" },
+    { "layout": "tag-cloud", "kicker": "What people said", "title": "The words people used", "items": ["Loudest", "Second", "Third"], "extra": ["Quiet", "Quieter", "Kind word"], "notes": "Mix the hard words with the hopeful ones; that tension is the talk." },
+    { "layout": "bars", "title": "A claim the chart proves", "unit": "%", "data": [ { "label": "First", "value": 72 }, { "label": "Second", "value": 58 }, { "label": "Third", "value": 41 } ] },
+    { "layout": "section", "number": "3", "kicker": "What works", "title": "The rules, named" },
+    { "layout": "columns", "title": "Three rules", "items": [ { "title": "Rule one", "body": "One sentence." }, { "title": "Rule two", "body": "One sentence." }, { "title": "Rule three", "body": "One sentence." } ], "steps": true },
+    { "layout": "comparison", "title": "Same thing, two ways", "left": { "title": "Before", "items": ["The noisy version"] }, "right": { "title": "After", "items": ["The calm version"] } },
+    { "layout": "quote", "text": "A participant's exact words.", "who": "First name, age or role" },
+    { "layout": "stats", "title": "A case study, after the change", "items": [ { "value": "6%", "label": "the measure, before and after" }, { "value": "2.4x", "label": "the gain" } ] },
+    { "layout": "closing", "title": "A last line people repeat", "subtitle": "Where the slides are.", "contact": "hello@example.com" }
+  ]
+}

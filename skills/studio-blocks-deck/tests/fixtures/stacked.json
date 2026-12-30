@@ -1,0 +1,108 @@
+{
+  "title": "Stacked blocks at the limits, speaker",
+  "lang": "en",
+  "footer": "Figures are illustrative.",
+  "brand": false,
+  "style": {
+    "density": "speaker"
+  },
+  "slides": [
+    {
+      "layout": "stacked-blocks",
+      "kicker": "Sketch fast prototypes then review every",
+      "title": "Fast prototypes then review every launch with partners before shipping",
+      "items": [
+        {
+          "title": "Studio teams sketch fast",
+          "body": "Studio teams sketch fast prototypes then review every launch with partners before."
+        },
+        {
+          "title": "Fast prototypes then review",
+          "body": "Then review every launch with partners before shipping clear brand systems across."
+        },
+        {
+          "title": "Review every launch with",
+          "body": "Partners before shipping clear brand systems across print web and motion Studio."
+        }
+      ],
+      "footnote": "Fast prototypes then review every launch with partners before shipping clear brand systems across print web and motion Studio teams.",
+      "steps": true
+    },
+    {
+      "layout": "stacked-blocks",
+      "kicker": "Sketch fast prototypes then review every",
+      "title": "Prototypes then review every launch with partners before shipping clear",
+      "items": [
+        {
+          "title": "Studio teams sketch fast",
+          "body": "Studio teams sketch fast prototypes then review every launch with partners before."
+        },
+        {
+          "title": "Fast prototypes then review",
+          "body": "Then review every launch with partners before shipping clear brand systems across."
+        },
+        {
+          "title": "Review every launch with",
+          "body": "Partners before shipping clear brand systems across print web and motion Studio."
+        },
+        {
+          "title": "With partners before shipping",
+          "body": "Systems across print web and motion Studio teams sketch fast prototypes then."
+        }
+      ],
+      "footnote": "Fast prototypes then review every launch with partners before shipping clear brand systems across print web and motion Studio teams.",
+      "steps": true
+    },
+    {
+      "layout": "stacked-blocks",
+      "kicker": "Sketch fast prototypes then review every",
+      "title": "Prototypes then review every launch with partners before shipping clear",
+      "items": [
+        {
+          "title": "Studio teams sketch fast",
+          "body": "Studio teams sketch fast prototypes then review every launch with."
+        },
+        {
+          "title": "Fast prototypes then review",
+          "body": "Then review every launch with partners before shipping clear brand."
+        },
+        {
+          "title": "Review every launch with",
+          "body": "Partners before shipping clear brand systems across print web and."
+        },
+        {
+          "title": "With partners before shipping",
+          "body": "Systems across print web and motion Studio teams sketch fast."
+        }
+      ],
+      "extra": [
+        {
+          "title": "Shipping clear brand systems",
+          "body": "Motion Studio teams sketch fast prototypes then review every launch."
+        }
+      ],
+      "footnote": "Fast prototypes then review every launch with partners before shipping clear brand systems across print web and motion Studio teams.",
+      "steps": true
+    },
+    {
+      "layout": "stacked-blocks",
+      "title": "Sketch fast prototypes then review every launch with partners before",
+      "items": [
+        {
+          "title": "Systems across print web",
+          "body": "Prototypes then review every launch with partners before shipping clear brand systems."
+        },
+        {
+          "title": "Web and motion Studio",
+          "body": "With partners before shipping clear brand systems across print web and motion."
+        }
+      ],
+      "extra": [
+        {
+          "title": "Studio teams sketch fast",
+          "body": "Brand systems across print web and motion Studio teams sketch fast prototypes."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "title": "Signature conformance deck",
+  "lang": "en",
+  "style": {
+    "density": "speaker"
+  },
+  "footer": "Figures are illustrative.",
+  "brand": false,
+  "slides": [
+    {
+      "layout": "title",
+      "kicker": "Signature layouts",
+      "title": "Delays surface on the day, not the week before. Every team keeps",
+      "subtitle": "Every team keeps a private sheet because the shared one is behind. The most reliable signal is still a phone call. Small fixes found.",
+      "footnote": "Clear owners, clear next steps. Reports are short. Trust is built one alert at a time. Planners keep six tools."
+    },
+    {
+      "layout": "note-wall",
+      "title": "Three cards on the wall",
+      "margin": "Small fixes found early prevent large repairs later. Clear owners, clear next steps. Reports.",
+      "steps": true,
+      "items": [
+        {
+          "title": "Planners keep six tools open to",
+          "body": "Delays surface on the day, not the week before. Every team keeps a private sheet because the shared one is behind. The most reliable signal is still a phone call.."
+        },
+        {
+          "title": "Delays surface on the day, not",
+          "body": "Every team keeps a private sheet because the shared one is behind. The most reliable signal is still a phone call. Small fixes found early prevent large repairs later. Clear."
+        },
+        {
+          "title": "Every team keeps a private sheet",
+          "body": "The most reliable signal is still a phone call. Small fixes found early prevent large repairs later. Clear owners, clear next steps. Reports are short. Trust is built one alert."
+        }
+      ],
+      "footnote": "Clear owners, clear next steps. Reports are short. Trust is built one alert at a time. Planners keep six tools."
+    },
+    {
+      "layout": "note-wall",
+      "title": "Six cards on the wall",
+      "margin": "Reports are short. Trust is built one alert.",
+      "items": [
+        {
+          "title": "Planners keep six tools",
+          "body": "Every team keeps a private sheet because the shared one is behind."
+        },
+        {
+          "title": "Delays surface on the",
+          "body": "The most reliable signal is still a phone call. Small fixes found."
+        },
+        {
+          "title": "Every team keeps a",
+          "body": "Small fixes found early prevent large repairs later. Clear owners, clear next."
+        },
+        {
+          "title": "The most reliable signal",
+          "body": "Clear owners, clear next steps. Reports are short. Trust is built one."
+        }
+      ],
+      "extra": [
+        {
+          "title": "Small fixes found early",
+          "body": "Clear owners, clear next steps. Reports are short. Trust is built one."
+        },
+        {
+          "title": "Clear owners, clear next",
+          "body": "Reports are short. Trust is built one alert at a time. Planners."
+        }
+      ],
+      "footnote": "Clear owners, clear next steps. Reports are short. Trust is built one alert at a time. Planners keep six tools."
+    },
+    {
+      "layout": "pinned-card",
+      "kicker": "The insight in one line",
+      "text": "The most reliable signal is still a phone call. Small fixes found early prevent large repairs later. Clear owners, clear next steps. Reports are short..",
+      "margin": "Delays surface on the day, not the week before. Every team keeps a private.",
+      "footnote": "Clear owners, clear next steps. Reports are short. Trust is built one alert at a time. Planners keep six tools."
+    },
+    {
+      "layout": "pinned-card",
+      "text": "Clear owners, clear next steps. Reports are short. Trust is built one alert at a time. Planners keep six tools open to answer one question..",
+      "footnote": "Clear owners, clear next steps. Reports are short. Trust is built one alert at a time. Planners keep six tools."
+    }
+  ]
+}

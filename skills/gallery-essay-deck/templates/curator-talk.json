@@ -1,0 +1,131 @@
+{
+  "title": "Curator's talk story template: every name, date and figure here is an example, replace them all",
+  "lang": "en",
+  "footer": "Museum name · Curator's talk",
+  "style": {
+    "palette": "walnut",
+    "fonts": "gallery",
+    "density": "speaker"
+  },
+  "slides": [
+    {
+      "layout": "title",
+      "kicker": "Curator's talk, Friday 7 May 2027",
+      "title": "The exhibition in a *few* words",
+      "subtitle": "Whose work this is, how long it spans, and the one thing you should look for in the first room."
+    },
+    {
+      "layout": "agenda",
+      "items": [
+        "Where the work was made",
+        "How it was made",
+        "Three objects up close",
+        "What you can see, and where"
+      ]
+    },
+    {
+      "layout": "section",
+      "kicker": "Part one",
+      "title": "Where the work was made"
+    },
+    {
+      "layout": "statement",
+      "kicker": "Before we begin",
+      "text": "One sentence that tells the room why this artist matters now, in words a visitor could repeat at dinner."
+    },
+    {
+      "layout": "wall-label",
+      "kicker": "In the artist's own words",
+      "text": "A short excerpt from a letter, a notebook or a lid: the words that sit closest to the object.",
+      "who": "Name of the object",
+      "lines": [
+        "Year, material, technique",
+        "Size",
+        "Credit line"
+      ],
+      "provenance": "Where the object has been: who owned it, where it was shown, how it came to the museum.",
+      "comment": "The curator's one line: why it is in the show."
+    },
+    {
+      "layout": "bignumber",
+      "kicker": "By the artist's own count",
+      "number": "1,200",
+      "label": "works made across the career, and how many are in the show"
+    },
+    {
+      "layout": "timeline",
+      "title": "The career in five turns",
+      "items": [
+        {
+          "when": "1974",
+          "what": "The first studio."
+        },
+        {
+          "when": "1983",
+          "what": "The first show."
+        },
+        {
+          "when": "1996",
+          "what": "A setback, and a rebuilding."
+        },
+        {
+          "when": "2011",
+          "what": "A change of direction."
+        },
+        {
+          "when": "2024",
+          "what": "The last work."
+        }
+      ]
+    },
+    {
+      "layout": "columns",
+      "title": "What the work teaches",
+      "items": [
+        {
+          "title": "A first habit",
+          "body": "One habit of making, in two sentences, with one object in the room that shows it."
+        },
+        {
+          "title": "A second habit",
+          "body": "Another, with the room or case number where a visitor can find it."
+        },
+        {
+          "title": "A third habit",
+          "body": "The one that surprises people, and the object that proves it."
+        }
+      ]
+    },
+    {
+      "layout": "quote",
+      "text": "A line from someone who knew the artist or the work well, in their own words, kept short.",
+      "who": "Their name and how they knew the artist"
+    },
+    {
+      "layout": "comparison",
+      "title": "What you can see, and where",
+      "left": {
+        "title": "In the galleries",
+        "items": [
+          "The objects on show",
+          "A reconstructed corner of the studio",
+          "Notebooks, open at key pages"
+        ]
+      },
+      "right": {
+        "title": "In the study room",
+        "items": [
+          "Everything else, by appointment",
+          "Notebooks to handle",
+          "Tools and materials"
+        ]
+      }
+    },
+    {
+      "layout": "closing",
+      "title": "Come and see the show",
+      "subtitle": "Opening day and closing day, with their weekdays checked against the year.",
+      "contact": "visit@museum.example.org"
+    }
+  ]
+}

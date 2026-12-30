@@ -1,0 +1,20 @@
+{
+  "title": "Research summary story template",
+  "lang": "en",
+  "footer": "Organisation name · Report title",
+  "style": { "palette": "pine", "fonts": "report", "density": "speaker" },
+  "slides": [
+    { "layout": "title", "kicker": "Report / where and when", "title": "The finding in *one* line", "subtitle": "What you measured, where, and the one thing a decision-maker should take away." },
+    { "layout": "agenda", "items": ["What we measured", "What we found", "What we recommend"] },
+    { "layout": "section", "kicker": "Method", "title": "What we *measured*" },
+    { "layout": "stats", "title": "The study in *numbers*", "items": [ { "value": "6", "label": "places, and how they were chosen" }, { "value": "212", "label": "sites measured" }, { "value": "14", "label": "weeks of readings" } ] },
+    { "layout": "section", "kicker": "Findings", "title": "What we *found*" },
+    { "layout": "bignumber", "kicker": "The headline figure", "number": "14%", "label": "What the share counts, in one plain sentence." },
+    { "layout": "bars", "title": "A claim the chart *proves*", "unit": "", "data": [ { "label": "First group", "value": 31 }, { "label": "Second group", "value": 41 }, { "label": "Third group", "value": 49, "highlight": true } ] },
+    { "layout": "square-index", "kicker": "What worked", "title": "Measures, counted by *place*", "of": 6, "data": [ { "label": "First measure", "value": 6, "note": "Where and why it worked." }, { "label": "Second measure", "value": 4, "note": "Where and why it worked." }, { "label": "Third measure", "value": 2, "note": "Where and why it worked." } ] },
+    { "layout": "comparison", "title": "One site, *before and after*", "left": { "title": "Before", "items": ["The measure before the change", "A second measure before"] }, "right": { "title": "After", "items": ["The same measure after", "The second measure after"] } },
+    { "layout": "section", "kicker": "Recommendations", "title": "What we *recommend*" },
+    { "layout": "timeline", "title": "Steps to the *target year*", "items": [ { "when": "Year one", "what": "The first, cheapest step" }, { "when": "Year two", "what": "The step that needs a budget line" }, { "when": "Year three", "what": "Measure again with the same method" } ] },
+    { "layout": "closing", "title": "The ask in *one* line", "subtitle": "Where the data and the method can be found.", "contact": "website or email" }
+  ]
+}

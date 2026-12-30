@@ -1,0 +1,106 @@
+{
+  "title": "Daisy classroom signature",
+  "lang": "en",
+  "style": {
+    "density": "reading"
+  },
+  "footer": "A sample day.",
+  "brand": false,
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Schedule at its limits",
+      "subtitle": "The lesson plan with the most slots and the longest lines it allows."
+    },
+    {
+      "layout": "schedule",
+      "kicker": "Saturday clay class",
+      "title": "Day one, hour by hour",
+      "items": [
+        {
+          "when": "9:00-9:30 am",
+          "what": "Welcome circle, introductions and plan for the day ahead",
+          "note": "Name game, coffee and tea, then we walk through the plan and agree the breaks together"
+        },
+        {
+          "when": "9:30-10:15am",
+          "what": "Wedging clay together as a group at the table",
+          "note": "Demo at the front wheel, then everyone works in pairs and swaps halfway through the hour"
+        },
+        {
+          "when": "10:15-11:30a",
+          "what": "Welcome circle, introductions and plan for the day ahead",
+          "note": "Name game, coffee and tea, then we walk through the plan and agree the breaks together",
+          "highlight": true
+        },
+        {
+          "when": "11:30-12:30p",
+          "what": "Wedging clay together as a group at the table",
+          "note": "Demo at the front wheel, then everyone works in pairs and swaps halfway through the hour"
+        },
+        {
+          "when": "12:30-2:00pm",
+          "what": "Welcome circle, introductions and plan for the day ahead",
+          "note": "Name game, coffee and tea, then we walk through the plan and agree the breaks together"
+        },
+        {
+          "when": "2:00-3:30 pm",
+          "what": "Wedging clay together as a group at the table",
+          "note": "Demo at the front wheel, then everyone works in pairs and swaps halfway through the hour"
+        }
+      ],
+      "footnote": "Times are a guide; we move at the pace of the slowest wheel in the room.",
+      "body": "Bring an apron and a towel. Clay washes out of most clothes, but not all of them, so wear something old."
+    },
+    {
+      "layout": "schedule",
+      "title": "Without notes",
+      "items": [
+        {
+          "when": "9:00-9:30 am",
+          "what": "Welcome circle, introductions and plan for the day ahead"
+        },
+        {
+          "when": "9:30-10:15am",
+          "what": "Wedging clay together as a group at the table"
+        },
+        {
+          "when": "10:15-11:30a",
+          "what": "Welcome circle, introductions and plan for the day ahead"
+        },
+        {
+          "when": "11:30-12:30p",
+          "what": "Wedging clay together as a group at the table"
+        },
+        {
+          "when": "12:30-2:00pm",
+          "what": "Welcome circle, introductions and plan for the day ahead"
+        },
+        {
+          "when": "2:00-3:30 pm",
+          "what": "Wedging clay together as a group at the table"
+        }
+      ]
+    },
+    {
+      "layout": "schedule",
+      "title": "A short morning",
+      "items": [
+        {
+          "when": "9:00",
+          "what": "Hello"
+        },
+        {
+          "when": "10:00",
+          "what": "Stories",
+          "note": "Pick one book each"
+        },
+        {
+          "when": "11:00",
+          "what": "Home time",
+          "highlight": true
+        }
+      ]
+    }
+  ]
+}

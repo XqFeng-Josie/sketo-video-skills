@@ -1,0 +1,7 @@
+{
+  "schema": "sketo.brand/1",
+  "name": "Northwind Cloud",
+  "web": "northwind.example",
+  "colors": [{ "name": "Signal Blue", "hex": "#2F5BD3" }],
+  "logo": { "primary": "logo/mark.svg", "minSize": { "px": 48 } }
+}

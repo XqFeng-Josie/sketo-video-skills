@@ -1,0 +1,69 @@
+{
+  "title": "Placard limits",
+  "lang": "en",
+  "style": {
+    "density": "speaker"
+  },
+  "footer": "Westbrook Library Levy fixture",
+  "brand": false,
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Placards at their limits",
+      "subtitle": "Every field at its maximum."
+    },
+    {
+      "layout": "placard",
+      "kicker": "bring a neighbour on the day",
+      "text": "Seven days. One vote. Every branch.",
+      "points": [
+        "Every branch stays open on Sundays and late on weeknights so working families can borrow, study",
+        "open on Sundays and late on weeknights so working families can borrow, study and print when"
+      ],
+      "ribbon": "Vote yes on Measure Four, keep libraries opened",
+      "footnote": "branch stays open on Sundays and late on weeknights so working families can borrow, study and print when they are"
+    },
+    {
+      "layout": "placard",
+      "kicker": "bring a neighbour",
+      "text": "Seven days. One vote.",
+      "points": [
+        "Polls open 7 am to 8 pm. Drop boxes at all six branches from 12 October.",
+        "Not registered? Any branch desk signs you up until 18 October."
+      ],
+      "ribbon": "Yes on 4 · Vote 2 November"
+    },
+    {
+      "layout": "placard",
+      "text": "Yes"
+    },
+    {
+      "layout": "placard",
+      "text": "Extraordinarily unconventional",
+      "kicker": "no ribbon here",
+      "points": [
+        "One point only."
+      ]
+    },
+    {
+      "layout": "placard",
+      "text": "Six words that will not stack",
+      "ribbon": "Short line"
+    },
+    {
+      "layout": "placard",
+      "text": "Seven days. One vote. Every branch.",
+      "points": [
+        "Every branch stays open on Sundays and late on weeknights so working families can borrow, study",
+        "open on Sundays and late on weeknights so working families can borrow, study and print when"
+      ],
+      "ribbon": "Vote yes on Measure Four, keep libraries opened",
+      "footnote": "branch stays open on Sundays and late on weeknights so working families can borrow, study and print when they are"
+    },
+    {
+      "layout": "closing",
+      "title": "Done",
+      "contact": "team@example.com"
+    }
+  ]
+}

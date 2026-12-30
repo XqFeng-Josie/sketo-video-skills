@@ -1,0 +1,178 @@
+{
+  "title": "Sticky-note wall signature",
+  "lang": "en",
+  "style": {
+    "density": "reading"
+  },
+  "footer": "Figures are illustrative.",
+  "brand": false,
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Note board at its limits",
+      "subtitle": "The signature layout with the most notes, words and votes it allows."
+    },
+    {
+      "layout": "note-board",
+      "title": "What slows patients down",
+      "items": [
+        {
+          "title": "Before the visit starts",
+          "body": "So we fix the forms first, then measure the wait times every single week",
+          "notes": [
+            {
+              "text": "Forms ask for the same address twice over on two different pages",
+              "votes": 1
+            },
+            "Nobody tells you how long the wait is, so people keep asking",
+            {
+              "text": "Parking signs point to a gate that has been shut since spring",
+              "votes": 3
+            }
+          ]
+        },
+        {
+          "title": "At the front desk",
+          "body": "So we fix the forms first, then measure the wait times every single week",
+          "notes": [
+            "Two queues at the front desk and one sign above them both",
+            {
+              "text": "Staff re-type every referral by hand because the systems never talk",
+              "votes": 5
+            },
+            "The card reader takes cards only, and some patients only carry cash"
+          ]
+        },
+        {
+          "title": "After the visit ends",
+          "body": "So we fix the forms first, then measure the wait times every single week",
+          "notes": [
+            {
+              "text": "Night shift has the best ideas because they see it quiet",
+              "votes": 1
+            },
+            "Reminder texts arrive after the visit has started, which helps no one",
+            {
+              "text": "Kiosk screens time out before older patients can finish typing their details",
+              "votes": 3
+            }
+          ]
+        }
+      ],
+      "footnote": "Collected at the clinic workshop on 14 May, one sticky note per idea, three dots each to vote."
+    },
+    {
+      "layout": "note-board",
+      "title": "Two groups, four notes each",
+      "items": [
+        {
+          "title": "Before the visit starts",
+          "body": "So we fix the forms first, then measure the wait times every single week",
+          "notes": [
+            {
+              "text": "Forms ask for the same address twice over on two different pages",
+              "votes": 1
+            },
+            "Nobody tells you how long the wait is, so people keep asking",
+            {
+              "text": "Parking signs point to a gate that has been shut since spring",
+              "votes": 3
+            },
+            "Two queues at the front desk and one sign above them both"
+          ]
+        },
+        {
+          "title": "At the front desk",
+          "body": "So we fix the forms first, then measure the wait times every single week",
+          "notes": [
+            {
+              "text": "Staff re-type every referral by hand because the systems never talk",
+              "votes": 5
+            },
+            "The card reader takes cards only, and some patients only carry cash",
+            {
+              "text": "Night shift has the best ideas because they see it quiet",
+              "votes": 1
+            },
+            "Reminder texts arrive after the visit has started, which helps no one"
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "note-board",
+      "kicker": "Uneven groups",
+      "title": "Four, four and one",
+      "items": [
+        {
+          "title": "Before the visit starts",
+          "body": "So we fix the forms first, then measure the wait times every single week",
+          "notes": [
+            {
+              "text": "Forms ask for the same address twice over on two different pages",
+              "votes": 1
+            },
+            "Nobody tells you how long the wait is, so people keep asking",
+            {
+              "text": "Parking signs point to a gate that has been shut since spring",
+              "votes": 3
+            },
+            "Two queues at the front desk and one sign above them both"
+          ]
+        },
+        {
+          "title": "At the front desk",
+          "body": "So we fix the forms first, then measure the wait times every single week",
+          "notes": [
+            {
+              "text": "Staff re-type every referral by hand because the systems never talk",
+              "votes": 5
+            },
+            "The card reader takes cards only, and some patients only carry cash",
+            {
+              "text": "Night shift has the best ideas because they see it quiet",
+              "votes": 1
+            },
+            "Reminder texts arrive after the visit has started, which helps no one"
+          ]
+        },
+        {
+          "title": "After the visit ends",
+          "body": "So we fix the forms first, then measure the wait times every single week",
+          "notes": [
+            {
+              "text": "Kiosk screens time out before older patients can finish typing their details",
+              "votes": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "note-board",
+      "title": "Small board",
+      "items": [
+        {
+          "title": "Keep",
+          "body": "Short notes are set large.",
+          "notes": [
+            "Walk-in mornings",
+            "Text reminders"
+          ]
+        },
+        {
+          "title": "Change",
+          "body": "One sign per queue.",
+          "notes": [
+            "Two queues",
+            {
+              "text": "Cash at the desk",
+              "votes": 3
+            }
+          ]
+        }
+      ],
+      "steps": true
+    }
+  ]
+}

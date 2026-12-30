@@ -1,0 +1,27 @@
+{
+  "title": "Ballot campaign briefing story template",
+  "lang": "en",
+  "footer": "Campaign name",
+  "style": { "palette": "mustard", "fonts": "placard", "density": "speaker" },
+  "slides": [
+    { "layout": "title", "kicker": "the promise in four words", "title": "The campaign line", "subtitle": "What is on the ballot, what it changes, and how volunteers win it street by street." },
+    { "layout": "agenda", "items": ["Why this matters", "What the measure does", "Where we knock, and when", "The plan to polling day"] },
+    { "layout": "statement", "kicker": "the doorstep line", "text": "The problem, in one sentence a neighbour will repeat." },
+    { "layout": "columns", "title": "The platform", "items": [
+      { "title": "First promise", "body": "What changes, for whom, and from when." },
+      { "title": "Second promise", "body": "What changes, for whom, and from when." },
+      { "title": "Third promise", "body": "What changes, for whom, and from when." }
+    ] },
+    { "layout": "section", "number": "01", "kicker": "the honest numbers", "title": "What it costs" },
+    { "layout": "bignumber", "kicker": "put it in everyday terms", "number": "$1.40", "label": "The cost to a typical household, a month, from the official estimate." },
+    { "layout": "bars", "title": "Where each dollar goes", "unit": "%", "data": [
+      { "label": "Biggest item", "value": 52, "highlight": true }, { "label": "Second item", "value": 23 }, { "label": "Third item", "value": 15 }, { "label": "Fourth item", "value": 10 }
+    ] },
+    { "layout": "comparison", "title": "If it passes", "left": { "title": "Today", "items": ["First measure: Five", "Second measure: 6 pm"] }, "right": { "title": "Yes vote", "items": ["First measure: Seven", "Second measure: 8 pm"] } },
+    { "layout": "timeline", "title": "The plan to polling day", "items": [
+      { "when": "12 Oct", "what": "Early voting or drop boxes open" }, { "when": "18 Oct", "what": "Registration closes" }, { "when": "2 Nov", "what": "Polling day" }
+    ] },
+    { "layout": "placard", "kicker": "bring a neighbour", "text": "Seven days. One vote.", "points": ["When and where to vote, in one line.", "How to register, and by when."], "ribbon": "Yes on the measure · The campaign line" },
+    { "layout": "closing", "title": "Yes on the measure", "subtitle": "What every volunteer does before they leave the room.", "contact": "campaign.example/volunteer" }
+  ]
+}

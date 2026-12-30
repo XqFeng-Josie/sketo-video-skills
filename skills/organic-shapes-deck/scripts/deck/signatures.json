@@ -1,0 +1,118 @@
+{
+  "mosaic": {
+    "style": "bold-block-grid-deck",
+    "fallback": "columns"
+  },
+  "note-wall": {
+    "style": "pinned-paper-deck",
+    "fallback": "columns"
+  },
+  "pinned-card": {
+    "style": "pinned-paper-deck",
+    "fallback": "statement"
+  },
+  "hud-panel": {
+    "style": "pixel-arcade-deck",
+    "fallback": "stats"
+  },
+  "level-map": {
+    "style": "pixel-arcade-deck",
+    "fallback": "timeline"
+  },
+  "index-table": {
+    "style": "ruled-table-deck",
+    "fallback": "columns"
+  },
+  "sticker-card": {
+    "style": "sticker-frame-deck",
+    "fallback": "statement"
+  },
+  "stacked-blocks": {
+    "style": "studio-blocks-deck",
+    "fallback": "columns"
+  },
+  "tag-cloud": {
+    "style": "capsule-tag-deck",
+    "fallback": "bullets"
+  },
+  "blob-feature": {
+    "style": "organic-shapes-deck",
+    "fallback": "statement"
+  },
+  "taped-cards": {
+    "style": "cut-and-tape-zine-deck",
+    "fallback": "columns"
+  },
+  "note-board": {
+    "style": "sticky-note-wall-deck",
+    "fallback": "columns"
+  },
+  "catalogue-grid": {
+    "style": "seventies-catalogue-deck",
+    "fallback": "columns"
+  },
+  "schedule": {
+    "style": "daisy-classroom-deck",
+    "fallback": "timeline"
+  },
+  "window-dialog": {
+    "style": "retro-desktop-deck",
+    "fallback": "statement"
+  },
+  "playbill": {
+    "style": "playbill-magazine-deck",
+    "fallback": "statement"
+  },
+  "band-split": {
+    "style": "tri-tone-magazine-deck",
+    "fallback": "columns"
+  },
+  "horizon": {
+    "style": "exhibition-poster-deck",
+    "fallback": "section"
+  },
+  "menu-card": {
+    "style": "supper-club-menu-deck",
+    "fallback": "agenda"
+  },
+  "script-seam": {
+    "style": "script-lookbook-deck",
+    "fallback": "statement"
+  },
+  "square-index": {
+    "style": "graph-paper-report-deck",
+    "fallback": "bars"
+  },
+  "fadelist": {
+    "style": "broadsheet-poster-deck",
+    "fallback": "bullets"
+  },
+  "destination": {
+    "style": "travel-poster-deck",
+    "fallback": "stats"
+  },
+  "placard": {
+    "style": "campaign-placard-deck",
+    "fallback": "statement"
+  },
+  "wall-label": {
+    "style": "gallery-essay-deck",
+    "fallback": "quote"
+  },
+  "programme": {
+    "style": "tilted-poster-deck",
+    "fallback": "timeline"
+  },
+  "tablet-board": {
+    "style": "stencil-plate-deck",
+    "fallback": "stats"
+  },
+  "raked-ask": {
+    "style": "raked-panel-briefing-deck",
+    "fallback": "stats"
+  },
+  "open-book": {
+    "style": "open-book-spread-deck",
+    "fallback": "bullets"
+  }
+}

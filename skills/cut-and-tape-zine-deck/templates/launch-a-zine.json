@@ -1,0 +1,16 @@
+{
+  "title": "Launch a zine story template",
+  "lang": "en",
+  "footer": "Zine name · Launch night",
+  "style": { "palette": "newsprint", "fonts": "cutup", "density": "speaker" },
+  "slides": [
+    { "layout": "title", "kicker": "Issue 01", "title": "The zine's name and its promise", "subtitle": "Who it is for and where they will find it, in one line." },
+    { "layout": "statement", "kicker": "Why now", "text": "The gap this zine fills, said the way a reader would say it." },
+    { "layout": "taped-cards", "kicker": "In this issue", "title": "What is inside", "items": [ { "title": "First piece", "body": "One line on what it is and who wrote it." }, { "title": "Second piece", "body": "One line on what it is and who wrote it." }, { "title": "Third piece", "body": "One line on what it is and who wrote it." } ], "notes": "Three to five cards; five cards take shorter titles and lines." },
+    { "layout": "process", "title": "How it gets made", "items": [ { "title": "Call out", "body": "Where pieces come from." }, { "title": "Paste up", "body": "How pages are laid out." }, { "title": "Print", "body": "Which press, which colours." }, { "title": "Fold", "body": "Who folds and when." } ] },
+    { "layout": "stats", "title": "The run", "items": [ { "value": "300", "label": "Copies in the first run" }, { "value": "£4", "label": "Cover price" }, { "value": "6", "label": "Shops stocking it" } ] },
+    { "layout": "quote", "text": "One reader or contributor saying, in their own words, why this matters to them.", "who": "Their name and why they count" },
+    { "layout": "timeline", "title": "The first year", "items": [ { "when": "Spring", "what": "Issue one and the launch night" }, { "when": "Summer", "what": "Issue two and the first fair" }, { "when": "Autumn", "what": "Issue three and new stockists" } ] },
+    { "layout": "closing", "title": "Where to get a copy", "subtitle": "The shops, the fair, the post.", "contact": "hello@yourzine.example" }
+  ]
+}

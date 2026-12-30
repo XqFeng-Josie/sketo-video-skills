@@ -1,0 +1,178 @@
+{
+  "title": "Sticky-note wall signature",
+  "lang": "en",
+  "style": {
+    "density": "speaker"
+  },
+  "footer": "Figures are illustrative.",
+  "brand": false,
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Note board at its limits",
+      "subtitle": "The signature layout with the most notes, words and votes it allows."
+    },
+    {
+      "layout": "note-board",
+      "title": "What slows patients down",
+      "items": [
+        {
+          "title": "Before the visit starts",
+          "body": "So we fix the forms first and measure wait times",
+          "notes": [
+            {
+              "text": "Forms ask for the same address twice over",
+              "votes": 1
+            },
+            "Nobody tells you how long the wait is",
+            {
+              "text": "The parking signs point to a closed gate",
+              "votes": 3
+            }
+          ]
+        },
+        {
+          "title": "At the front desk",
+          "body": "So we fix the forms first and measure wait times",
+          "notes": [
+            "Two queues at the desk and one sign",
+            {
+              "text": "Staff re-type every referral by hand again",
+              "votes": 5
+            },
+            "The card reader takes cards only, never cash"
+          ]
+        },
+        {
+          "title": "After the visit ends",
+          "body": "So we fix the forms first and measure wait times",
+          "notes": [
+            {
+              "text": "Night shift has the best ideas on flow",
+              "votes": 1
+            },
+            "Reminder texts arrive after the visit has started",
+            {
+              "text": "Kiosk screens time out before you finish",
+              "votes": 3
+            }
+          ]
+        }
+      ],
+      "footnote": "Collected at the clinic workshop on 14 May, one sticky note per idea, three dots each to vote."
+    },
+    {
+      "layout": "note-board",
+      "title": "Two groups, four notes each",
+      "items": [
+        {
+          "title": "Before the visit starts",
+          "body": "So we fix the forms first and measure wait times",
+          "notes": [
+            {
+              "text": "Forms ask for the same address twice over",
+              "votes": 1
+            },
+            "Nobody tells you how long the wait is",
+            {
+              "text": "The parking signs point to a closed gate",
+              "votes": 3
+            },
+            "Two queues at the desk and one sign"
+          ]
+        },
+        {
+          "title": "At the front desk",
+          "body": "So we fix the forms first and measure wait times",
+          "notes": [
+            {
+              "text": "Staff re-type every referral by hand again",
+              "votes": 5
+            },
+            "The card reader takes cards only, never cash",
+            {
+              "text": "Night shift has the best ideas on flow",
+              "votes": 1
+            },
+            "Reminder texts arrive after the visit has started"
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "note-board",
+      "kicker": "Uneven groups",
+      "title": "Four, four and one",
+      "items": [
+        {
+          "title": "Before the visit starts",
+          "body": "So we fix the forms first and measure wait times",
+          "notes": [
+            {
+              "text": "Forms ask for the same address twice over",
+              "votes": 1
+            },
+            "Nobody tells you how long the wait is",
+            {
+              "text": "The parking signs point to a closed gate",
+              "votes": 3
+            },
+            "Two queues at the desk and one sign"
+          ]
+        },
+        {
+          "title": "At the front desk",
+          "body": "So we fix the forms first and measure wait times",
+          "notes": [
+            {
+              "text": "Staff re-type every referral by hand again",
+              "votes": 5
+            },
+            "The card reader takes cards only, never cash",
+            {
+              "text": "Night shift has the best ideas on flow",
+              "votes": 1
+            },
+            "Reminder texts arrive after the visit has started"
+          ]
+        },
+        {
+          "title": "After the visit ends",
+          "body": "So we fix the forms first and measure wait times",
+          "notes": [
+            {
+              "text": "Kiosk screens time out before you finish",
+              "votes": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "note-board",
+      "title": "Small board",
+      "items": [
+        {
+          "title": "Keep",
+          "body": "Short notes are set large.",
+          "notes": [
+            "Walk-in mornings",
+            "Text reminders"
+          ]
+        },
+        {
+          "title": "Change",
+          "body": "One sign per queue.",
+          "notes": [
+            "Two queues",
+            {
+              "text": "Cash at the desk",
+              "votes": 3
+            }
+          ]
+        }
+      ],
+      "steps": true
+    }
+  ]
+}

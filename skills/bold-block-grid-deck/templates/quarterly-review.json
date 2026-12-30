@@ -1,0 +1,17 @@
+{
+  "title": "Quarterly review template",
+  "lang": "en",
+  "footer": "Quarterly review",
+  "style": { "palette": "night", "density": "speaker" },
+  "slides": [
+    { "layout": "title", "kicker": "Quarterly review", "title": "The quarter in **one** headline", "subtitle": "Scope: which teams or sites, and the headline volume." },
+    { "layout": "mosaic", "title": "The quarter at a glance", "items": [ { "title": "Volume", "value": "2.41M", "body": "Change on last quarter." }, { "title": "Service level", "value": "96.2%", "body": "Against target." }, { "title": "Quality", "value": "99.7%", "body": "The quality measure that matters most." }, { "title": "Cost", "value": "£1.84", "body": "Unit cost and its change." } ], "statement": "The one line that sums it up.", "notes": "Six tiles: the title, four numbers and a statement." },
+    { "layout": "section", "number": "01", "kicker": "Throughput", "title": "First theme in five words" },
+    { "layout": "line", "title": "Weekly volume", "data": [ { "label": "Wk 1", "value": 162 }, { "label": "Wk 2", "value": 168 }, { "label": "Wk 3", "value": 171 } ], "notes": "Real data only; up to 12 points." },
+    { "layout": "bars", "title": "Productivity by team or site", "data": [ { "label": "Site one", "value": 31.4 }, { "label": "Site two", "value": 24.8 } ] },
+    { "layout": "bignumber", "kicker": "What changed", "number": "-34%", "label": "The improvement behind the quarter, in plain words" },
+    { "layout": "comparison", "title": "Where the laggard differs", "left": { "title": "Behind", "items": ["How it works there"] }, "right": { "title": "Ahead", "items": ["How it works here"] } },
+    { "layout": "timeline", "title": "Next quarter", "items": [ { "when": "Oct", "what": "First action" }, { "when": "Nov", "what": "Second action" }, { "when": "Dec", "what": "The big moment" } ], "steps": true },
+    { "layout": "closing", "title": "Next review: **the date**", "subtitle": "What each lead brings.", "contact": "ops-review@example.com" }
+  ]
+}

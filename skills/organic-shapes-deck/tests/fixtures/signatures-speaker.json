@@ -1,0 +1,34 @@
+{
+  "title": "Organic shapes signature",
+  "lang": "en",
+  "style": {
+    "density": "speaker"
+  },
+  "footer": "Figures are illustrative.",
+  "brand": false,
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Blob feature at its limits",
+      "subtitle": "The signature layout with the longest key message and supporting line it allows."
+    },
+    {
+      "layout": "blob-feature",
+      "kicker": "The one number to remember",
+      "text": "Small shared gardens fed four hundred and twelve local families across our whole town this year.",
+      "support": "Every Saturday box went to the food bank on Mill Lane, from early June to the end of October, carried by two cargo bikes.",
+      "footnote": "Weighed at the shed every Saturday and logged on the whiteboard, then copied into the shared sheet by the lead."
+    },
+    {
+      "layout": "blob-feature",
+      "kicker": "Without a supporting line",
+      "text": "Small shared gardens fed four hundred and twelve local families across our whole town this year.",
+      "footnote": "Weighed at the shed every Saturday and logged on the whiteboard, then copied into the shared sheet by the lead."
+    },
+    {
+      "layout": "blob-feature",
+      "text": "Twelve plots, one shed.",
+      "support": "Short messages are set large."
+    }
+  ]
+}

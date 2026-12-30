@@ -1,0 +1,24 @@
+{
+  "title": "Member meeting story template",
+  "lang": "en",
+  "footer": "Union or association name",
+  "style": { "palette": "pine", "fonts": "placard", "density": "speaker" },
+  "slides": [
+    { "layout": "title", "kicker": "the ask in four words", "title": "The demand in five words", "subtitle": "Member meeting: what members told us, what we are asking for, and how the vote works." },
+    { "layout": "agenda", "items": ["What members told us", "Our demands", "How the vote works", "What happens next"] },
+    { "layout": "bignumber", "kicker": "the real number", "number": "1 : 9", "label": "The one finding everyone will remember, and the safe or fair level." },
+    { "layout": "bars", "title": "Where it is worst", "unit": "%", "data": [
+      { "label": "First site", "value": 64, "highlight": true }, { "label": "Second site", "value": 48 }, { "label": "Third site", "value": 41 }
+    ] },
+    { "layout": "statement", "kicker": "we're not asking for much", "text": "The demand, as a plain sentence a member can say to a manager." },
+    { "layout": "columns", "title": "Our demands", "items": [
+      { "title": "First demand", "body": "Exactly what it means in practice." }, { "title": "Second demand", "body": "Exactly what it means in practice." }, { "title": "Third demand", "body": "Exactly what it means in practice." }
+    ] },
+    { "layout": "comparison", "title": "Their offer against our ask", "left": { "title": "Their offer", "items": ["What they offer on the first demand", "What they offer on the second"] }, "right": { "title": "Our ask", "items": ["What we ask on the first demand", "What we ask on the second"] } },
+    { "layout": "timeline", "title": "How we got here", "items": [{ "when": "2024", "what": "Where it started" }, { "when": "Jan", "what": "The survey or petition" }, { "when": "May", "what": "The vote" }] },
+    { "layout": "process", "title": "How the vote works", "items": [{ "title": "Check your details", "body": "Who to tell, and by when." }, { "title": "Vote", "body": "How, and the closing date." }, { "title": "The count", "body": "Who counts it and when the result is out." }] },
+    { "layout": "quote", "text": "A member's own words about what it is like, exactly as they said them.", "who": "Name, their job" },
+    { "layout": "placard", "kicker": "vote yes by the deadline", "text": "One nurse. Four patients.", "points": ["How the ballot reaches members and the closing date.", "Who to ask if it has not arrived."], "ribbon": "Union name · The demand" },
+    { "layout": "closing", "title": "Vote yes. Stand together.", "subtitle": "What reps hand out on the way out.", "contact": "union.example/ballot" }
+  ]
+}

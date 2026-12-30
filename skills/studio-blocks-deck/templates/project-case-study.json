@@ -1,0 +1,19 @@
+{
+  "title": "Project case study story template",
+  "lang": "en",
+  "footer": "Case study",
+  "style": { "palette": "chalk", "fonts": "serif", "density": "reading" },
+  "slides": [
+    { "layout": "title", "kicker": "Case study · year", "title": "What you made, and for whom, in one line", "subtitle": "The client, the timeframe and the one result people should remember.", "body": "Two or three sentences of context for someone reading this without you: who the client is, what they sell and why they came to you." },
+    { "layout": "statement", "kicker": "The brief", "text": "The problem in the client's words, and what they hoped would change.", "body": "Where the brief came from and what had already been tried." },
+    { "layout": "bignumber", "kicker": "After launch", "number": "+38%", "label": "The headline result, with the measure spelled out", "footnote": "Say how it was measured and over which months.", "notes": "Only a number the client measured." },
+    { "layout": "section", "number": "01", "kicker": "What we changed", "title": "The principle behind every decision" },
+    { "layout": "stacked-blocks", "kicker": "The new system", "title": "The layers, from first sight to delivery", "items": [ { "title": "First impression", "body": "What a customer meets first, and the standard it now follows." }, { "title": "The decision", "body": "What helps them decide, shown where they look." }, { "title": "The checkout", "body": "How the last step got shorter, and by how much." } ], "body": "How the layers were tested, and which one mattered most.", "steps": true },
+    { "layout": "process", "title": "How the project ran", "items": [ { "title": "Listen", "body": "Visits, calls and what you read." }, { "title": "Make", "body": "The main piece of work." }, { "title": "Launch", "body": "How it went live." }, { "title": "Tune", "body": "What you changed after launch." } ], "steps": true },
+    { "layout": "comparison", "title": "Before and after", "left": { "title": "Before", "items": ["The old way, plainly", "What it cost the client"] }, "right": { "title": "After", "items": ["The new way, plainly", "What it saves now"] } },
+    { "layout": "line", "title": "The result over time", "data": [ { "label": "Jan", "value": 190 }, { "label": "Feb", "value": 200 }, { "label": "Mar", "value": 250 }, { "label": "Apr", "value": 280 } ], "body": "Point at the launch month, and name anything else that could explain the change.", "notes": "Real data only." },
+    { "layout": "quote", "text": "The client's own words about what changed for them.", "who": "Name, role, client" },
+    { "layout": "team", "title": "Who worked on it", "items": [ { "name": "Studio lead", "role": "Design lead" }, { "name": "Client lead", "role": "Founder" } ] },
+    { "layout": "closing", "title": "What this project proves", "subtitle": "Who should get in touch, and why.", "contact": "studio@example.com" }
+  ]
+}

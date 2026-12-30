@@ -1,0 +1,12 @@
+{
+  "schema": "sketo.brand/1",
+  "name": "VOLT",
+  "colours": [
+    { "name": "Acid", "hex": "#C8FF2E", "role": "accent" },
+    { "name": "Night", "hex": "#000000", "role": "ground" }
+  ],
+  "fonts": { "display": { "family": "Volt Sans", "file": "fonts/Placeholder.ttf", "licence": "unknown" } },
+  "logo": { "primary": "logo/logo.png", "minSize": { "px": 120 } },
+  "legal": { "disclaimer": "18+ only.", "requiredOn": ["ads"] },
+  "mood": "loud"
+}

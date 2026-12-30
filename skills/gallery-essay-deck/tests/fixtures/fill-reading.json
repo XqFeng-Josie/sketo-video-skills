@@ -1,0 +1,90 @@
+{
+  "title": "Fill fixture",
+  "lang": "en",
+  "footer": "Short content in reading density",
+  "style": {
+    "density": "reading"
+  },
+  "brand": false,
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Short content still fills"
+    },
+    {
+      "layout": "columns",
+      "title": "Three promises",
+      "items": [
+        {
+          "title": "Open on Mondays",
+          "body": "Seven days a week from May."
+        },
+        {
+          "title": "A second room",
+          "body": "A reading room with no till."
+        },
+        {
+          "title": "Paid Saturday jobs",
+          "body": "Two a year, for students."
+        }
+      ]
+    },
+    {
+      "layout": "stats",
+      "title": "A year in the shop",
+      "items": [
+        {
+          "value": "14,800",
+          "label": "books sold"
+        },
+        {
+          "value": "1,940",
+          "label": "special orders"
+        },
+        {
+          "value": "11",
+          "label": "book clubs"
+        }
+      ]
+    },
+    {
+      "layout": "stats",
+      "items": [
+        {
+          "value": "312",
+          "label": "pots"
+        },
+        {
+          "value": "47",
+          "label": "logbooks"
+        },
+        {
+          "value": "9",
+          "label": "glazes"
+        },
+        {
+          "value": "28 h",
+          "label": "longest firing"
+        }
+      ]
+    },
+    {
+      "layout": "process",
+      "title": "How it works",
+      "items": [
+        {
+          "title": "Ask",
+          "body": "A reader asks."
+        },
+        {
+          "title": "Read it twice",
+          "body": "Two of us read it."
+        },
+        {
+          "title": "Card",
+          "body": "We write a card."
+        }
+      ]
+    }
+  ]
+}

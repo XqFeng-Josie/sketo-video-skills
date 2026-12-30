@@ -1,0 +1,15 @@
+{
+  "title": "Signature layouts",
+  "lang": "en",
+  "brand": false,
+  "slides": [
+    { "layout": "title", "title": "Signature layouts", "subtitle": "A note wall and a pinned card." },
+    { "layout": "note-wall", "title": "What we heard", "margin": "Three of four said the same thing.", "steps": true, "items": [
+      { "title": "Too many tabs", "body": "Planners keep six tools open to answer one question about a shipment." },
+      { "title": "Late surprises", "body": "Delays surface on the day, not the week before." },
+      { "title": "Spreadsheets win", "body": "Every team keeps a private sheet because the shared one is out of date." },
+      { "title": "Trust the driver", "body": "The most reliable signal is still a phone call to the driver." }
+    ] },
+    { "layout": "pinned-card", "kicker": "The one thing", "text": "Planners don't need more data. They need the one shipment that will go wrong, a week early.", "margin": "This is the brief." }
+  ]
+}

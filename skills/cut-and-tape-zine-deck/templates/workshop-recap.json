@@ -1,0 +1,16 @@
+{
+  "title": "Workshop recap story template",
+  "lang": "en",
+  "footer": "Workshop name · Recap",
+  "style": { "palette": "bluebook", "fonts": "broadsheet", "density": "speaker" },
+  "slides": [
+    { "layout": "title", "kicker": "Recap", "title": "What we made at the workshop", "subtitle": "Where and when, and who was in the room." },
+    { "layout": "agenda", "items": ["What we set out to do", "What people made", "What we learned", "What happens next"] },
+    { "layout": "taped-cards", "kicker": "Made on the day", "title": "Four things people made", "items": [ { "title": "First thing", "body": "One line on it." }, { "title": "Second thing", "body": "One line on it." }, { "title": "Third thing", "body": "One line on it." }, { "title": "Fourth thing", "body": "One line on it." } ] },
+    { "layout": "columns", "title": "What we learned", "items": [ { "title": "First lesson", "body": "One or two sentences." }, { "title": "Second lesson", "body": "One or two sentences." }, { "title": "Third lesson", "body": "One or two sentences." } ], "steps": true },
+    { "layout": "comparison", "title": "Before and after the day", "left": { "title": "Before", "items": ["What people thought first"] }, "right": { "title": "After", "items": ["What they thought by the end"] } },
+    { "layout": "quote", "text": "One participant's words about the day.", "who": "Their name" },
+    { "layout": "team", "title": "Who ran it", "items": [ { "name": "First host", "role": "What they did" }, { "name": "Second host", "role": "What they did" } ] },
+    { "layout": "closing", "title": "Join the next one", "subtitle": "The date and where to sign up.", "contact": "workshops@yourgroup.example" }
+  ]
+}

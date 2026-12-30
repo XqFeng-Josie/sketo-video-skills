@@ -29,6 +29,34 @@
         "./skills/beat-cut-photo-montage",
         "./skills/year-in-numbers"
       ]
+    },
+    {
+      "name": "ppt-skills",
+      "source": "./",
+      "strict": false,
+      "description": "Skills that make finished presentation slides in 19 designed styles: pitch decks, talks, lectures, workshops, reports and photo stories. Each deck is one HTML file with a presenter view, plus a PDF and a picture of every slide. Not editable PowerPoint files",
+      "homepage": "https://sketo.tech/skills?utm_source=github",
+      "skills": [
+        "./skills/bold-block-grid-deck",
+        "./skills/campaign-placard-deck",
+        "./skills/studio-blocks-deck",
+        "./skills/daisy-classroom-deck",
+        "./skills/cut-and-tape-zine-deck",
+        "./skills/organic-shapes-deck",
+        "./skills/sticker-frame-deck",
+        "./skills/swiss-grid-pitch-deck",
+        "./skills/graph-paper-report-deck",
+        "./skills/sticky-note-wall-deck",
+        "./skills/keynote-big-type-deck",
+        "./skills/gallery-essay-deck",
+        "./skills/capsule-tag-deck",
+        "./skills/pinned-paper-deck",
+        "./skills/editorial-feature-deck",
+        "./skills/ruled-table-deck",
+        "./skills/scholarly-lecture-deck",
+        "./skills/code-morph-talk-deck",
+        "./skills/holiday-advent-deck"
+      ]
     }
   ]
 }

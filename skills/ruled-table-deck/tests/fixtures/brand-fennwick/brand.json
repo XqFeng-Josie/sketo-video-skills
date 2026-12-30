@@ -1,0 +1,14 @@
+{
+  "schema": "sketo.brand/1",
+  "name": "Fennwick",
+  "fullName": "Fennwick Seed Library",
+  "colours": [
+    { "name": "Moss Ink", "hex": "#EEE9DC", "role": "primary", "use": "Type" },
+    { "name": "Fen", "hex": "#1E2622", "role": "ground", "use": "Walls and pages" },
+    { "name": "Seed Gold", "hex": "#C9A04A", "role": "accent", "use": "Labels and the marked row" }
+  ],
+  "colourPolicy": "adjust-text",
+  "fonts": {
+    "display": { "family": "Fennwick Display", "file": "../../../assets/fonts/BodoniModa.woff2", "licence": "OFL-1.1", "weight": 500 }
+  }
+}

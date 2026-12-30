@@ -1,0 +1,105 @@
+{
+  "title": "Tidepool sticker-card conformance",
+  "lang": "en",
+  "style": {
+    "density": "speaker"
+  },
+  "footer": "Figures are illustrative.",
+  "brand": false,
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Signature layouts at their limits",
+      "subtitle": "Every field at its maximum."
+    },
+    {
+      "layout": "sticker-card",
+      "text": "Night flow is the clearest sign of a hidden leak and the sensor clips onto the main pipe in ten quiet minutes with no shutdown.",
+      "stickers": [
+        {
+          "shape": "burst",
+          "word": "Fewer alarms"
+        },
+        {
+          "shape": "label",
+          "word": "Pilot result"
+        },
+        {
+          "shape": "bubble",
+          "word": "Quiet nights"
+        }
+      ],
+      "kicker": "Pilot results from forty office buildings",
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used."
+    },
+    {
+      "layout": "sticker-card",
+      "text": "Night flow is the clearest sign of a hidden leak and the sensor clips onto the main pipe in ten quiet minutes with no shutdown.",
+      "stickers": [
+        {
+          "shape": "badge",
+          "word": "Installed"
+        },
+        {
+          "shape": "arrow",
+          "word": "Ten minutes"
+        },
+        {
+          "shape": "dot",
+          "word": "-20%"
+        }
+      ],
+      "kicker": "Pilot results from forty office buildings",
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used."
+    },
+    {
+      "layout": "sticker-card",
+      "text": "Night flow is the clearest sign of a hidden leak and the sensor clips onto the main pipe in ten quiet minutes with no shutdown.",
+      "stickers": [
+        {
+          "shape": "burst",
+          "icon": "star"
+        },
+        {
+          "shape": "heart"
+        },
+        {
+          "shape": "bolt"
+        }
+      ],
+      "kicker": "Pilot results from forty office buildings",
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used."
+    },
+    {
+      "layout": "sticker-card",
+      "text": "Night flow is the clearest sign of a hidden leak and the sensor clips onto the main pipe in ten quiet minutes with no shutdown.",
+      "stickers": [
+        {
+          "shape": "label",
+          "word": "Twelve chars"
+        }
+      ]
+    },
+    {
+      "layout": "sticker-card",
+      "text": "Night flow is the clearest sign of a hidden leak and the sensor clips onto the main pipe in ten quiet minutes with no shutdown.",
+      "stickers": [
+        {
+          "shape": "dot",
+          "icon": "smile"
+        },
+        {
+          "shape": "bubble"
+        }
+      ]
+    },
+    {
+      "layout": "sticker-card",
+      "text": "Small fixes, found early."
+    },
+    {
+      "layout": "closing",
+      "title": "Thank you"
+    }
+  ]
+}

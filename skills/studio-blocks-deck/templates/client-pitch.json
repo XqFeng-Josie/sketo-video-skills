@@ -1,0 +1,19 @@
+{
+  "title": "Client pitch story template",
+  "lang": "en",
+  "footer": "Studio proposal",
+  "style": { "palette": "clay", "density": "speaker" },
+  "slides": [
+    { "layout": "title", "kicker": "Proposal · month and year", "title": "The change the client will see, in one line", "subtitle": "Who you are, who it is for and what the proposal covers.", "notes": "A promise the client can repeat to their board, not the project name." },
+    { "layout": "agenda", "items": ["What we saw", "The idea", "How it works", "Plan and budget", "Next steps"] },
+    { "layout": "statement", "kicker": "The problem", "text": "The problem as the client's customers feel it, in one sentence.", "notes": "Use something you saw on a visit or in their data, not a market trend." },
+    { "layout": "stats", "title": "What the audit found", "items": [ { "value": "61%", "label": "The finding that surprised the client most" }, { "value": "9", "label": "A count that shows the mess" }, { "value": "3 in 10", "label": "A share that shows the cost" } ], "steps": true, "notes": "Only numbers you measured or the client gave you." },
+    { "layout": "section", "number": "01", "kicker": "The idea", "title": "Name the idea in five words" },
+    { "layout": "stacked-blocks", "kicker": "The system", "title": "How the idea is built", "items": [ { "title": "The core", "body": "The one element everything else depends on." }, { "title": "The colours", "body": "How colour is used, and the rule that keeps it calm." }, { "title": "The type", "body": "The voice of the type and where it is set big." } ], "extra": [ { "title": "The rollout kit", "body": "What arrives on day one for the client's team." } ], "steps": true, "notes": "Three to five layers, bottom layer last. Labels up to four words, lines up to twelve." },
+    { "layout": "columns", "title": "Where it shows up", "items": [ { "title": "On the street", "body": "The most public place the idea appears." }, { "title": "Inside", "body": "Where customers spend the most time." }, { "title": "Online", "body": "The screen version of the same rules." } ], "steps": true },
+    { "layout": "timeline", "title": "From yes to launch", "items": [ { "when": "Wk 1", "what": "Kick-off and site visits" }, { "when": "Wk 4", "what": "Routes reviewed with the client" }, { "when": "Wk 8", "what": "Sign-off" }, { "when": "Wk 12", "what": "Launch" } ], "steps": true },
+    { "layout": "bars", "title": "Where the budget goes", "unit": "£k", "data": [ { "label": "Strategy", "value": 20 }, { "label": "Design", "value": 45 }, { "label": "Rollout", "value": 35 } ], "notes": "Replace with the real quote." },
+    { "layout": "quote", "text": "Something the client said in the first meeting that the work answers.", "who": "Name, role" },
+    { "layout": "closing", "title": "The one thing you want them to say yes to", "subtitle": "The first date you can start.", "contact": "hello@studio.example" }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Community report story template",
+  "lang": "en",
+  "footer": "Group name · Report to the funder",
+  "style": { "palette": "kraft", "fonts": "pressroom", "density": "reading" },
+  "slides": [
+    { "layout": "title", "kicker": "Report", "title": "A year of the project, in one line", "subtitle": "Who this report is for and what it asks of them." },
+    { "layout": "statement", "kicker": "In one line", "text": "The single result the reader should remember.", "body": "Two or three sentences of context, because a report is read alone." },
+    { "layout": "stats", "title": "The year in numbers", "items": [ { "value": "412", "label": "The people or households reached" }, { "value": "1,906", "label": "The main activity, counted" }, { "value": "38", "label": "Volunteers or staff" } ], "body": "Where the numbers come from and what they leave out." },
+    { "layout": "bars", "title": "A claim the chart proves", "unit": "", "data": [ { "label": "First", "value": 312 }, { "label": "Second", "value": 244 }, { "label": "Third", "value": 187 } ], "body": "One sentence on what the chart shows." },
+    { "layout": "taped-cards", "kicker": "Who came", "title": "The people behind the numbers", "items": [ { "title": "First group", "body": "Who they are and why they came." }, { "title": "Second group", "body": "Who they are and why they came." }, { "title": "Third group", "body": "Who they are and why they came." }, { "title": "Fourth group", "body": "Who they are and why they came." } ], "body": "What surprised you about who turned up." },
+    { "layout": "bignumber", "kicker": "What it cost", "number": "£6,840", "label": "The full running cost for the year", "body": "Cost per person or per activity, and where the money came from." },
+    { "layout": "timeline", "title": "What next year brings", "items": [ { "when": "March", "what": "The first change" }, { "when": "June", "what": "The second change" }, { "when": "December", "what": "The target for the year" } ], "body": "What the plan depends on." },
+    { "layout": "closing", "title": "What we ask for", "subtitle": "The amount, and what it pays for.", "contact": "name@yourgroup.example" }
+  ]
+}

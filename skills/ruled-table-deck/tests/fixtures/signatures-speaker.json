@@ -1,0 +1,251 @@
+{
+  "title": "Index table limits, speaker",
+  "lang": "en",
+  "footer": "Figures are illustrative.",
+  "brand": false,
+  "style": {
+    "density": "speaker"
+  },
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Index tables at their limits",
+      "subtitle": "Every row count, every column, every field at its maximum."
+    },
+    {
+      "layout": "index-table",
+      "kicker": "Minute and the team reviews each",
+      "title": "Team reviews each anomaly before customers see it so most",
+      "items": [
+        {
+          "title": "Readings arrive every minute and the",
+          "body": "Readings arrive every minute and the team reviews each anomaly before customers.",
+          "meta": "Ref. 2026-114-A/88"
+        },
+        {
+          "title": "Minute and the team reviews each",
+          "body": "The team reviews each anomaly before customers see it so most leaks.",
+          "meta": "SKU 4471-0093-22-B"
+        },
+        {
+          "title": "Team reviews each anomaly before customers",
+          "body": "Before customers see it so most leaks are fixed within a working.",
+          "meta": "Q3 2026, all regions"
+        }
+      ],
+      "footnote": "Minute and the team reviews each anomaly before customers see it so most leaks are fixed within a working day.",
+      "steps": true
+    },
+    {
+      "layout": "index-table",
+      "kicker": "And the team reviews each anomaly",
+      "title": "Each anomaly before customers see it so most leaks are",
+      "items": [
+        {
+          "title": "Readings arrive every minute and the",
+          "body": "Readings arrive every minute and the team reviews each anomaly before customers.",
+          "meta": "Ref. 2026-114-A/88"
+        },
+        {
+          "title": "Minute and the team reviews each",
+          "body": "The team reviews each anomaly before customers see it so most leaks.",
+          "meta": "SKU 4471-0093-22-B"
+        },
+        {
+          "title": "Team reviews each anomaly before customers",
+          "body": "Before customers see it so most leaks are fixed within a working.",
+          "meta": "Q3 2026, all regions"
+        },
+        {
+          "title": "Anomaly before customers see it so",
+          "body": "Most leaks are fixed within a working day Readings arrive every minute.",
+          "meta": "$1,142,500 per year"
+        }
+      ],
+      "footnote": "Minute and the team reviews each anomaly before customers see it so most leaks are fixed within a working day.",
+      "steps": true,
+      "mark": 2,
+      "labels": {
+        "no": "Item",
+        "title": "Material",
+        "body": "How it is used",
+        "meta": "Supplier"
+      }
+    },
+    {
+      "layout": "index-table",
+      "kicker": "Team reviews each anomaly before customers",
+      "title": "See it so most leaks are fixed within a working",
+      "items": [
+        {
+          "title": "Readings arrive every",
+          "body": "Readings arrive every minute and the."
+        },
+        {
+          "title": "Minute and the",
+          "body": "The team reviews each anomaly before."
+        },
+        {
+          "title": "Team reviews each",
+          "body": "Before customers see it so most."
+        },
+        {
+          "title": "Anomaly before customers",
+          "body": "Most leaks are fixed within a."
+        }
+      ],
+      "extra": [
+        {
+          "title": "See it so",
+          "body": "A working day Readings arrive every."
+        },
+        {
+          "title": "Most leaks are",
+          "body": "Every minute and the team reviews."
+        }
+      ],
+      "footnote": "Minute and the team reviews each anomaly before customers see it so most leaks are fixed within a working day.",
+      "steps": true,
+      "mark": 6
+    },
+    {
+      "layout": "index-table",
+      "kicker": "Reviews each anomaly before customers see",
+      "title": "So most leaks are fixed within a working day Readings",
+      "items": [
+        {
+          "title": "Readings arrive every",
+          "body": "Readings arrive every minute and the.",
+          "meta": "Ref. 2026-114-A/88"
+        },
+        {
+          "title": "Minute and the",
+          "body": "The team reviews each anomaly before.",
+          "meta": "SKU 4471-0093-22-B"
+        },
+        {
+          "title": "Team reviews each",
+          "body": "Before customers see it so most.",
+          "meta": "Q3 2026, all regions"
+        },
+        {
+          "title": "Anomaly before customers",
+          "body": "Most leaks are fixed within a.",
+          "meta": "$1,142,500 per year"
+        }
+      ],
+      "extra": [
+        {
+          "title": "See it so",
+          "body": "A working day Readings arrive every.",
+          "meta": "Ref. 2026-114-A/88"
+        },
+        {
+          "title": "Most leaks are",
+          "body": "Every minute and the team reviews.",
+          "meta": "SKU 4471-0093-22-B"
+        },
+        {
+          "title": "Fixed within a",
+          "body": "Reviews each anomaly before customers see.",
+          "meta": "Q3 2026, all regions"
+        }
+      ],
+      "footnote": "Minute and the team reviews each anomaly before customers see it so most leaks are fixed within a working day.",
+      "steps": true
+    },
+    {
+      "layout": "index-table",
+      "kicker": "Reviews each anomaly before customers see",
+      "title": "So most leaks are fixed within a working day Readings",
+      "items": [
+        {
+          "title": "Readings arrive every",
+          "body": "Readings arrive every minute and the.",
+          "meta": "Ref. 2026-114-A/88"
+        },
+        {
+          "title": "Minute and the",
+          "body": "The team reviews each anomaly before.",
+          "meta": "SKU 4471-0093-22-B"
+        },
+        {
+          "title": "Team reviews each",
+          "body": "Before customers see it so most.",
+          "meta": "Q3 2026, all regions"
+        },
+        {
+          "title": "Anomaly before customers",
+          "body": "Most leaks are fixed within a.",
+          "meta": "$1,142,500 per year"
+        }
+      ],
+      "extra": [
+        {
+          "title": "See it so",
+          "body": "A working day Readings arrive every.",
+          "meta": "Ref. 2026-114-A/88"
+        },
+        {
+          "title": "Most leaks are",
+          "body": "Every minute and the team reviews.",
+          "meta": "SKU 4471-0093-22-B"
+        },
+        {
+          "title": "Fixed within a",
+          "body": "Reviews each anomaly before customers see.",
+          "meta": "Q3 2026, all regions"
+        }
+      ],
+      "footnote": "Minute and the team reviews each anomaly before customers see it so most leaks are fixed within a working day.",
+      "steps": true,
+      "mark": 1
+    },
+    {
+      "layout": "index-table",
+      "kicker": "The team reviews each anomaly before",
+      "title": "Before customers see it so most leaks are fixed within",
+      "items": [
+        {
+          "title": "Readings arrive every",
+          "body": "Readings arrive every minute and the.",
+          "meta": "Ref. 2026-114-A/88",
+          "no": "A.12"
+        },
+        {
+          "title": "Minute and the",
+          "body": "The team reviews each anomaly before.",
+          "meta": "SKU 4471-0093-22-B",
+          "no": "A.12"
+        },
+        {
+          "title": "Team reviews each",
+          "body": "Before customers see it so most.",
+          "meta": "Q3 2026, all regions",
+          "no": "A.12"
+        },
+        {
+          "title": "Anomaly before customers",
+          "body": "Most leaks are fixed within a.",
+          "meta": "$1,142,500 per year",
+          "no": "A.12"
+        }
+      ],
+      "extra": [
+        {
+          "title": "See it so",
+          "body": "A working day Readings arrive every.",
+          "meta": "Ref. 2026-114-A/88",
+          "no": "A.12"
+        }
+      ],
+      "footnote": "Minute and the team reviews each anomaly before customers see it so most leaks are fixed within a working day.",
+      "steps": true
+    },
+    {
+      "layout": "closing",
+      "title": "End of the index",
+      "contact": "index@example.com"
+    }
+  ]
+}

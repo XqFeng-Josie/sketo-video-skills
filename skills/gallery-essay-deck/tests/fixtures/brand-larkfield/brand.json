@@ -1,0 +1,41 @@
+{
+  "schema": "sketo.brand/1",
+  "name": "Larkfield",
+  "fullName": "Larkfield Bakehouse",
+  "updated": "2026-11-30",
+  "locale": "en-GB",
+  "web": "larkfield.example",
+  "colours": [
+    { "name": "Rye Crust", "hex": "#3A2A1F", "role": "primary", "use": "Type and logo" },
+    { "name": "Flour",     "hex": "#F3EBDD", "role": "ground",  "use": "Paper and walls" },
+    { "name": "Ember",     "hex": "#A9532C", "role": "accent",  "use": "Stickers, the oven light", "pantone": "7592 C" },
+    { "name": "Oat",       "hex": "#D9C7A3", "role": "support" },
+    { "name": "Sorrel",    "hex": "#6C7A4F", "role": "support" }
+  ],
+  "colourPolicy": "adjust-text",
+  "fonts": {
+    "display": { "family": "Fraunces", "key": "fraunces", "weight": 420 },
+    "text":    { "family": "Brand Grotesk", "weight": 400, "licence": "commercial", "embed": false }
+  },
+  "logo": {
+    "primary": "logo/primary.svg", "onDark": "logo/primary-white.svg", "mark": "logo/mark.svg",
+    "clearSpace": "cap-height", "minSize": { "px": 96, "mm": 25 }, "alt": "Larkfield Bakehouse"
+  },
+  "voice": {
+    "words": [{ "word": "Exact", "means": "Weights, times and grains.", "not": "\"artisan\"" }],
+    "do": ["Two-day rye, 900 g, £5.20."],
+    "dont": ["Lovingly handcrafted artisan goodness!"],
+    "avoidWords": ["artisan", "crafted", "amazing"]
+  },
+  "rules": {
+    "do": ["Logo on Flour or Rye Crust only"],
+    "dont": ["No photos behind the logo without the Flour plate", "No drop shadows on type"]
+  },
+  "legal": {
+    "copyright": "© 2026 Larkfield Bakehouse Ltd",
+    "trademark": "Larkfield is a registered trade mark of Larkfield Bakehouse Ltd.",
+    "disclaimer": "",
+    "requiredOn": ["ads", "print"]
+  },
+  "source": { "tool": "brand-guidelines-book", "edition": "Edition 1.0 · November 2026" }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Trend index story template",
+  "lang": "en",
+  "footer": "Desk or team name · Trend index",
+  "style": { "palette": "indigo", "fonts": "drafting", "density": "reading" },
+  "slides": [
+    { "layout": "title", "kicker": "Trend index / edition", "title": "What your field does *next*", "subtitle": "How many signals made the index, and where you looked for them.", "body": "One short paragraph on the method: how many places you watched, how often, and what a signal had to do to count." },
+    { "layout": "statement", "kicker": "How we count", "text": "A signal counts when we see it in *several places*, twice, a season apart.", "body": "Why the rule matters, and what it keeps out of the index." },
+    { "layout": "square-index", "kicker": "The signals", "title": "What spreads *next*", "of": 12, "data": [ { "label": "First signal", "value": 11, "note": "One line on what it is." }, { "label": "Second signal", "value": 9, "note": "One line on what it is." }, { "label": "Third signal", "value": 8, "note": "One line on what it is." }, { "label": "Fourth signal", "value": 6, "note": "One line on what it is." }, { "label": "Fifth signal", "value": 5, "note": "One line on what it is." } ], "footnote": "What one square counts." },
+    { "layout": "columns", "title": "The forces behind the *shift*", "items": [ { "title": "First force", "body": "What changed and which signals it explains." }, { "title": "Second force", "body": "What changed and which signals it explains." }, { "title": "Third force", "body": "What changed and which signals it explains." } ] },
+    { "layout": "line", "title": "The leading signal, *quarter by quarter*", "unit": "", "data": [ { "label": "Q1", "value": 4 }, { "label": "Q2", "value": 6 }, { "label": "Q3", "value": 9 }, { "label": "Q4", "value": 11 } ], "body": "Where the counts come from." },
+    { "layout": "stats", "title": "What the signal brings", "items": [ { "value": "+18%", "label": "a measured effect" }, { "value": "11 min", "label": "a second measured effect" } ] },
+    { "layout": "process", "title": "How we score a *signal*", "items": [ { "title": "Spot", "body": "How a signal is first logged." }, { "title": "Count", "body": "When it enters the long list." }, { "title": "Rank", "body": "How momentum is scored." } ] },
+    { "layout": "bullets", "title": "What practitioners told us", "items": ["The first piece of advice, in their words.", "The second piece of advice.", "The third piece of advice."] },
+    { "layout": "timeline", "title": "What to watch *next year*", "items": [ { "when": "March", "what": "A dated event that matters" }, { "when": "June", "what": "A second dated event" }, { "when": "December", "what": "The next edition" } ] },
+    { "layout": "closing", "title": "Borrow what *works*", "subtitle": "Where the full index lives.", "contact": "website or email" }
+  ]
+}

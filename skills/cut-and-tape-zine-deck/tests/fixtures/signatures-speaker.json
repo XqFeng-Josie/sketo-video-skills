@@ -1,0 +1,100 @@
+{
+ "title": "Taped cards signature fixture",
+ "lang": "en",
+ "footer": "Back Lane Press \u00b7 signature fixture",
+ "style": {
+  "density": "speaker"
+ },
+ "slides": [
+  {
+   "layout": "title",
+   "kicker": "Issue 04",
+   "title": "How a small zine reaches four hundred readers",
+   "subtitle": "Printing, folding, pricing and getting into shops, told from the back room of a print collective.",
+   "notes": "Opening."
+  },
+  {
+   "layout": "taped-cards",
+   "kicker": "Five cards",
+   "title": "What each copy costs us to make",
+   "items": [
+    {
+     "title": "Paper and the staples",
+     "body": "Borrowed riso drums printed every page over one long weekend"
+    },
+    {
+     "title": "Two riso drum passes",
+     "body": "Borrowed riso drums printed every page over one long weekend"
+    },
+    {
+     "title": "Postage to the stockists",
+     "body": "Borrowed riso drums printed every page over one long weekend"
+    },
+    {
+     "title": "Distribution and fair tables",
+     "body": "Borrowed riso drums printed every page over one long weekend"
+    }
+   ],
+   "extra": [
+    {
+     "title": "Envelopes, labels, string Envelopes,",
+     "body": "Borrowed riso drums printed every page over one long weekend"
+    }
+   ],
+   "footnote": "Five cards of four-word titles and the longest lines the signature takes.",
+   "notes": "Five at the limits."
+  },
+  {
+   "layout": "taped-cards",
+   "title": "Four things readers told us at the fair",
+   "steps": true,
+   "items": [
+    {
+     "title": "The paper smells like libraries",
+     "body": "Newsprint inside and kraft covers, folded by hand at the kitchen table before every"
+    },
+    {
+     "title": "Covers worth keeping on shelves",
+     "body": "Newsprint inside and kraft covers, folded by hand at the kitchen table before every"
+    },
+    {
+     "title": "Short pieces read on buses",
+     "body": "Newsprint inside and kraft covers, folded by hand at the kitchen table before every"
+    },
+    {
+     "title": "Prices anyone can actually pay",
+     "body": "Newsprint inside and kraft covers, folded by hand at the kitchen table before every"
+    }
+   ],
+   "footnote": "Four cards, five-word titles, longest lines, revealed in steps.",
+   "notes": "Four at limits."
+  },
+  {
+   "layout": "taped-cards",
+   "kicker": "House rules we print by, always",
+   "title": "House rules",
+   "items": [
+    {
+     "title": "Cut it shorter",
+     "body": "Every piece loses a third of its words before it goes anywhere near the"
+    },
+    {
+     "title": "Credit everyone",
+     "body": "Writers, folders, photographers and the shop that lends us the long stapler Writers, folders,"
+    },
+    {
+     "title": "Pay the printers",
+     "body": "The collective gets paid first, before covers, before postage, before anything else The collective"
+    }
+   ],
+   "notes": "Three cards with a long kicker set in mono."
+  },
+  {
+   "layout": "closing",
+   "title": "Send us your pages",
+   "subtitle": "Submissions open until the end of March.",
+   "contact": "letters@backlane-press.example.org",
+   "notes": "Close."
+  }
+ ]
+}

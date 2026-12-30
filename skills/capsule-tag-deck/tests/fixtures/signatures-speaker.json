@@ -1,0 +1,91 @@
+{
+ "title": "Tag cloud signature fixture",
+ "lang": "en",
+ "footer": "Capsule tag deck \u00b7 signature fixture",
+ "style": {
+  "density": "speaker"
+ },
+ "slides": [
+  {
+   "layout": "title",
+   "kicker": "Signature fixture",
+   "title": "Tag clouds at their limits",
+   "subtitle": "Twelve tags, five tags, steps and weights."
+  },
+  {
+   "layout": "tag-cloud",
+   "kicker": "Pilot interviews, 40 sites",
+   "title": "What facility teams told us after the first winter",
+   "items": [
+    "Shorter monthly reports",
+    "Calmer weekend call-outs",
+    "Fewer false alarm visits",
+    "Faster first responses",
+    "Cheaper insurance terms",
+    "Clearer owner for alerts"
+   ],
+   "extra": [
+    "Plain words, not charts",
+    "Night flow as signal",
+    "Ten minute installation",
+    "Each floor's own normal",
+    "Repairs caught early on",
+    "Three years of readings"
+   ],
+   "weights": [
+    3,
+    2,
+    1,
+    3,
+    2,
+    1,
+    1,
+    2,
+    3,
+    1,
+    2,
+    1
+   ],
+   "footnote": "Twelve tags of 24 characters, three of weight 3: the most the cloud takes.",
+   "notes": "The cloud at its limits."
+  },
+  {
+   "layout": "tag-cloud",
+   "title": "Five words people used most",
+   "items": [
+    "Calm",
+    "Clear",
+    "Quick",
+    "Cheap",
+    "Plain"
+   ],
+   "steps": true
+  },
+  {
+   "layout": "tag-cloud",
+   "kicker": "Default weights",
+   "title": "Items are heavier than extra tags",
+   "items": [
+    "Shorter monthly reports",
+    "Calmer weekend call-outs",
+    "Fewer false alarm visits",
+    "Faster first responses",
+    "Cheaper insurance terms",
+    "Clearer owner for alerts"
+   ],
+   "extra": [
+    "Plain words, not charts",
+    "Night flow as signal",
+    "Ten minute installation",
+    "Each floor's own normal",
+    "Repairs caught early on",
+    "Three years of readings"
+   ]
+  },
+  {
+   "layout": "closing",
+   "title": "Thank you",
+   "contact": "hello@example.com"
+  }
+ ]
+}

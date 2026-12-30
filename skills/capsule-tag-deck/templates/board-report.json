@@ -1,0 +1,18 @@
+{
+  "title": "Board report story template",
+  "lang": "en",
+  "footer": "Organisation · Annual report",
+  "style": { "palette": "mist", "fonts": "clean", "density": "reading" },
+  "slides": [
+    { "layout": "title", "kicker": "Board report · Month Year", "title": "What this year's results say", "subtitle": "One sentence on the scope: who answered, when and how.", "body": "Reading density: each slide may carry a short body paragraph (60 words at most) so the deck reads on its own without a speaker." },
+    { "layout": "statement", "kicker": "In one sentence", "text": "The single conclusion the board should take away, with the **key phrase** marked.", "body": "Why this is the conclusion, in two or three sentences." },
+    { "layout": "stats", "title": "The year in four numbers", "items": [ { "value": "1,204", "label": "responses, against last year" }, { "value": "87%", "label": "the headline measure" }, { "value": "23 min", "label": "the measure people complain about" }, { "value": "41%", "label": "a share that is changing" } ], "footnote": "How each figure is defined." },
+    { "layout": "line", "title": "A trend, stated as a claim", "unit": "", "data": [ { "label": "Jan", "value": 31 }, { "label": "Feb", "value": 30 }, { "label": "Mar", "value": 28 } ], "body": "What explains the bumps." },
+    { "layout": "tag-cloud", "kicker": "Free-text answers", "title": "What people asked for most", "items": ["Most asked", "Second", "Third"], "extra": ["Less often", "Less often", "Rare but telling"], "weights": [3, 2, 2, 1, 1, 1], "body": "How the answers were coded, and what the weights mean." },
+    { "layout": "bullets", "title": "What we heard, beyond the numbers", "items": ["A theme in one plain sentence.", "Another theme.", "A third theme."] },
+    { "layout": "columns", "title": "Priorities for next year", "items": [ { "title": "Priority one", "body": "What changes and who does it." }, { "title": "Priority two", "body": "What changes and who does it." }, { "title": "Priority three", "body": "What changes and who does it." } ] },
+    { "layout": "timeline", "title": "The plan", "items": [ { "when": "January", "what": "Approval" }, { "when": "March", "what": "First change live" }, { "when": "October", "what": "Measure again" } ] },
+    { "layout": "team", "title": "Who did this", "items": [ { "name": "Full Name", "role": "Role" }, { "name": "Full Name", "role": "Role" }, { "name": "Full Name", "role": "Role" } ] },
+    { "layout": "closing", "title": "Questions for the next meeting", "subtitle": "How and when to send them.", "contact": "chair@example.org" }
+  ]
+}

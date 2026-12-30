@@ -1,0 +1,81 @@
+{
+  "schema": "sketo.platforms/1",
+  "note": "Safe areas are shares of the frame (0-1): insets are kept free of text and logos, keepouts are extra rectangles where app UI sits. Values and sources were collected for ad-variant-pack (skills/ad-variant-pack/references/platform-specs.md, checked 2026-11-30). Re-check a profile before relying on it for a paid placement; platforms change their overlays.",
+  "default": "default",
+  "aliases": {
+    "instagram-feed": "meta-feed",
+    "facebook-feed": "meta-feed",
+    "instagram-stories": "meta-stories-reels",
+    "instagram-reels": "meta-stories-reels",
+    "facebook-reels": "meta-stories-reels",
+    "shorts": "youtube-shorts",
+    "linkedin": "linkedin-feed"
+  },
+  "profiles": {
+    "default": {
+      "label": "5% frame margin",
+      "category": "generic",
+      "insets": { "top": 0.05, "right": 0.05, "bottom": 0.05, "left": 0.05 },
+      "keepouts": [],
+      "source": "Sketo house rule (spec section 2.2, C4)",
+      "checked": "2026-11-30"
+    },
+    "meta-feed": {
+      "label": "Meta feed (Facebook and Instagram)",
+      "category": "social",
+      "insets": { "top": 0.055, "right": 0.055, "bottom": 0.055, "left": 0.055 },
+      "keepouts": [],
+      "image": { "formats": ["png", "jpeg"], "maxBytes": 31457280, "minWidth": 600, "ratios": ["4:5", "1:1", "1.91:1", "9:16"], "ratioTolerance": 0.03 },
+      "video": { "codecs": ["h264"], "maxBytes": 4294967296, "minDuration": 1, "ratios": ["4:5", "1:1", "9:16", "16:9"], "ratioTolerance": 0.03, "faststart": true },
+      "source": "https://www.facebook.com/business/ads-guide/update/image (no official overlay for feed; the 5.5% margin is a house rule)",
+      "checked": "2026-11-30"
+    },
+    "meta-stories-reels": {
+      "label": "Meta Stories and Reels",
+      "category": "social",
+      "insets": { "top": 0.14, "right": 0.06, "bottom": 0.35, "left": 0.06 },
+      "keepouts": [],
+      "image": { "formats": ["png", "jpeg"], "maxBytes": 31457280, "minWidth": 500, "ratios": ["9:16"], "ratioTolerance": 0.01 },
+      "video": { "codecs": ["h264"], "maxBytes": 4294967296, "minDuration": 1, "ratios": ["9:16"], "ratioTolerance": 0.01, "faststart": true },
+      "source": "https://www.facebook.com/business/ads-guide/update/video/instagram-reels ('leave at least 14% of the top, 35% of the bottom, and 6% on each side ... free from text')",
+      "checked": "2026-11-30"
+    },
+    "tiktok": {
+      "label": "TikTok In-Feed",
+      "category": "social",
+      "insets": { "top": 0.125, "right": 0.1111, "bottom": 0.3438, "left": 0.1111 },
+      "keepouts": [{ "x": 0.7778, "y": 0.4375, "w": 0.2222, "h": 0.5625 }],
+      "video": { "codecs": ["h264", "hevc"], "maxBytes": 524288000, "maxDuration": 600, "minWidth": 540, "ratios": ["9:16", "1:1", "16:9"], "ratioTolerance": 0.01, "faststart": true },
+      "source": "https://ads.tiktok.com/help/article/video-ads-specifications?lang=en (safe zone measured from the In-Feed overlay file in the zip linked there: sides 120, top 240, bottom 660 and a right column from y 840 at 1080x1920)",
+      "checked": "2026-11-30"
+    },
+    "youtube-shorts": {
+      "label": "YouTube Shorts",
+      "category": "social",
+      "insets": { "top": 0.15, "right": 0.1778, "bottom": 0.35, "left": 0.0444 },
+      "keepouts": [],
+      "video": { "codecs": ["h264", "vp9", "av1"], "ratios": ["9:16"], "ratioTolerance": 0.01, "faststart": true },
+      "source": "https://services.google.com/fh/files/misc/universalsafezones-youtube.pdf (vertical 1080x1920: clear area x 48-888, y 288-1248)",
+      "checked": "2026-11-30"
+    },
+    "linkedin-feed": {
+      "label": "LinkedIn feed",
+      "category": "social",
+      "insets": { "top": 0.05, "right": 0.05, "bottom": 0.05, "left": 0.05 },
+      "keepouts": [],
+      "image": { "formats": ["png", "jpeg", "gif"], "maxBytes": 5242880, "minWidth": 360, "ratios": ["1.91:1", "1:1", "4:5"], "ratioTolerance": 0.03 },
+      "video": { "codecs": ["h264"], "maxBytes": 524288000, "minDuration": 3, "maxDuration": 1800, "maxFps": 29.99, "ratios": ["16:9", "1:1", "4:5", "9:16"], "ratioTolerance": 0.03, "faststart": true },
+      "source": "https://www.linkedin.com/help/lms/answer/a426534 (images) and https://www.linkedin.com/help/lms/answer/a424737 (video: 'Less than 30 FPS'); no official overlay, 5% house margin",
+      "checked": "2026-11-30"
+    },
+    "print": {
+      "label": "Print (generic live area)",
+      "category": "print",
+      "marginMm": 5,
+      "insets": { "top": 0.05, "right": 0.05, "bottom": 0.05, "left": 0.05 },
+      "keepouts": [],
+      "source": "Sketo house rule: 5 mm inside the trim when the output gives its dpi, else 5% of the frame. Product-specific print profiles come with the print layer (print.json).",
+      "checked": "2026-11-30"
+    }
+  }
+}

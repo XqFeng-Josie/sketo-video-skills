@@ -1,0 +1,16 @@
+{
+  "title": "Glyph coverage № ✓",
+  "lang": "en",
+  "footer": "Fernhill №7 · spring → summer ✓",
+  "brand": false,
+  "slides": [
+    { "layout": "title", "kicker": "№7 · ✓ ₹ ₩ ₺", "title": "Prices → £18 · €21 · ₹1,600 ✓", "subtitle": "Rates ±2% ≈ fair; ≤3 days, ≥1 week, −40% · ₩ ₺ ₽ ✓ × • ½" },
+    { "layout": "statement", "kicker": "№ ✓ ₹ → ≈", "text": "Every glyph draws: ✓→←↑↓ №≈≤≥ −×÷± ₹₩₺₽ €£¥ ·•… –— and nothing falls back." },
+    { "layout": "bullets", "kicker": "Checklist ✓", "title": "Checklist → №3 ✓", "items": ["✓ Venue booked → Hall №2", "✓ Budget ≈ ₹4.2 lakh · ₩ ₺", "✗ Catering ≤ 40 guests · ±5"], "footnote": "Prices ≈ ₹ ₩ ₺ · checked ✓" },
+    { "layout": "columns", "title": "Markets → ₹ ₩ ₺", "items": [{ "title": "India ₹ ✓", "body": "Sales ≈ ₹1.6 cr → up 12% · №1 region." }, { "title": "Korea ₩ →", "body": "Orders ≥ ₩40m · steady ✓." }, { "title": "Türkiye ₺ ≈", "body": "Revenue ≈ ₺2.1m · −3% → flat." }] },
+    { "layout": "stats", "title": "Totals ✓ → №", "items": [{ "value": "₹1,600", "label": "per seat ✓" }, { "value": "₩40m", "label": "orders → Q3" }, { "value": "≈₺2.1m", "label": "revenue · №2" }] },
+    { "layout": "stats", "title": "Rated ✓ №7", "items": [{ "value": "★★★★★", "label": "guest rating ✓" }, { "value": "4.8 ★", "label": "average · №7" }] },
+    { "layout": "bars", "title": "Spend → ₹ ✓", "unit": "₹", "data": [{ "label": "Venue ✓", "value": 1600 }, { "label": "Food ≈", "value": 900 }, { "label": "Hall №2", "value": 400 }] },
+    { "layout": "closing", "title": "Thanks ✓ №7", "contact": "hello@example.com · ✓ → ₹" }
+  ]
+}

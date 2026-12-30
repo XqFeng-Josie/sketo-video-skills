@@ -1,0 +1,374 @@
+{
+  "title": "Tidepool conformance deck",
+  "lang": "en",
+  "style": {
+    "density": "reading"
+  },
+  "footer": "Figures are illustrative.",
+  "brand": false,
+  "slides": [
+    {
+      "layout": "title",
+      "kicker": "Seed round for commercial water monitoring",
+      "title": "We measured results across forty offices over two winters. It just works.",
+      "subtitle": "Installation needs no plumber and no shutdown of the building. Every building learns its own normal pattern over two weeks. Fewer surprises, calmer weekends.",
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Simple tools get used. Monthly reports compare each floor against its own history. Clear owners, clear next steps. Small fixes found early prevent large repairs later. Fewer surprises, calmer weekends. Water use fell by a fifth. Installation needs no plumber and no shutdown of the building. Early warning changes the whole job. Costs fall as volume grows. Reports are short.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "agenda",
+      "items": [
+        "Trust is built one alert at a time.",
+        "Fewer surprises, calmer weekends. Simple tools get used.",
+        "Ship small, learn fast, repeat. Reports are short.",
+        "It just works. Good data beats good intentions.",
+        "Simple tools get used. Fewer surprises, calmer weekends.",
+        "Ship small, learn fast, repeat. Reports are short."
+      ],
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Water use fell by a fifth. Costs fall as volume grows. It just works. Early warning changes the whole job. Small fixes found early prevent large repairs later. Customers keep the system because it pays for itself. Reports are short. The team reviews every anomaly before the customer sees it. Good data beats good intentions. Leaks show up within minutes.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "section",
+      "number": "02",
+      "kicker": "Seed round for commercial water monitoring",
+      "title": "Costs fall as volume grows. It just works.",
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Leaks show up within minutes. Alerts reach the right person with a likely cause attached. Installation needs no plumber and no shutdown of the building. Night flow is the clearest sign of a hidden leak. A running valve can waste thousands of litres a day. Clear owners, clear next steps. Good data beats good intentions. Ship small, learn fast, repeat.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "statement",
+      "kicker": "Seed round for commercial water monitoring",
+      "text": "Night flow is the clearest sign of a hidden leak. Good data beats good intentions. Installation needs no plumber and no shutdown of the building. Readings arrive every minute and are stored for three years. A running valve can waste thousands of litres a day.",
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "The team reviews every anomaly before the customer sees it. The sensor clips onto the main pipe in ten minutes. Maintenance crews stop chasing false alarms. Fewer surprises, calmer weekends. Early warning changes the whole job. Facility teams act on the first alert. Installation needs no plumber and no shutdown of the building. It just works. Simple tools get used.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "bullets",
+      "title": "Four forces behind the shift",
+      "items": [
+        "The sensor clips onto the main pipe in ten minutes. Water use fell by a fifth. Simple tools get used. Fewer surprises, calmer weekends.",
+        "Night flow is the clearest sign of a hidden leak. Facility teams act on the first alert. Simple tools get used. Reports are short.",
+        "We measured results across forty offices over two winters. Leaks show up within minutes. Ship small, learn fast, repeat. Clear owners, clear next steps.",
+        "It just works. Maintenance crews stop chasing false alarms. The sensor clips onto the main pipe in ten minutes. Costs fall as volume grows.",
+        "We measured results across forty offices over two winters. Installation needs no plumber and no shutdown of the building. Leaks show up within minutes.",
+        "Night flow is the clearest sign of a hidden leak. Water use fell by a fifth. Good data beats good intentions. It just works."
+      ],
+      "steps": true,
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Facility teams act on the first alert. We measured results across forty offices over two winters. Costs fall as volume grows. Managers see one page per building, never a wall of charts. Small fixes found early prevent large repairs later. Early warning changes the whole job. Maintenance crews stop chasing false alarms. Ship small, learn fast, repeat. It just works.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "columns",
+      "title": "Clip on, learn, alert",
+      "items": [
+        {
+          "title": "Clip on in ten quiet minutes",
+          "body": "Water use fell by a fifth. Leaks show up within minutes. We measured results across forty offices over two winters. Readings arrive every minute and are stored for three years. Monthly reports compare each floor against its own history. Fewer surprises, calmer weekends. Facility teams act on the first alert."
+        },
+        {
+          "title": "Learn normal use within just weeks",
+          "body": "Maintenance crews stop chasing false alarms. Clear owners, clear next steps. Simple tools get used. Leaks show up within minutes. Insurers now discount premiums for buildings that detect leaks early. The team reviews every anomaly before the customer sees it. Good data beats good intentions. Ship small, learn fast, repeat."
+        },
+        {
+          "title": "Alert the right person right away",
+          "body": "The sensor clips onto the main pipe in ten minutes. Alerts reach the right person with a likely cause attached. Every building learns its own normal pattern over two weeks. Reports are short. Monthly reports compare each floor against its own history. Trust is built one alert at a time."
+        },
+        {
+          "title": "Fix leaks long before the bill",
+          "body": "Maintenance crews stop chasing false alarms. Managers see one page per building, never a wall of charts. Installation needs no plumber and no shutdown of the building. Facility teams act on the first alert. Leaks show up within minutes. Reports are short. Trust is built one alert at a time."
+        }
+      ],
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Maintenance crews stop chasing false alarms. Small fixes found early prevent large repairs later. The sensor clips onto the main pipe in ten minutes. Simple tools get used. Facility teams act on the first alert. Monthly reports compare each floor against its own history. Early warning changes the whole job. Good data beats good intentions. Ship small, learn fast, repeat.",
+      "notes": "Speaker notes for this slide.",
+      "steps": true
+    },
+    {
+      "layout": "bignumber",
+      "kicker": "Seed round for commercial water monitoring",
+      "number": "$1,142.5",
+      "label": "Clear owners, clear next steps. Simple tools get used. Reports are short.",
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Trust is built one alert at a time. Leaks show up within minutes. Quiet systems earn trust, loud ones get switched off. Reports are short. Monthly reports compare each floor against its own history. Facility teams act on the first alert. Pilot sites recovered their cost within the first quarter. The sensor clips onto the main pipe in ten minutes.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "stats",
+      "title": "Results so far",
+      "items": [
+        {
+          "value": "$142,500",
+          "label": "Readings arrive every minute and are stored for three years."
+        },
+        {
+          "value": "164",
+          "label": "Water use fell by a fifth. Simple tools get used."
+        },
+        {
+          "value": "7x",
+          "label": "The sensor clips onto the main pipe in ten minutes."
+        },
+        {
+          "value": "$30K",
+          "label": "Every building learns its own normal pattern over two weeks."
+        }
+      ],
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Quiet systems earn trust, loud ones get switched off. Simple tools get used. The sensor clips onto the main pipe in ten minutes. Small fixes found early prevent large repairs later. Facility teams act on the first alert. Pilot sites recovered their cost within the first quarter. It just works. Readings arrive every minute and are stored for three years.",
+      "notes": "Speaker notes for this slide.",
+      "steps": true
+    },
+    {
+      "layout": "bars",
+      "title": "Buildings connected by region",
+      "unit": "buildings",
+      "data": [
+        {
+          "label": "North East Coast",
+          "value": 12
+        },
+        {
+          "label": "South West Coast",
+          "value": 15
+        },
+        {
+          "label": "Central Highland",
+          "value": 24
+        },
+        {
+          "label": "Lower River Port",
+          "value": 39
+        },
+        {
+          "label": "Upper Lake Plain",
+          "value": 60
+        },
+        {
+          "label": "Old Town Harbour",
+          "value": 87
+        },
+        {
+          "label": "East Valley Park",
+          "value": 120
+        },
+        {
+          "label": "West Market Yard",
+          "value": 159
+        }
+      ],
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Water use fell by a fifth. Trust is built one alert at a time. Leaks show up within minutes. Reports are short. Every building learns its own normal pattern over two weeks. Quiet systems earn trust, loud ones get switched off. Good data beats good intentions. Readings arrive every minute and are stored for three years. Simple tools get used.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "line",
+      "title": "Weekly revenue across the pilot",
+      "unit": "$",
+      "data": [
+        {
+          "label": "Week 01 of pilot",
+          "value": 4300
+        },
+        {
+          "label": "Week 02 of pilot",
+          "value": 6800
+        },
+        {
+          "label": "Week 03 of pilot",
+          "value": 9300
+        },
+        {
+          "label": "Week 04 of pilot",
+          "value": 10600
+        },
+        {
+          "label": "Week 05 of pilot",
+          "value": 13100
+        },
+        {
+          "label": "Week 06 of pilot",
+          "value": 15600
+        },
+        {
+          "label": "Week 07 of pilot",
+          "value": 16900
+        },
+        {
+          "label": "Week 08 of pilot",
+          "value": 19400
+        },
+        {
+          "label": "Week 09 of pilot",
+          "value": 21900
+        },
+        {
+          "label": "Week 10 of pilot",
+          "value": 23200
+        },
+        {
+          "label": "Week 11 of pilot",
+          "value": 25700
+        },
+        {
+          "label": "Week 12 of pilot",
+          "value": 28200
+        }
+      ],
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Every building learns its own normal pattern over two weeks. Reports are short. Water use fell by a fifth. Leaks show up within minutes. A running valve can waste thousands of litres a day. The team reviews every anomaly before the customer sees it. Facility teams act on the first alert. Maintenance crews stop chasing false alarms. It just works.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "timeline",
+      "title": "From 164 to 1,000 buildings",
+      "items": [
+        {
+          "when": "Q1",
+          "what": "It just works. Monthly reports compare each floor against its own history."
+        },
+        {
+          "when": "Q2",
+          "what": "Customers keep the system because it pays for itself. Reports are short."
+        },
+        {
+          "when": "Q3",
+          "what": "Facility teams act on the first alert. Costs fall as volume grows."
+        },
+        {
+          "when": "Q4",
+          "what": "Costs fall as volume grows. Facility teams act on the first alert."
+        },
+        {
+          "when": "2027",
+          "what": "Costs fall as volume grows. Reports are short. Fewer surprises, calmer weekends."
+        },
+        {
+          "when": "2028",
+          "what": "Clear owners, clear next steps. Facility teams act on the first alert."
+        }
+      ],
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Ship small, learn fast, repeat. Good data beats good intentions. Customers keep the system because it pays for itself. Early warning changes the whole job. Pilot sites recovered their cost within the first quarter. Fewer surprises, calmer weekends. Costs fall as volume grows. Maintenance crews stop chasing false alarms. Water use fell by a fifth. Leaks show up within minutes.",
+      "notes": "Speaker notes for this slide.",
+      "steps": true
+    },
+    {
+      "layout": "process",
+      "title": "How an alert becomes a fix",
+      "items": [
+        {
+          "title": "Detect the odd flow within minutes",
+          "body": "It just works. Every building learns its own normal pattern over two weeks. Small fixes found early prevent large repairs later. Water use fell by a fifth. Ship small, learn fast, repeat. Trust is built one alert at a time."
+        },
+        {
+          "title": "Check it against the building history",
+          "body": "Maintenance crews stop chasing false alarms. A running valve can waste thousands of litres a day. Fewer surprises, calmer weekends. Good data beats good intentions. Night flow is the clearest sign of a hidden leak. Costs fall as volume grows."
+        },
+        {
+          "title": "Notify the right owner by phone",
+          "body": "We measured results across forty offices over two winters. Quiet systems earn trust, loud ones get switched off. Managers see one page per building, never a wall of charts. Early warning changes the whole job. Costs fall as volume grows."
+        },
+        {
+          "title": "Repair it and confirm the fix",
+          "body": "Water use fell by a fifth. Maintenance crews stop chasing false alarms. We measured results across forty offices over two winters. Fewer surprises, calmer weekends. Installation needs no plumber and no shutdown of the building. Clear owners, clear next steps."
+        }
+      ],
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Water use fell by a fifth. Clear owners, clear next steps. Readings arrive every minute and are stored for three years. Trust is built one alert at a time. Quiet systems earn trust, loud ones get switched off. Insurers now discount premiums for buildings that detect leaks early. Customers keep the system because it pays for itself. Reports are short.",
+      "notes": "Speaker notes for this slide.",
+      "steps": true
+    },
+    {
+      "layout": "comparison",
+      "title": "Before and after",
+      "left": {
+        "title": "Before",
+        "items": [
+          "Water use fell by a fifth. Maintenance crews stop chasing false alarms.",
+          "Reports are short. We measured results across forty offices over two winters.",
+          "We measured results across forty offices over two winters. It just works.",
+          "Facility teams act on the first alert. Good data beats good intentions.",
+          "Costs fall as volume grows. Fewer surprises, calmer weekends. Reports are short."
+        ]
+      },
+      "right": {
+        "title": "After",
+        "items": [
+          "Early warning changes the whole job. Reports are short. It just works.",
+          "Water use fell by a fifth. Reports are short. It just works.",
+          "It just works. Leaks show up within minutes. Fewer surprises, calmer weekends.",
+          "Pilot sites recovered their cost within the first quarter. It just works.",
+          "Quiet systems earn trust, loud ones get switched off. It just works."
+        ]
+      },
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Installation needs no plumber and no shutdown of the building. Leaks show up within minutes. Customers keep the system because it pays for itself. The team reviews every anomaly before the customer sees it. Costs fall as volume grows. It just works. Reports are short. Insurers now discount premiums for buildings that detect leaks early. Clear owners, clear next steps.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "quote",
+      "text": "Readings arrive every minute and are stored for three years. Pilot sites recovered their cost within the first quarter. Reports are short. Clear owners, clear next steps. Simple tools get used. Good data beats good intentions. Water use fell by a fifth. Trust is built one alert at a time. Facility teams act on the first alert. Monthly reports compare each floor against its own history. Fewer surprises, calmer weekends.",
+      "who": "Facilities lead, pilot customer",
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Ship small, learn fast, repeat. Every building learns its own normal pattern over two weeks. Costs fall as volume grows. Early warning changes the whole job. Water use fell by a fifth. Managers see one page per building, never a wall of charts. Monthly reports compare each floor against its own history. Reports are short. Leaks show up within minutes.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "image",
+      "src": "photo.jpg",
+      "alt": "A pipe room with a clip-on sensor",
+      "caption": "Alerts reach the right person with a likely cause attached. Simple tools get used. Maintenance crews stop chasing false alarms.",
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Early warning changes the whole job. Water use fell by a fifth. It just works. Simple tools get used. Clear owners, clear next steps. The sensor clips onto the main pipe in ten minutes. Managers see one page per building, never a wall of charts. Quiet systems earn trust, loud ones get switched off. Maintenance crews stop chasing false alarms.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "team",
+      "title": "The team",
+      "items": [
+        {
+          "name": "Maria Chen Okafor Reyes",
+          "role": "Chief executive and co-founder of Tidepool"
+        },
+        {
+          "name": "Tomas Reyes",
+          "role": "Hardware lead"
+        },
+        {
+          "name": "Priya Nair",
+          "role": "Data science"
+        },
+        {
+          "name": "Jon Alvarez",
+          "role": "Field engineering"
+        },
+        {
+          "name": "Sara Lindqvist",
+          "role": "Customer success"
+        },
+        {
+          "name": "Amir Haddad",
+          "role": "Finance"
+        }
+      ],
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Quiet systems earn trust, loud ones get switched off. Simple tools get used. The team reviews every anomaly before the customer sees it. Costs fall as volume grows. Insurers now discount premiums for buildings that detect leaks early. Customers keep the system because it pays for itself. Maintenance crews stop chasing false alarms. Fewer surprises, calmer weekends. It just works.",
+      "notes": "Speaker notes for this slide."
+    },
+    {
+      "layout": "closing",
+      "title": "The team reviews every anomaly before the customer sees it.",
+      "contact": "hello@north-harbour-tool-library-and-repair-cafe.example.org",
+      "subtitle": "Thank you",
+      "footnote": "Customers keep the system because it pays for itself. It just works. Fewer surprises, calmer weekends. Simple tools get used.",
+      "body": "Trust is built one alert at a time. Water use fell by a fifth. Readings arrive every minute and are stored for three years. Good data beats good intentions. Managers see one page per building, never a wall of charts. Reports are short. Facility teams act on the first alert. Simple tools get used. Maintenance crews stop chasing false alarms.",
+      "notes": "Speaker notes for this slide."
+    }
+  ]
+}

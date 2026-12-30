@@ -1,0 +1,14 @@
+{
+  "title": "Marks the faces borrow",
+  "lang": "en",
+  "footer": "Pantry № 2 → the church hall",
+  "style": { "fonts": "soapbox" },
+  "brand": false,
+  "slides": [
+    { "layout": "title", "kicker": "this way → the hall", "title": "Hollis Street · winter appeal", "subtitle": "A middle dot, arrows and a numero sign in a soapbox headline, a brush aside and the mono foot." },
+    { "layout": "statement", "kicker": "↑ every week ↓", "text": "Give warm → give now · every week" },
+    { "layout": "stats", "title": "Shelf № 2 · this week", "items": [{ "value": "£25 →", "label": "one family's week" }, { "value": "№ 320", "label": "parcels" }] },
+    { "layout": "placard", "kicker": "← drop tins here", "text": "Doors open → 10 am", "points": ["Tuesday · Friday, 10 am to 2 pm."], "ribbon": "Give warm → give now · Hollis Street" },
+    { "layout": "closing", "title": "Thank you · Hollis Street", "contact": "give@hollispantry.example" }
+  ]
+}

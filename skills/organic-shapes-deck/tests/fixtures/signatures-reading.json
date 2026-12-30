@@ -1,0 +1,36 @@
+{
+  "title": "Organic shapes signature",
+  "lang": "en",
+  "style": {
+    "density": "reading"
+  },
+  "footer": "Figures are illustrative.",
+  "brand": false,
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Blob feature at its limits",
+      "subtitle": "The signature layout with the longest key message and supporting line it allows."
+    },
+    {
+      "layout": "blob-feature",
+      "kicker": "The one number to remember",
+      "text": "Small shared gardens fed four hundred and twelve local families across our whole town this year, and most of them came back.",
+      "support": "Every Saturday box went to the food bank on Mill Lane, from early June to the end of October, carried there by two cargo bikes and a lot of very patient volunteers.",
+      "footnote": "Weighed at the shed every Saturday and logged on the whiteboard, then copied into the shared sheet by the lead.",
+      "body": "The harvest was weighed at the shed each Saturday before the boxes left, so these numbers are what was delivered, not what was planted or picked. The harvest was weighed at the shed each Saturday before the boxes left, so these numbers are what was delivered, not what was planted or picked."
+    },
+    {
+      "layout": "blob-feature",
+      "kicker": "Without a supporting line",
+      "text": "Small shared gardens fed four hundred and twelve local families across our whole town this year, and most of them came back.",
+      "footnote": "Weighed at the shed every Saturday and logged on the whiteboard, then copied into the shared sheet by the lead.",
+      "body": "The harvest was weighed at the shed each Saturday before the boxes left, so these numbers are what was delivered, not what was planted or picked. The harvest was weighed at the shed each Saturday before the boxes left, so these numbers are what was delivered, not what was planted or picked."
+    },
+    {
+      "layout": "blob-feature",
+      "text": "Twelve plots, one shed.",
+      "support": "Short messages are set large."
+    }
+  ]
+}
