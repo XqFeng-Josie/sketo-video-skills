@@ -1,8 +1,8 @@
-# Sketo skills
+# Sketo video skills
 
 **English** | [简体中文](README.zh-CN.md)
 
-Free skills that teach Claude Code, Codex or Cursor to make a finished film. You write a sentence or two. You get an MP4 with sound.
+Free video skills for Claude Code, Codex and Cursor: stickman animation, explainer videos, motion graphics, app promos, photo slideshows and captions. You write a sentence or two. You get an MP4 with sound.
 
 <a href="https://sketo.tech/skills?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/d5632546c813de56d9a8d370879a1fdd-hero.webp" width="100%" alt="Clips from six films: newspapers changing around one phrase, a heart being embroidered, a mountain rising out of a paper map, a snowman-like figure dancing on a fence, Hiroshige prints, and a star curve climbing"></a>
 
@@ -11,31 +11,31 @@ Free skills that teach Claude Code, Codex or Cursor to make a finished film. You
 Paste this to your agent:
 
 ```text
-Install the newspaper-match-cut skill from https://github.com/XqFeng-Josie/sketo-skills
+Install the newspaper-match-cut skill from https://github.com/XqFeng-Josie/sketo-video-skills
 and make a newspaper match cut on "it works on my machine".
 ```
 
 Or install from a terminal, and pick the skills you want:
 
 ```sh
-npx skills add XqFeng-Josie/sketo-skills
+npx skills add XqFeng-Josie/sketo-video-skills
 ```
 
 <details>
 <summary>One skill without questions, or all of them as a Claude Code plugin</summary>
 
 ```sh
-npx skills add XqFeng-Josie/sketo-skills --skill raised-map-film --agent claude-code -y
+npx skills add XqFeng-Josie/sketo-video-skills --skill raised-map-film --agent claude-code -y
 ```
 
 ```text
-/plugin marketplace add XqFeng-Josie/sketo-skills
+/plugin marketplace add XqFeng-Josie/sketo-video-skills
 /plugin install video-skills@sketo
 ```
 
 </details>
 
-## The films
+## The videos
 
 Click a picture for the full films, with sound and the exact prompts that made them.
 
@@ -237,6 +237,6 @@ Free to use, at work too. It isn't an open source license, though: please don't 
 
 Sketo is a personal project. All the skills, free and paid, are at [sketo.tech](https://sketo.tech/?utm_source=github).
 
-If a film comes out ugly, [open an issue](https://github.com/XqFeng-Josie/sketo-skills/issues) and attach a frame. Ugly counts as a bug here. If there's a film you wish existed, tell me there too.
+If a film comes out ugly, [open an issue](https://github.com/XqFeng-Josie/sketo-video-skills/issues) and attach a frame. Ugly counts as a bug here. If there's a film you wish existed, tell me there too.
 
 <sub>The people, trips and apps in the pictures above are made up. The mountain, the prints, the paintings, the repo and the code changes are real. Map data © OpenStreetMap contributors, terrain from the U.S. Geological Survey. Prints by Utagawa Hiroshige, public domain. Paintings by Giovanni Paolo Panini, Vincent van Gogh and Johannes Vermeer, public domain. Roof photo by Jan van der Wolf and Lisbon photos, all from Pexels.</sub>

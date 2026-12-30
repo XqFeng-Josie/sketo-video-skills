@@ -1,8 +1,8 @@
-# Sketo skills
+# Sketo 视频 skill
 
 [English](README.md) | **简体中文**
 
-一组免费的 skill，教 Claude Code、Codex 或 Cursor 做出完整的短片。你写一两句话，拿到一个带声音的 MP4。
+一组免费的视频 skill，给 Claude Code、Codex 和 Cursor 用：火柴人动画、解说视频、动态图形、App 宣传片、照片卡点视频和字幕。你写一两句话，拿到一个带声音的 MP4。
 
 <a href="https://sketo.tech/skills?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/d5632546c813de56d9a8d370879a1fdd-hero.webp" width="100%" alt="六支短片的片段：围着一句话不停更换的报纸、正在绣的红心、从纸地图上升起的山、在栅栏上跳舞的小人、歌川广重的版画、不断上升的星标曲线"></a>
 
@@ -11,25 +11,25 @@
 把这句话发给你的 agent：
 
 ```text
-从 https://github.com/XqFeng-Josie/sketo-skills 安装 newspaper-match-cut 这个 skill，
+从 https://github.com/XqFeng-Josie/sketo-video-skills 安装 newspaper-match-cut 这个 skill，
 然后用“明年一定”这句话做一个报纸快切视频。
 ```
 
 也可以在终端里安装，自己挑要哪几个：
 
 ```sh
-npx skills add XqFeng-Josie/sketo-skills
+npx skills add XqFeng-Josie/sketo-video-skills
 ```
 
 <details>
 <summary>只装一个，或者作为 Claude Code 插件全部装上</summary>
 
 ```sh
-npx skills add XqFeng-Josie/sketo-skills --skill raised-map-film --agent claude-code -y
+npx skills add XqFeng-Josie/sketo-video-skills --skill raised-map-film --agent claude-code -y
 ```
 
 ```text
-/plugin marketplace add XqFeng-Josie/sketo-skills
+/plugin marketplace add XqFeng-Josie/sketo-video-skills
 /plugin install video-skills@sketo
 ```
 
@@ -235,6 +235,6 @@ skill 免费，短片在你自己的电脑上生成，不需要 API key，也不
 
 Sketo 是个人项目，全部 skill（免费和付费）都在 [sketo.tech](https://sketo.tech/?utm_source=github)。
 
-如果做出来的短片不好看，请[提一个 issue](https://github.com/XqFeng-Josie/sketo-skills/issues)，附上那一帧。在这里，难看也算 bug。想要什么还没有的短片，也可以告诉我。
+如果做出来的短片不好看，请[提一个 issue](https://github.com/XqFeng-Josie/sketo-video-skills/issues)，附上那一帧。在这里，难看也算 bug。想要什么还没有的短片，也可以告诉我。
 
 <sub>图里的人物、行程和 App 是虚构的，山、版画、名画、仓库和代码改动是真的。地图数据 © OpenStreetMap contributors，地形来自美国地质调查局（USGS）。版画作者歌川广重，属于公有领域。名画作者是乔瓦尼·保罗·帕尼尼、梵高和维米尔，都属于公有领域。屋顶照片由 Jan van der Wolf 拍摄，和里斯本的照片一样来自 Pexels。</sub>
