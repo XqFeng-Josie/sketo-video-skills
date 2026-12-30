@@ -1,0 +1,5 @@
+{
+  "template": "one-book", "mode": "full",
+  "book": { "title": "The Quiet Year", "author": "Mara Ellison" },
+  "passages": [ { "text": "We were never lost, only unhurried.", "context": "It rained. We were never lost, only unhurried. Then it stopped." } ]
+}

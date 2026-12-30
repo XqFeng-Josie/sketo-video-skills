@@ -1,0 +1,5 @@
+{
+  "template": "one-line", "format": "9:16", "palette": "paperback",
+  "book": { "title": "Middlemarch", "author": "George Eliot" },
+  "passages": [ { "text": "For the growing good of the world is partly dependent on unhistoric acts.", "word": "unhistoric", "note": "Gran." } ]
+}

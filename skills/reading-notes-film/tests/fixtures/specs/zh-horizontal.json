@@ -1,0 +1,10 @@
+{
+  "template": "one-book", "format": "4:5", "palette": "pencil", "lang": "zh", "setting": "horizontal",
+  "book": { "title": "山间读书记", "author": "林晚舟" },
+  "reader": { "name": "周以安" },
+  "passages": [
+    { "text": "我们读书，不是为了把书读完，而是为了在某一页停下来，认出自己。", "note": "停下来的那一天" },
+    { "text": "雨落在瓦上，像有人在很远的地方翻书。", "note": "今晚也下雨" },
+    { "text": "所谓远方，不过是另一个人习以为常的窗外。" }
+  ]
+}

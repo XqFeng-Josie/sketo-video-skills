@@ -54,14 +54,26 @@ Click a picture for the full films, with sound and the exact prompts that made t
   </tr>
   <tr>
     <td valign="top">
+      <a href="https://sketo.tech/skills/fly-through-edit?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/25e3f814d7fbeb5b19bc430af2acbb55-fly-through-edit.webp" width="100%" alt="The camera flies through the round opening of the Pantheon into The Starry Night, and through a star to the Girl with a Pearl Earring"></a><br>
+      <b><a href="skills/fly-through-edit">fly-through-edit</a></b><br>
+      Your photos and clips in one flight, each one inside the last.
+    </td>
+    <td valign="top">
       <a href="https://sketo.tech/skills/newspaper-match-cut?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/2297ca3c18d44b3de76b66e3ee30fd8e-newspaper-match-cut.webp" width="100%" alt="The words I'll start on Monday stay in place under yellow marker while the newspapers around them change"></a><br>
       <b><a href="skills/newspaper-match-cut">newspaper-match-cut</a></b><br>
       Your phrase holds still. The newspapers around it don't.
     </td>
+  </tr>
+  <tr>
     <td valign="top">
       <a href="https://sketo.tech/skills/stick-figure-friends?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/b6c73de77ecf36bdb291719a3dfe5cd7-stick-figure-friends.webp" width="100%" alt="White stick figures dance on a roof, bump into each other on a wall and fish by the sea, drawn into real photos"></a><br>
       <b><a href="skills/stick-figure-friends">stick-figure-friends</a></b><br>
       A little stick figure moves into your photos and dances to your song.
+    </td>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/size-comparison-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/1932b777680e67a53ca308741ddeca95-size-comparison-film.webp" width="100%" alt="Seven rockets stand side by side at true scale, from Electron at 18 meters to Starship at 124"></a><br>
+      <b><a href="skills/size-comparison-film">size-comparison-film</a></b><br>
+      How big things really are, side by side at true scale.
     </td>
   </tr>
   <tr>
@@ -71,9 +83,21 @@ Click a picture for the full films, with sound and the exact prompts that made t
       A folder of finished work becomes a reel, cut on the beat.
     </td>
     <td valign="top">
+      <a href="https://sketo.tech/skills/stick-figure-app-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/fec220dc6a7fa85150ed9778b4faae58-stick-figure-app-film.webp" width="100%" alt="A stick figure in a red hat is chased across a web page by hand-shaped cursors and rides one of its cards"></a><br>
+      <b><a href="skills/stick-figure-app-film">stick-figure-app-film</a></b><br>
+      A little stick figure gets loose in your own app or web page.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
       <a href="https://sketo.tech/skills/repo-history-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/b182c829756ea82011954ffe5fd64dfc-repo-history-film.webp" width="100%" alt="The words 25,000 stars, then the star curve of hyperfine climbing, then its commits as blue squares"></a><br>
       <b><a href="skills/repo-history-film">repo-history-film</a></b><br>
       Your repo's commits, stars and people, for an anniversary or a year in review.
+    </td>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/reading-notes-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/1877848b9df20e19b5932f422826ee37-reading-notes-film.webp" width="100%" alt="A page of Walden, one passage underlined and the word deliberately circled in pencil, with a note in the margin"></a><br>
+      <b><a href="skills/reading-notes-film">reading-notes-film</a></b><br>
+      Your book highlights, marked by hand on the page.
     </td>
   </tr>
   <tr>
@@ -83,9 +107,21 @@ Click a picture for the full films, with sound and the exact prompts that made t
       One code change, explained for people who don't read code.
     </td>
     <td valign="top">
+      <a href="https://sketo.tech/skills/beat-cut-photo-montage?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/9ac8611f042cd797692031e9cdb30911-beat-cut-photo-montage.webp" width="100%" alt="Photos of Lisbon show inside the words 48 hours in Lisbon, then cut to the beat with short phrases"></a><br>
+      <b><a href="skills/beat-cut-photo-montage">beat-cut-photo-montage</a></b><br>
+      Your trip or event photos, cut to the beat, with a few words.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
       <a href="https://sketo.tech/skills/one-take-app-teaser?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/682ed72069b41c12284a28376ed60e28-one-take-app-teaser.webp" width="100%" alt="The camera moves through the screens of a weaving app without a cut"></a><br>
       <b><a href="skills/one-take-app-teaser">one-take-app-teaser</a></b><br>
       Your app's screens as one unbroken camera move.
+    </td>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/year-in-numbers?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/a0fbdcca1f0e3c6ace258c83617c01f4-year-in-numbers.webp" width="100%" alt="Three films side by side: a newsletter's year, a year of running, and a race between countries by population"></a><br>
+      <b><a href="skills/year-in-numbers">year-in-numbers</a></b><br>
+      Your year of runs, books or readers, with real charts.
     </td>
   </tr>
   <tr>
@@ -128,7 +164,16 @@ We turned back once, in 2019. This time we didn't.
 ```
 
 ```text
+Here are six clips from my phone: coffee, the train, mountains, a lake, a plane engine and the moon.
+Make one endless fly-through out of them.
+```
+
+```text
 Put a stick figure on the roof in roof.jpg and make it dance to song.m4a.
+```
+
+```text
+Show how big dinosaurs really were next to me. I'm 1.68 m tall. End with a chicken.
 ```
 
 ```text
@@ -144,7 +189,7 @@ Every skill can draw still pictures first, in a few minutes or less. Ask to see 
 ## What you need
 
 - Node.js 22 or newer, FFmpeg, and Chrome, Chromium or Edge.
-- For `embroidery-film` and `raised-map-film`: Blender. If you don't have it, the first run shows you the one command that installs it (255 MB).
+- For `embroidery-film`, `raised-map-film` and `size-comparison-film`: Blender. If you don't have it, the first run shows you the one command that installs it (255 MB).
 - For `repo-history-film` and `what-changed-film`: git. The star curve also needs the GitHub CLI, signed in.
 
 ## Questions
@@ -159,7 +204,7 @@ The skills are free, and the films are drawn on your own computer. You don't nee
 <details>
 <summary>How long does a film take?</summary>
 
-The two Blender films, embroidery and raised map, take 10 to 30 minutes on a laptop. The others take a few minutes.
+The three Blender films, embroidery, raised map and size comparison, take 10 to 30 minutes on a laptop. The others take a few minutes.
 
 </details>
 
@@ -194,4 +239,4 @@ Sketo is a personal project. All the skills, free and paid, are at [sketo.tech](
 
 If a film comes out ugly, [open an issue](https://github.com/XqFeng-Josie/sketo-skills/issues) and attach a frame. Ugly counts as a bug here. If there's a film you wish existed, tell me there too.
 
-<sub>The people, trips and apps in the pictures above are made up. The mountain, the prints, the repo and the code changes are real. Map data © OpenStreetMap contributors, terrain from the U.S. Geological Survey. Prints by Utagawa Hiroshige, public domain. Roof photo by Jan van der Wolf on Pexels.</sub>
+<sub>The people, trips and apps in the pictures above are made up. The mountain, the prints, the paintings, the repo and the code changes are real. Map data © OpenStreetMap contributors, terrain from the U.S. Geological Survey. Prints by Utagawa Hiroshige, public domain. Paintings by Giovanni Paolo Panini, Vincent van Gogh and Johannes Vermeer, public domain. Roof photo by Jan van der Wolf and Lisbon photos, all from Pexels.</sub>

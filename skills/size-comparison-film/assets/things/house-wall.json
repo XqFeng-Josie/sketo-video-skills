@@ -1,0 +1,38 @@
+{ "name": "House wall", "turn": -17, "parts": [
+  {"paint":"cream","sawn":[{"outline":[[-6,0],[6,0],[6,17],[-6,17]],"thick":9,"at":[0,-4.5,0],"round":0.08}]},
+  {"paint":"clay","sawn":[{"outline":[[-4.95,0,0.05],[4.95,0,0.05],[2.7, 2.4, 0.12], [-2.7, 2.4, 0.12]],"thick":12.5,"at":[6.25,0,17.5],"face":"side","round":0.08}]},
+  {"paint":"white","sawn":[{"outline":{"round":[12.7,0.55,0.1],"at":[0,17.25]},"thick":9.8,"at":[0,-4.9,0],"round":0.1},{"outline":{"round":[12.3,0.3,0.06],"at":[0,3.95]},"thick":9.3,"at":[0,-4.65,0],"round":0.05}]},
+  { "paint": "white", "sawn": [
+    {"outline":{"round":[1.55,2.05,0.05],"at":[-2.6,7]},"holes":[{"round":[1.15,1.65,0.03],"at":[-2.6,7]}],"thick":0.22,"at":[6.12,0,0],"face":"side","round":0.03},
+    {"outline":{"round":[1.55,2.05,0.05],"at":[0,7]},"holes":[{"round":[1.15,1.65,0.03],"at":[0,7]}],"thick":0.22,"at":[6.12,0,0],"face":"side","round":0.03},
+    {"outline":{"round":[1.55,2.05,0.05],"at":[2.6,7]},"holes":[{"round":[1.15,1.65,0.03],"at":[2.6,7]}],"thick":0.22,"at":[6.12,0,0],"face":"side","round":0.03},
+    {"outline":{"round":[1.55,2.05,0.05],"at":[-2.6,10]},"holes":[{"round":[1.15,1.65,0.03],"at":[-2.6,10]}],"thick":0.22,"at":[6.12,0,0],"face":"side","round":0.03},
+    {"outline":{"round":[1.55,2.05,0.05],"at":[0,10]},"holes":[{"round":[1.15,1.65,0.03],"at":[0,10]}],"thick":0.22,"at":[6.12,0,0],"face":"side","round":0.03},
+    {"outline":{"round":[1.55,2.05,0.05],"at":[2.6,10]},"holes":[{"round":[1.15,1.65,0.03],"at":[2.6,10]}],"thick":0.22,"at":[6.12,0,0],"face":"side","round":0.03},
+    {"outline":{"round":[1.55,2.05,0.05],"at":[-2.6,13]},"holes":[{"round":[1.15,1.65,0.03],"at":[-2.6,13]}],"thick":0.22,"at":[6.12,0,0],"face":"side","round":0.03},
+    {"outline":{"round":[1.55,2.05,0.05],"at":[0,13]},"holes":[{"round":[1.15,1.65,0.03],"at":[0,13]}],"thick":0.22,"at":[6.12,0,0],"face":"side","round":0.03},
+    {"outline":{"round":[1.55,2.05,0.05],"at":[2.6,13]},"holes":[{"round":[1.15,1.65,0.03],"at":[2.6,13]}],"thick":0.22,"at":[6.12,0,0],"face":"side","round":0.03}] },
+  { "paint": "glass", "sawn": [
+    {"outline":{"round":[1.2,1.7,0.02],"at":[-2.6,7]},"thick":0.1,"at":[6.05,0,0],"face":"side","round":0.01},
+    {"outline":{"round":[1.2,1.7,0.02],"at":[0,7]},"thick":0.1,"at":[6.05,0,0],"face":"side","round":0.01},
+    {"outline":{"round":[1.2,1.7,0.02],"at":[2.6,7]},"thick":0.1,"at":[6.05,0,0],"face":"side","round":0.01},
+    {"outline":{"round":[1.2,1.7,0.02],"at":[-2.6,10]},"thick":0.1,"at":[6.05,0,0],"face":"side","round":0.01},
+    {"outline":{"round":[1.2,1.7,0.02],"at":[0,10]},"thick":0.1,"at":[6.05,0,0],"face":"side","round":0.01},
+    {"outline":{"round":[1.2,1.7,0.02],"at":[2.6,10]},"thick":0.1,"at":[6.05,0,0],"face":"side","round":0.01},
+    {"outline":{"round":[1.2,1.7,0.02],"at":[-2.6,13]},"thick":0.1,"at":[6.05,0,0],"face":"side","round":0.01},
+    {"outline":{"round":[1.2,1.7,0.02],"at":[0,13]},"thick":0.1,"at":[6.05,0,0],"face":"side","round":0.01},
+    {"outline":{"round":[1.2,1.7,0.02],"at":[2.6,13]},"thick":0.1,"at":[6.05,0,0],"face":"side","round":0.01}] },
+  {"paint":"teal","sawn":[{"outline":[[-3.7,0],[3.7,0],[3.7,2.9,0.06],[-3.7,2.9,0.06]],"thick":0.2,"at":[6.1,0,0.25],"face":"side","round":0.03}]},
+  { "paint": "glass", "sawn": [
+    {"outline":{"round":[1.9,2.1,0.04],"at":[-2.35,1.7]},"thick":0.1,"at":[6.16,0,0],"face":"side","round":0.02},
+    {"outline":{"round":[1.9,2.1,0.04],"at":[0,1.7]},"thick":0.1,"at":[6.16,0,0],"face":"side","round":0.02},
+    {"outline":{"round":[1.9,2.1,0.04],"at":[2.35,1.7]},"thick":0.1,"at":[6.16,0,0],"face":"side","round":0.02}] },
+  {"paint":"red","sawn":[{"outline":[[-3.9,0],[3.9,0],[3.9,1.5],[-3.9,1.5]],"thick":0.12,"at":[6.15,0,3.45],"face":"side","round":0.03,"turn":[0,62,0]}]},
+  {"paint":"clay","sawn":[{"outline":{"round":[1.1,1.7,0.05],"at":[-2.6,20.3]},"thick":0.9,"at":[0,1.2,0],"round":0.06},{"outline":{"round":[1.1,1.5,0.05],"at":[2.8,20.2]},"thick":0.9,"at":[0,1.2,0],"round":0.06}]},
+  { "paint": "dark", "turned": [
+    {"profile":[[0.17,0],[0.14,0.5]],"at":[-2.85,1.65,21.1],"round":0.03,"sides":28},
+    {"profile":[[0.17,0],[0.14,0.5]],"at":[-2.35,1.65,21.1],"round":0.03,"sides":28},
+    {"profile":[[0.17,0],[0.14,0.5]],"at":[2.55,1.65,20.9],"round":0.03,"sides":28},
+    {"profile":[[0.17,0],[0.14,0.5]],"at":[3.05,1.65,20.9],"round":0.03,"sides":28}] },
+  {"paint":"cream","sawn":[{"outline":{"round":[11.4,12.6,0.1],"at":[0,10.4]},"thick":0.16,"at":[0,-4.62,0],"round":0.05}]},
+  {"mark":{"at":[0,-4.62,10.6],"width":9.6,"height":9.6,"thick":0.14}}] }

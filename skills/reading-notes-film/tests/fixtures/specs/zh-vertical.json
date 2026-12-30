@@ -1,0 +1,10 @@
+{
+  "template": "one-book", "format": "9:16", "palette": "vermilion",
+  "book": { "title": "浮生六记", "author": "沈复" },
+  "reader": { "name": "林小满" },
+  "passages": [
+    { "text": "余忆童稚时，能张目对日，明察秋毫。见藐小微物，必细察其纹理，故时有物外之趣。", "note": "看得真细", "chapter": "卷二 闲情记趣" },
+    { "text": "神游其中，怡然自得。", "note": "我小时候也这样", "chapter": "卷二 闲情记趣" },
+    { "text": "鸿案相庄廿有三年，年愈久而情愈密。", "chapter": "卷一 闺房记乐" }
+  ]
+}

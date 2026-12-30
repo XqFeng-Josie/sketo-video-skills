@@ -54,14 +54,26 @@ npx skills add XqFeng-Josie/sketo-skills --skill raised-map-film --agent claude-
   </tr>
   <tr>
     <td valign="top">
+      <a href="https://sketo.tech/skills/fly-through-edit?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/25e3f814d7fbeb5b19bc430af2acbb55-fly-through-edit.webp" width="100%" alt="The camera flies through the round opening of the Pantheon into The Starry Night, and through a star to the Girl with a Pearl Earring"></a><br>
+      <b><a href="skills/fly-through-edit">fly-through-edit</a></b><br>
+      一个镜头穿过你的照片和视频，下一张就藏在上一张里。
+    </td>
+    <td valign="top">
       <a href="https://sketo.tech/skills/newspaper-match-cut?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/2297ca3c18d44b3de76b66e3ee30fd8e-newspaper-match-cut.webp" width="100%" alt="The words I'll start on Monday stay in place under yellow marker while the newspapers around them change"></a><br>
       <b><a href="skills/newspaper-match-cut">newspaper-match-cut</a></b><br>
       你的一句话停在原地，周围的报纸不停地换。
     </td>
+  </tr>
+  <tr>
     <td valign="top">
       <a href="https://sketo.tech/skills/stick-figure-friends?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/b6c73de77ecf36bdb291719a3dfe5cd7-stick-figure-friends.webp" width="100%" alt="White stick figures dance on a roof, bump into each other on a wall and fish by the sea, drawn into real photos"></a><br>
       <b><a href="skills/stick-figure-friends">stick-figure-friends</a></b><br>
       一个火柴人住进你的照片，跟着你的歌跳舞。
+    </td>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/size-comparison-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/1932b777680e67a53ca308741ddeca95-size-comparison-film.webp" width="100%" alt="Seven rockets stand side by side at true scale, from Electron at 18 meters to Starship at 124"></a><br>
+      <b><a href="skills/size-comparison-film">size-comparison-film</a></b><br>
+      东西到底有多大，按真实比例排在一起看。
     </td>
   </tr>
   <tr>
@@ -71,9 +83,21 @@ npx skills add XqFeng-Josie/sketo-skills --skill raised-map-film --agent claude-
       把一文件夹作品剪成卡点短片。
     </td>
     <td valign="top">
+      <a href="https://sketo.tech/skills/stick-figure-app-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/fec220dc6a7fa85150ed9778b4faae58-stick-figure-app-film.webp" width="100%" alt="A stick figure in a red hat is chased across a web page by hand-shaped cursors and rides one of its cards"></a><br>
+      <b><a href="skills/stick-figure-app-film">stick-figure-app-film</a></b><br>
+      一个火柴人闯进你自己的 App 或网页。
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
       <a href="https://sketo.tech/skills/repo-history-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/b182c829756ea82011954ffe5fd64dfc-repo-history-film.webp" width="100%" alt="The words 25,000 stars, then the star curve of hyperfine climbing, then its commits as blue squares"></a><br>
       <b><a href="skills/repo-history-film">repo-history-film</a></b><br>
       把仓库的提交、星标和贡献者做成周年或年度短片。
+    </td>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/reading-notes-film?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/1877848b9df20e19b5932f422826ee37-reading-notes-film.webp" width="100%" alt="A page of Walden, one passage underlined and the word deliberately circled in pencil, with a note in the margin"></a><br>
+      <b><a href="skills/reading-notes-film">reading-notes-film</a></b><br>
+      把你划过的句子，在书页上一笔一笔重新划出来。
     </td>
   </tr>
   <tr>
@@ -83,9 +107,21 @@ npx skills add XqFeng-Josie/sketo-skills --skill raised-map-film --agent claude-
       把一次代码改动讲给不看代码的人听。
     </td>
     <td valign="top">
+      <a href="https://sketo.tech/skills/beat-cut-photo-montage?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/9ac8611f042cd797692031e9cdb30911-beat-cut-photo-montage.webp" width="100%" alt="Photos of Lisbon show inside the words 48 hours in Lisbon, then cut to the beat with short phrases"></a><br>
+      <b><a href="skills/beat-cut-photo-montage">beat-cut-photo-montage</a></b><br>
+      旅行或活动照片踩着节拍切换，配上几句话。
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
       <a href="https://sketo.tech/skills/one-take-app-teaser?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/682ed72069b41c12284a28376ed60e28-one-take-app-teaser.webp" width="100%" alt="The camera moves through the screens of a weaving app without a cut"></a><br>
       <b><a href="skills/one-take-app-teaser">one-take-app-teaser</a></b><br>
       把 App 的几张界面拍成一个镜头到底。
+    </td>
+    <td valign="top">
+      <a href="https://sketo.tech/skills/year-in-numbers?utm_source=github"><img src="https://media.sketo.tech/media/inhouse/github-readme/a0fbdcca1f0e3c6ace258c83617c01f4-year-in-numbers.webp" width="100%" alt="Three films side by side: a newsletter's year, a year of running, and a race between countries by population"></a><br>
+      <b><a href="skills/year-in-numbers">year-in-numbers</a></b><br>
+      你这一年跑的步、读的书、涨的读者，做成真实的图表。
     </td>
   </tr>
   <tr>
@@ -127,7 +163,15 @@ npx skills add XqFeng-Josie/sketo-skills --skill raised-map-film --agent claude-
 ```
 
 ```text
+这是我手机里的六段视频：咖啡、地铁、雪山、湖、飞机引擎和月亮。做成一个镜头一直穿过去、能无限循环的短片。
+```
+
+```text
 在 roof.jpg 的屋顶上放一个火柴人，让它跟着 song.m4a 跳舞。
+```
+
+```text
+做个短片，看看恐龙站在我旁边到底有多大。我身高 1.68 米，最后放一只鸡。
 ```
 
 ```text
@@ -143,7 +187,7 @@ npx skills add XqFeng-Josie/sketo-skills --skill raised-map-film --agent claude-
 ## 需要准备
 
 - Node.js 22 或更新版本、FFmpeg，以及 Chrome、Chromium 或 Edge。
-- `embroidery-film` 和 `raised-map-film` 还要用 Blender。没装也没关系，第一次运行会给出安装命令，只有一条（255 MB）。
+- `embroidery-film`、`raised-map-film` 和 `size-comparison-film` 还要用 Blender。没装也没关系，第一次运行会给出安装命令，只有一条（255 MB）。
 - `repo-history-film` 和 `what-changed-film` 需要 git。想要星标曲线的话，还要装好并登录 GitHub CLI。
 
 ## 常见问题
@@ -158,7 +202,7 @@ skill 免费，短片在你自己的电脑上生成，不需要 API key，也不
 <details>
 <summary>做一支要多久？</summary>
 
-刺绣和立体地图用 Blender，普通笔记本要 10 到 30 分钟。其他的几分钟就好。
+刺绣、立体地图和大小对比用 Blender，普通笔记本要 10 到 30 分钟。其他的几分钟就好。
 
 </details>
 
@@ -193,4 +237,4 @@ Sketo 是个人项目，全部 skill（免费和付费）都在 [sketo.tech](htt
 
 如果做出来的短片不好看，请[提一个 issue](https://github.com/XqFeng-Josie/sketo-skills/issues)，附上那一帧。在这里，难看也算 bug。想要什么还没有的短片，也可以告诉我。
 
-<sub>图里的人物、行程和 App 是虚构的，山、版画、仓库和代码改动是真的。地图数据 © OpenStreetMap contributors，地形来自美国地质调查局（USGS）。版画作者歌川广重，属于公有领域。屋顶照片由 Jan van der Wolf 拍摄，来自 Pexels。</sub>
+<sub>图里的人物、行程和 App 是虚构的，山、版画、名画、仓库和代码改动是真的。地图数据 © OpenStreetMap contributors，地形来自美国地质调查局（USGS）。版画作者歌川广重，属于公有领域。名画作者是乔瓦尼·保罗·帕尼尼、梵高和维米尔，都属于公有领域。屋顶照片由 Jan van der Wolf 拍摄，和里斯本的照片一样来自 Pexels。</sub>

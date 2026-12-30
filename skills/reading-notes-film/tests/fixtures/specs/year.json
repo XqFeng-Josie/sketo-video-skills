@@ -1,0 +1,13 @@
+{
+  "template": "year", "format": "4:5", "palette": "redpencil", "year": 2026,
+  "reader": { "name": "Ines Varga" },
+  "favouriteNote": "the one I'd save from a fire",
+  "books": [
+    { "title": "Walden", "author": "Henry David Thoreau", "month": "Jan", "passage": { "text": "Time is but the stream I go a-fishing in.", "note": "pinned above my desk" } },
+    { "title": "Persuasion", "author": "Jane Austen", "month": "Feb", "passage": { "text": "You pierce my soul. I am half agony, half hope." } },
+    { "title": "Meditations", "author": "Marcus Aurelius", "month": "Apr" },
+    { "title": "Middlemarch", "author": "George Eliot", "month": "Jul", "favourite": true, "passage": { "text": "For the growing good of the world is partly dependent on unhistoric acts.", "note": "Gran" } },
+    { "title": "Moby-Dick", "author": "Herman Melville", "month": "Aug" },
+    { "title": "My Ántonia", "author": "Willa Cather", "month": "Oct", "passage": { "text": "Some memories are realities, are better than anything that can ever happen to one again." } }
+  ]
+}

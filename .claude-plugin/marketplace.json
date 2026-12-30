@@ -7,7 +7,7 @@
       "name": "video-skills",
       "source": "./",
       "strict": false,
-      "description": "Skills that make finished films: embroidery, paper maps that rise into mountains, newspaper match cuts, stick figures in your photos, showreels, a repo's history, app teasers, captions and more",
+      "description": "Skills that make finished films: embroidery, paper maps that rise into mountains, one flight through your photos, newspaper match cuts, stick figures in your photos or your app, size comparisons, showreels, a repo's history, a year in numbers, captions and more",
       "homepage": "https://sketo.tech/skills?utm_source=github",
       "skills": [
         "./skills/embroidery-film",
@@ -21,7 +21,13 @@
         "./skills/text-landscape",
         "./skills/photo-glide-edit",
         "./skills/variety-show-captions",
-        "./skills/flip-board-film"
+        "./skills/flip-board-film",
+        "./skills/fly-through-edit",
+        "./skills/size-comparison-film",
+        "./skills/stick-figure-app-film",
+        "./skills/reading-notes-film",
+        "./skills/beat-cut-photo-montage",
+        "./skills/year-in-numbers"
       ]
     }
   ]

@@ -1,0 +1,564 @@
+{
+ "note": "Works treated as public domain for full-page mode: first published before 1930 (public domain in the US) and the author died before 1955 (public domain where copyright runs 70 years after death). For a translation only the translation named here counts. The user can also state that their own edition is public domain. A Gutenberg id points to the plain text at https://www.gutenberg.org/ebooks/<id>.txt.utf-8.",
+ "checked": "2026-12-13",
+ "works": [
+  {
+   "title": "Walden",
+   "author": "Henry David Thoreau",
+   "published": 1854,
+   "authorDied": 1862,
+   "gutenberg": 205,
+   "aliases": [
+    "Walden; or, Life in the Woods"
+   ]
+  },
+  {
+   "title": "Middlemarch",
+   "author": "George Eliot",
+   "published": 1871,
+   "authorDied": 1880,
+   "gutenberg": 145
+  },
+  {
+   "title": "Silas Marner",
+   "author": "George Eliot",
+   "published": 1861,
+   "authorDied": 1880,
+   "gutenberg": 550
+  },
+  {
+   "title": "Persuasion",
+   "author": "Jane Austen",
+   "published": 1817,
+   "authorDied": 1817,
+   "gutenberg": 105
+  },
+  {
+   "title": "Pride and Prejudice",
+   "author": "Jane Austen",
+   "published": 1813,
+   "authorDied": 1817,
+   "gutenberg": 1342
+  },
+  {
+   "title": "Emma",
+   "author": "Jane Austen",
+   "published": 1815,
+   "authorDied": 1817,
+   "gutenberg": 158
+  },
+  {
+   "title": "Sense and Sensibility",
+   "author": "Jane Austen",
+   "published": 1811,
+   "authorDied": 1817,
+   "gutenberg": 161
+  },
+  {
+   "title": "Mansfield Park",
+   "author": "Jane Austen",
+   "published": 1814,
+   "authorDied": 1817,
+   "gutenberg": 141
+  },
+  {
+   "title": "Northanger Abbey",
+   "author": "Jane Austen",
+   "published": 1817,
+   "authorDied": 1817,
+   "gutenberg": 121
+  },
+  {
+   "title": "Moby-Dick",
+   "author": "Herman Melville",
+   "published": 1851,
+   "authorDied": 1891,
+   "gutenberg": 2701,
+   "aliases": [
+    "Moby Dick",
+    "Moby-Dick; or, The Whale"
+   ]
+  },
+  {
+   "title": "Frankenstein",
+   "author": "Mary Shelley",
+   "published": 1818,
+   "authorDied": 1851,
+   "gutenberg": 84,
+   "aliases": [
+    "Frankenstein; or, The Modern Prometheus"
+   ]
+  },
+  {
+   "title": "Great Expectations",
+   "author": "Charles Dickens",
+   "published": 1861,
+   "authorDied": 1870,
+   "gutenberg": 1400
+  },
+  {
+   "title": "A Tale of Two Cities",
+   "author": "Charles Dickens",
+   "published": 1859,
+   "authorDied": 1870,
+   "gutenberg": 98
+  },
+  {
+   "title": "Jane Eyre",
+   "author": "Charlotte Brontë",
+   "published": 1847,
+   "authorDied": 1855,
+   "gutenberg": 1260
+  },
+  {
+   "title": "Wuthering Heights",
+   "author": "Emily Brontë",
+   "published": 1847,
+   "authorDied": 1848,
+   "gutenberg": 768
+  },
+  {
+   "title": "Meditations",
+   "author": "Marcus Aurelius",
+   "published": 180,
+   "authorDied": 180,
+   "gutenberg": 2680,
+   "translation": "Meric Casaubon (1634)"
+  },
+  {
+   "title": "Dracula",
+   "author": "Bram Stoker",
+   "published": 1897,
+   "authorDied": 1912,
+   "gutenberg": 345
+  },
+  {
+   "title": "Alice's Adventures in Wonderland",
+   "author": "Lewis Carroll",
+   "published": 1865,
+   "authorDied": 1898,
+   "gutenberg": 11,
+   "aliases": [
+    "Alice in Wonderland"
+   ]
+  },
+  {
+   "title": "The Picture of Dorian Gray",
+   "author": "Oscar Wilde",
+   "published": 1890,
+   "authorDied": 1900,
+   "gutenberg": 174
+  },
+  {
+   "title": "The Importance of Being Earnest",
+   "author": "Oscar Wilde",
+   "published": 1895,
+   "authorDied": 1900,
+   "gutenberg": 844
+  },
+  {
+   "title": "Anna Karenina",
+   "author": "Leo Tolstoy",
+   "published": 1878,
+   "authorDied": 1910,
+   "gutenberg": 1399,
+   "translation": "Constance Garnett (1901)"
+  },
+  {
+   "title": "War and Peace",
+   "author": "Leo Tolstoy",
+   "published": 1869,
+   "authorDied": 1910,
+   "gutenberg": 2600,
+   "translation": "Louise and Aylmer Maude (1922)"
+  },
+  {
+   "title": "Crime and Punishment",
+   "author": "Fyodor Dostoevsky",
+   "published": 1866,
+   "authorDied": 1881,
+   "gutenberg": 2554,
+   "translation": "Constance Garnett (1914)"
+  },
+  {
+   "title": "The Brothers Karamazov",
+   "author": "Fyodor Dostoevsky",
+   "published": 1880,
+   "authorDied": 1881,
+   "gutenberg": 28054,
+   "translation": "Constance Garnett (1912)"
+  },
+  {
+   "title": "Little Women",
+   "author": "Louisa May Alcott",
+   "published": 1868,
+   "authorDied": 1888,
+   "gutenberg": 514
+  },
+  {
+   "title": "The Great Gatsby",
+   "author": "F. Scott Fitzgerald",
+   "published": 1925,
+   "authorDied": 1940,
+   "gutenberg": 64317
+  },
+  {
+   "title": "The Age of Innocence",
+   "author": "Edith Wharton",
+   "published": 1920,
+   "authorDied": 1937,
+   "gutenberg": 541
+  },
+  {
+   "title": "My Ántonia",
+   "author": "Willa Cather",
+   "published": 1918,
+   "authorDied": 1947,
+   "gutenberg": 242,
+   "aliases": [
+    "My Antonia"
+   ]
+  },
+  {
+   "title": "O Pioneers!",
+   "author": "Willa Cather",
+   "published": 1913,
+   "authorDied": 1947,
+   "gutenberg": 24
+  },
+  {
+   "title": "Leaves of Grass",
+   "author": "Walt Whitman",
+   "published": 1855,
+   "authorDied": 1892,
+   "gutenberg": 1322
+  },
+  {
+   "title": "The Scarlet Letter",
+   "author": "Nathaniel Hawthorne",
+   "published": 1850,
+   "authorDied": 1864,
+   "gutenberg": 33
+  },
+  {
+   "title": "Heart of Darkness",
+   "author": "Joseph Conrad",
+   "published": 1899,
+   "authorDied": 1924,
+   "gutenberg": 219
+  },
+  {
+   "title": "Ulysses",
+   "author": "James Joyce",
+   "published": 1922,
+   "authorDied": 1941,
+   "gutenberg": 4300
+  },
+  {
+   "title": "Dubliners",
+   "author": "James Joyce",
+   "published": 1914,
+   "authorDied": 1941,
+   "gutenberg": 2814
+  },
+  {
+   "title": "Mrs Dalloway",
+   "author": "Virginia Woolf",
+   "published": 1925,
+   "authorDied": 1941,
+   "aliases": [
+    "Mrs. Dalloway"
+   ]
+  },
+  {
+   "title": "To the Lighthouse",
+   "author": "Virginia Woolf",
+   "published": 1927,
+   "authorDied": 1941
+  },
+  {
+   "title": "Orlando",
+   "author": "Virginia Woolf",
+   "published": 1928,
+   "authorDied": 1941,
+   "aliases": [
+    "Orlando: A Biography"
+   ]
+  },
+  {
+   "title": "The Call of the Wild",
+   "author": "Jack London",
+   "published": 1903,
+   "authorDied": 1916,
+   "gutenberg": 215
+  },
+  {
+   "title": "Essays: First Series",
+   "author": "Ralph Waldo Emerson",
+   "published": 1841,
+   "authorDied": 1882,
+   "gutenberg": 2944,
+   "aliases": [
+    "Self-Reliance",
+    "Essays"
+   ]
+  },
+  {
+   "title": "The Prophet",
+   "author": "Kahlil Gibran",
+   "published": 1923,
+   "authorDied": 1931,
+   "gutenberg": 58585
+  },
+  {
+   "title": "Anne of Green Gables",
+   "author": "L. M. Montgomery",
+   "published": 1908,
+   "authorDied": 1942,
+   "gutenberg": 45
+  },
+  {
+   "title": "The Wind in the Willows",
+   "author": "Kenneth Grahame",
+   "published": 1908,
+   "authorDied": 1932,
+   "gutenberg": 289
+  },
+  {
+   "title": "Peter Pan",
+   "author": "J. M. Barrie",
+   "published": 1911,
+   "authorDied": 1937,
+   "gutenberg": 16,
+   "aliases": [
+    "Peter and Wendy"
+   ]
+  },
+  {
+   "title": "Treasure Island",
+   "author": "Robert Louis Stevenson",
+   "published": 1883,
+   "authorDied": 1894,
+   "gutenberg": 120
+  },
+  {
+   "title": "The Time Machine",
+   "author": "H. G. Wells",
+   "published": 1895,
+   "authorDied": 1946,
+   "gutenberg": 35
+  },
+  {
+   "title": "Tess of the d'Urbervilles",
+   "author": "Thomas Hardy",
+   "published": 1891,
+   "authorDied": 1928,
+   "gutenberg": 110
+  },
+  {
+   "title": "Far from the Madding Crowd",
+   "author": "Thomas Hardy",
+   "published": 1874,
+   "authorDied": 1928,
+   "gutenberg": 107
+  },
+  {
+   "title": "The Awakening",
+   "author": "Kate Chopin",
+   "published": 1899,
+   "authorDied": 1904,
+   "gutenberg": 160
+  },
+  {
+   "title": "The Yellow Wallpaper",
+   "author": "Charlotte Perkins Gilman",
+   "published": 1892,
+   "authorDied": 1935,
+   "gutenberg": 1952
+  },
+  {
+   "title": "The Secret Garden",
+   "author": "Frances Hodgson Burnett",
+   "published": 1911,
+   "authorDied": 1924,
+   "gutenberg": 113
+  },
+  {
+   "title": "North and South",
+   "author": "Elizabeth Gaskell",
+   "published": 1855,
+   "authorDied": 1865,
+   "gutenberg": 4276
+  },
+  {
+   "title": "The Art of War",
+   "author": "Sun Tzu",
+   "published": -500,
+   "authorDied": -496,
+   "gutenberg": 132,
+   "translation": "Lionel Giles (1910)"
+  },
+  {
+   "title": "The Count of Monte Cristo",
+   "author": "Alexandre Dumas",
+   "published": 1844,
+   "authorDied": 1870,
+   "gutenberg": 1184
+  },
+  {
+   "title": "Don Quixote",
+   "author": "Miguel de Cervantes",
+   "published": 1605,
+   "authorDied": 1616,
+   "gutenberg": 996,
+   "translation": "John Ormsby (1885)"
+  },
+  {
+   "title": "The Odyssey",
+   "author": "Homer",
+   "published": -700,
+   "authorDied": -700,
+   "gutenberg": 1727,
+   "translation": "Samuel Butler (1900)"
+  },
+  {
+   "title": "Paradise Lost",
+   "author": "John Milton",
+   "published": 1667,
+   "authorDied": 1674,
+   "gutenberg": 26
+  },
+  {
+   "title": "Hamlet",
+   "author": "William Shakespeare",
+   "published": 1603,
+   "authorDied": 1616,
+   "gutenberg": 1524
+  },
+  {
+   "title": "Sonnets",
+   "author": "William Shakespeare",
+   "published": 1609,
+   "authorDied": 1616,
+   "gutenberg": 1041,
+   "aliases": [
+    "Shakespeare's Sonnets"
+   ]
+  },
+  {
+   "title": "浮生六记",
+   "author": "沈复",
+   "published": 1809,
+   "authorDied": 1823,
+   "aliases": [
+    "Six Records of a Floating Life"
+   ]
+  },
+  {
+   "title": "红楼梦",
+   "author": "曹雪芹",
+   "published": 1791,
+   "authorDied": 1763,
+   "aliases": [
+    "紅樓夢",
+    "石头记"
+   ]
+  },
+  {
+   "title": "西游记",
+   "author": "吴承恩",
+   "published": 1592,
+   "authorDied": 1582
+  },
+  {
+   "title": "水浒传",
+   "author": "施耐庵",
+   "published": 1589,
+   "authorDied": 1370
+  },
+  {
+   "title": "三国演义",
+   "author": "罗贯中",
+   "published": 1522,
+   "authorDied": 1400
+  },
+  {
+   "title": "论语",
+   "author": "孔子",
+   "published": -400,
+   "authorDied": -479,
+   "aliases": [
+    "論語"
+   ]
+  },
+  {
+   "title": "道德经",
+   "author": "老子",
+   "published": -400,
+   "authorDied": -500
+  },
+  {
+   "title": "庄子",
+   "author": "庄周",
+   "published": -300,
+   "authorDied": -286,
+   "aliases": [
+    "南华经"
+   ]
+  },
+  {
+   "title": "人间词话",
+   "author": "王国维",
+   "published": 1910,
+   "authorDied": 1927
+  },
+  {
+   "title": "呐喊",
+   "author": "鲁迅",
+   "published": 1923,
+   "authorDied": 1936
+  },
+  {
+   "title": "朝花夕拾",
+   "author": "鲁迅",
+   "published": 1928,
+   "authorDied": 1936
+  },
+  {
+   "title": "陶渊明集",
+   "author": "陶渊明",
+   "published": 500,
+   "authorDied": 427
+  },
+  {
+   "title": "世说新语",
+   "author": "刘义庆",
+   "published": 440,
+   "authorDied": 444
+  },
+  {
+   "title": "聊斋志异",
+   "author": "蒲松龄",
+   "published": 1766,
+   "authorDied": 1715
+  },
+  {
+   "title": "儒林外史",
+   "author": "吴敬梓",
+   "published": 1803,
+   "authorDied": 1754
+  },
+  {
+   "title": "闲情偶寄",
+   "author": "李渔",
+   "published": 1671,
+   "authorDied": 1680
+  },
+  {
+   "title": "陶庵梦忆",
+   "author": "张岱",
+   "published": 1794,
+   "authorDied": 1689
+  }
+ ]
+}

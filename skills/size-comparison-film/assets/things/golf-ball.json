@@ -1,0 +1,1 @@
+{"name":"Golf ball","turn":0,"size":{"height":"42.7 mm","source":"R&A and USGA, one rule: at least 42.67 mm (randa.org), looked up 2026-12-27"},"parts":[{"paint":"white","fine":210,"shapes":[{"kind":"ball","c":[0,0,0.5],"r":0.5}],"dimples":{"c":[0,0,0.5],"r":0.5,"n":340,"size":0.0475,"deep":0.0125}}]}

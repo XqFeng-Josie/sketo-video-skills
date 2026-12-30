@@ -1,0 +1,10 @@
+{
+  "template": "book-club", "format": "16:9", "palette": "lamplight",
+  "book": { "title": "Persuasion", "author": "Jane Austen" },
+  "club": { "name": "The Larkhill Reading Circle", "when": "Thursday 8 January · 7 pm", "where": "Larkhill Free Library, the reading room", "library": "Larkhill Free Library", "stamps": ["NOV 20 2026", "DEC 11 2026"], "stamp": "Reading circle · Thu 8 Jan · 7 pm" },
+  "questions": ["Why a letter and not a word?", "Eight and a half years - who changed?"],
+  "passages": [
+    { "text": "You pierce my soul. I am half agony, half hope.", "mark": "highlight" },
+    { "text": "I have loved none but you. Unjust I may have been, weak and resentful I have been, but never inconstant.", "mark": "highlight" }
+  ]
+}

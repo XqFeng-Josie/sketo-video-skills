@@ -1,0 +1,5 @@
+{
+  "template": "one-book",
+  "book": { "title": "The Quiet Year" },
+  "passages": [ { "text": "We were never lost, only unhurried." }, { "text": "The lake kept its own counsel." }, { "text": "Morning came in sideways." } ]
+}

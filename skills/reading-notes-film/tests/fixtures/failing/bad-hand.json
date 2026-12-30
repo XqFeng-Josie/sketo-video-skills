@@ -1,0 +1,5 @@
+{
+  "template": "one-book", "palette": { "paper": "#F4EFE6", "ink": "#8A8A8A", "desk": "#D8D2C6", "mark": "#55534E", "highlight": "#E9D98A", "pen": "#2F3B52" },
+  "book": { "title": "Walden", "author": "Henry David Thoreau" },
+  "passages": [ { "text": "Time is but the stream I go a-fishing in.", "note": "ça ira ★" } ]
+}
